@@ -23,3 +23,13 @@ Scope: abstracts/landing pages screened; full-paper theorem and proof audit pend
 - Claim that more sampled models prove population consensus -> reject.
 - Performance-only gain or arbitrary model-specific regularizer -> reject as primary contribution.
 - Candidate must survive full-paper audit, establish a precise new question and exhibit a case where established methods are insufficient. Prefer an impossibility/achievability pair or a meaningful general theorem over ad hoc architecture.
+
+## Second screen: reject generic acquisition and off-manifold rediscovery
+- [Fisher et al., full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8323609/), Proposition 7 discussion: Rashomon sets already turn finite-sample inference into constrained in-sample optimization. Generic claim-gap certification is baseline.
+- [Decision Region Determination, AISTATS 2014](https://proceedings.mlr.press/v33/javdani14.html): overlapping decision regions and cost-aware hypothesis tests. Finite explanation claim acquisition reduces to this when hypotheses are fixed and observations follow its assumptions; binary claim is an equivalence-class problem.
+- [REALITrees, PMLR 337](https://proceedings.mlr.press/v337/nguyen26a.html): published landing page supersedes preprint-only reference above; prediction-oriented committee construction.
+- [Yeh et al., AISTATS 2022](https://proceedings.mlr.press/v151/yeh22a.html) and [Taufiq et al., AISTATS 2023](https://proceedings.mlr.press/v206/taufiq23a.html): off/low-density perturbation and robust Shapley value functions are known. Changing attribution semantics to avoid off-support evaluations alone is not a new contribution.
+- [Impossibility theorems for feature attribution](https://pmc.ncbi.nlm.nih.gov/articles/PMC10786278/): limitations of complete linear explanations when inferring model behavior. Need compare exact assumptions and direction of inference.
+- [Kernel-based off-policy estimation without overlap](https://arxiv.org/abs/2301.06240): nonasymptotic minimax linear functional estimation and modulus of continuity. Riesz/overlap bounds alone are classical or closely overlapping.
+- [Variable Importance Without Impossible Data](https://www.annualreviews.org/content/journals/10.1146/annurev-statistics-040722-045325): cohort-based alternative to impossible inputs.
+Scope: publisher abstracts/landing pages and relevant full-text MCR passage checked; full theorem-by-theorem audit of all papers remains pending. No comprehensive novelty conclusion.
