@@ -8,7 +8,8 @@ Theory first; predictive performance is a control or validation, not the primary
 ## Research record
 - [THEORY](research/THEORY.md): definitions, exact baseline, counterexamples, open questions.
 - [RELATED_WORK](research/RELATED_WORK.md): closest prior art, overlaps, novelty gates.
+- [EXPLANATION_GEOMETRY](research/EXPLANATION_GEOMETRY.md): exact joint sets, invariant contrasts, support counterexample.
 - [AGENTS](AGENTS.md): compact research-record policy.
 
 ## Status (2026-11-30)
-Initialization; candidate question: which explanation claims are supported jointly by near-optimal models, and which additional admissible information can resolve them? Linear least-squares geometry is a classical baseline, not a novel result. No experiments, paper novelty or conference readiness claimed. First resolve related-work overlaps and specify a meaningful nonclassical problem before architecture development.
+Initial classical linear results recorded. Generic claim acquisition suspended after decision-region learning overlap. Exact finite-domain explanation geometry and an off-support Shapley counterexample derived; classical ingredients, novelty unverified. Next: structured/nonlinear classes, meaningful joint contrasts beyond Shapley efficiency, and nearest prior-art audit. No experiments or conference readiness claimed.
