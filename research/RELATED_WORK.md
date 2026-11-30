@@ -33,3 +33,12 @@ Scope: abstracts/landing pages screened; full-paper theorem and proof audit pend
 - [Kernel-based off-policy estimation without overlap](https://arxiv.org/abs/2301.06240): nonasymptotic minimax linear functional estimation and modulus of continuity. Riesz/overlap bounds alone are classical or closely overlapping.
 - [Variable Importance Without Impossible Data](https://www.annualreviews.org/content/journals/10.1146/annurev-statistics-040722-045325): cohort-based alternative to impossible inputs.
 Scope: publisher abstracts/landing pages and relevant full-text MCR passage checked; full theorem-by-theorem audit of all papers remains pending. No comprehensive novelty conclusion.
+
+## Third screen: structured explanations
+- [Identifiability constraints in GAMs](https://doi.org/10.1002/cjs.11786): identifiability and concurvity; additive-basis rank analysis is established.
+- [Partial Order in Chaos](https://www.jmlr.org/papers/v24/23-0149.html): reports grouped correlated features to restore consensus (Figure 3 discussion); generic grouping rejected.
+- [The most important features in GAMs might be groups of features](https://www.nature.com/articles/s41598-026-43928-4): group importance in GAMs; distinguish absolute aggregate importance from signed local invariant sums.
+- [Fixed-effect regressions on network data](https://doi.org/10.3982/ECTA14605), [network flows and TWFE](https://cleeyu.orie.cornell.edu/Unifying_DID_TWFE_Network_Flows.pdf): graph connectivity and effective resistance are established in additive fixed-effects problems.
+- [Exploring and Interacting with the Set of Good Sparse GAMs](https://pmc.ncbi.nlm.nih.gov/articles/PMC11018320/): support-specific ellipsoids and union approximation; simple extension to sparse sets not novel.
+- [Alternative feature selection with user control](https://doi.org/10.1007/s41060-024-00527-8), [Bayesian subset selection](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723825/): alternative feature sets are already studied; audit before claiming novelty for disjunctive support claims.
+Publisher pages/search excerpts screened; full theorem audit pending. S2/S3 are candidate obstruction results, not novelty established.
