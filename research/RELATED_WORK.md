@@ -48,3 +48,11 @@ Publisher pages/search excerpts screened; full theorem audit pending. S2/S3 are 
 - [Alternative feature selection with user control](https://doi.org/10.1007/s41060-024-00527-8) and [Bayesian subset selection](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723825/): competing good supports are already studied; support enumeration alone is insufficient novelty.
 - [Practical and Efficient Rashomon Set Sampling](https://proceedings.mlr.press/v300/li26a.html): attribution-diverse small samples; C4 limits only exact universal positive support-query certificates inferred by unanimity, not the paper's stated sampling goal.
 Decision: suspend generic representation/dualization as main direction. These sources were screened at abstract/landing-page level; no comprehensive proof-level novelty audit.
+
+## Fifth screen: statistical tolerance boundaries
+- [MCR, JMLR 2019, full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8323609/), Proposition 7 and outer/inner bounds: tolerance inflation and inference for general functionals are established. R4/R5 are baseline, not superiority claims.
+- [When Does Model Multiplicity Affect Prediction Intervals?, UAI 2026](https://proceedings.mlr.press/v337/nguyen26c.html): minimax phase transition for prediction interval width. Different target from explanation disagreement, but threshold language alone is not novel.
+- [Set Identification, Moment Restrictions, and Inference](https://www.annualreviews.org/content/journals/10.1146/annurev-economics-063016-103658), [level-set plug-in consistency](https://www.cambridge.org/core/journals/econometric-theory/article/abs/consistency-of-plugin-estimators-of-upper-contour-and-level-sets/35BEA3CF3F4A2DC99A1B60AC1F7AAADF): level-set inference and boundary instability have established theory.
+- [Stability of persistence diagrams](https://scholars.duke.edu/publication/696545): sublevel perturbation stability is classical; R4 does not use persistent homology.
+- [Impact of Stochasticity on the Rashomon Effect, 2026 preprint](https://arxiv.org/abs/2609.32934): solution-space, predictive and decision-basis multiplicity need not align.
+Scope: MCR relevant full-text excerpt and publisher/abstract records checked; proof-level systematic comparison pending. Do not claim a novel threshold estimator yet.
