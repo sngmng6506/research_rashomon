@@ -9,7 +9,8 @@ Theory first; predictive performance is a control or validation, not the primary
 - [THEORY](research/THEORY.md): definitions, exact baseline, counterexamples, open questions.
 - [RELATED_WORK](research/RELATED_WORK.md): closest prior art, overlaps, novelty gates.
 - [EXPLANATION_GEOMETRY](research/EXPLANATION_GEOMETRY.md): exact joint sets, invariant contrasts, support counterexample.
+- [STRUCTURED_EXPLANATIONS](research/STRUCTURED_EXPLANATIONS.md): partition obstruction, additive sufficiency, sparse disjunctions.
 - [AGENTS](AGENTS.md): compact research-record policy.
 
 ## Status (2026-11-30)
-Initial classical linear results recorded. Generic claim acquisition suspended after decision-region learning overlap. Exact finite-domain explanation geometry and an off-support Shapley counterexample derived; classical ingredients, novelty unverified. Next: structured/nonlinear classes, meaningful joint contrasts beyond Shapley efficiency, and nearest prior-art audit. No experiments or conference readiness claimed.
+Theory v0.3: exact invariant-group partition criterion and four-feature crossing counterexample derived; generic grouping and network geometry rejected as novelty. Pairwise marginals suffice for squared additive risk; convexification loses sparse disjunctive claims. Candidate: meaningful compact overlapping/disjunctive certificates with representation limits. Novelty unverified; next audit combinatorial and sparse explanation prior art. No empirical evaluation or venue readiness claimed.
