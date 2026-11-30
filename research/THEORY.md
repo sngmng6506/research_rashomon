@@ -1,0 +1,32 @@
+# Theory v0.1 — 2026-11-30
+
+## Problem
+Fix a model class F, loss L_P(f)=E_P ell(f(X),Y), attainable optimum L*, additive tolerance eps >= 0, and a declared explanation functional phi:F -> R^k. R_eps={f:L_P(f)-L*<=eps}. E_eps=phi(R_eps). Distinguish the empirical set (replace P by sample) from the population set. A statement C is supported at tolerance eps iff E_eps subset C. A causal interpretation requires additional structural assumptions; this is predictive explanation analysis.
+
+## T1 [CLASSICAL baseline] Exact linear contrast width
+Let f_beta(x)=x^T beta, squared risk, finite second moments, Sigma=E[XX^T], beta* any least-squares minimizer, beta unrestricted. Normal equations give L(beta)-L*=d^T Sigma d, d=beta-beta*. For c^T beta:
+- if c in range(Sigma), the exact range is c^T beta* +/- sqrt(eps c^T Sigma^+ c);
+- otherwise the range is R even at eps=0.
+Proof: diagonalize Sigma; Cauchy-Schwarz in positive eigenspace gives the upper bound, attained by d=+/- sqrt(eps) Sigma^+ c / sqrt(c^T Sigma^+ c) for nonzero c in range. For a null direction v with c^T v != 0, beta*+tv has unchanged risk for all t. c=0 is trivial.
+This is classical estimability/ellipsoid geometry, not a contribution. With coefficient constraints, sparsity or regularization the formula need not hold; a penalty can break ties without observational information.
+
+## T2 [DERIVED illustration] Dependence controls explanation width, not just predictive fit
+Standardized two-feature covariance [[1,rho],[rho,1]], |rho|<1. Contrast c=(1,-1) has full width 2 sqrt(2 eps/(1-rho)); c=(1,1) has full width 2 sqrt(2 eps/(1+rho)). At rho=1, the difference is unidentifiable but the sum has width 2 sqrt(eps). Individual coefficients are unbounded at rho=1. For beta*=(1,1), rho=1, beta=(2,0) and (0,2) predict identically. A consensus obtained by symmetric regularization is a selection rule, not evidence that the true coefficients are equal.
+
+## T3 [DERIVED illustration] Marginal ranges cannot recover joint claims
+With center zero, consider feasible explanation sets {(t,t): |t|<=1} and {(t,-t): |t|<=1}. Both marginal ranges equal [-1,1], yet the claim phi_1=phi_2 holds universally only in the first set. Even the full joint set is conditional on F, P, ell, eps, phi; exact joint exploration/partial order already has related prior art.
+
+## T4 [DERIVED baseline] Claim-specific risk gap
+For a scalar score g(f) (positive means claim holds), define Delta=inf_{f:g(f)<=0}(L_P(f)-L*) with inf empty=+infinity. If Delta>eps, every f in R_eps has g(f)>0. If Delta<eps, there exists a violating model. At equality, violation depends on attainment. Compactness/continuity or explicit attainment resolves this boundary. This is constrained risk optimization, not novelty.
+If sup_f |L_n(f)-L_P(f)|<=eta, then for any fixed F and eps: R_P(eps) subset R_n(eps+2eta) and R_n(eps) subset R_P(eps+2eta). Proof: both the loss and the infimum change by <=eta. The empirical and population claim gaps differ by <=2eta when the violating class is nonempty and g is fixed. A data-adaptive g requires additional uniform control. This does not establish a useful finite-sample rate.
+
+## T5 [CLASSICAL baseline] Additional information in a known linear model
+With fixed positive-definite information M, one observation direction x adds xx^T. Sherman-Morrison gives the reduction in c^T M^-1 c as (c^T M^-1 x)^2/(1+x^T M^-1 x). Under fixed ellipsoid radius and common noise assumptions this reduces contrast width. With singular M, estimability requires c in the range of updated M. This is classical c-optimal design, not novelty. Risk reweighting or new data can change the optimum and tolerance; Rashomon sets are not automatically nested. Valid acquisition needs declared support, costs, noise and invariant model assumptions.
+
+## Candidate [HYPOTHESIS, not accepted]
+Investigate the cost of certifying *joint explanation claims* from admissible data/evidence when competing near-optimal models disagree: distinguish irreducible ambiguity, insufficient information, and uncertainty due to model/target shift. A meaningful contribution must go beyond standard constrained risk gaps, confidence sets, partial orders, c-optimal design and active learning. A possible target is non-linear/nonconvex or model-class-robust claims with an explicit evidence model and matching impossibility/achievability; no theorem yet.
+
+## Next gate
+1. Read closest full papers (MCR, Partial Order, sparse GAM, Anatomy, UNREAL, AXE), and classical design/active hypothesis testing/partial identification.
+2. Specify explanation functional, admissible evidence, loss/tolerance semantics, target population, and a nonclassical task. Find a counterexample where classical solution or existing consensus fails for a principled reason.
+3. Only then derive lower bounds/constructive methods; use synthetic tests to falsify, not to advertise accuracy. No experimental evidence recorded yet.
