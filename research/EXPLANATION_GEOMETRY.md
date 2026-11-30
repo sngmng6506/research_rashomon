@@ -1,0 +1,23 @@
+# Explanation geometry v0.2 — 2026-11-30
+
+## G1 [DERIVED, classical ingredients] Exact joint explanation set on a finite domain
+Fix finite input domain X=S union U, training distribution p with p_s>0 on S and p_u=0 on U, squared population risk, regression mean m on S. Assume unrestricted real predictions on S, and independent box constraints l_u<=f_u<=r_u on U; no coupling/smoothness. Fix a linear explanation map phi(f)=Af (background and evaluation points fixed), split A=[A_S,A_U], D=diag(p_S). Then
+R_eps = {(m+d,z): d^T D d<=eps, l<=z<=r}.
+E_eps = A_S m + A_S D^(-1/2) B_2(sqrt(eps)) + A_U [l,r].
+Proof: risk excess equals the weighted squared distance from m on S; the loss is independent of U. Map the Cartesian product linearly.
+For any contrast c, with h=(r-l)/2 and z0=(r+l)/2, the exact half-width is
+w(c)=sqrt(eps)*||D^(-1/2) A_S^T c||_2 + sum_u h_u |(A_U^T c)_u|.
+The center is c^T(A_S m + A_U z0). Extremizers follow from Cauchy-Schwarz and independent box endpoints. This gives simultaneous support functions, not independent marginal intervals. If predictions are also bounded on S the ellipsoid must be intersected with those bounds; this formula then supplies an outer bound. A restricted model class likewise only gives an outer bound if contained in the stated class.
+
+## G2 [DERIVED] Maximal invariant linear contrasts
+Let U+ be the coordinates with positive box width. At eps=0, c^T phi is invariant to off-support extensions iff A_U+^T c=0. Thus all such contrasts form ker(A_U+^T), dimension k-rank(A_U+). Orthogonal projection onto this subspace is the maximal invariant *linear* representation of the explanation vector under arbitrary off-support additive directions (every invariant linear map factors through it). For bounded extensions, this statement concerns linear invariance, not a universal maximal nonlinear invariant on the bounded set. It is an algebraic property of the specified explanation operator and admissible model class, not a causal conclusion. Shapley efficiency already guarantees one particular invariant at supported x with supported background; novelty requires more than recovering that sum.
+
+## G3 [DERIVED counterexample] Two binary features
+P(X=00)=P(X=11)=1/2; Y=0,1 respectively. At x=11, take interventional Shapley with background P. Every exact-fit f has f00=0,f11=1; let f10=a,f01=b with 0<=a,b<=1. Coalition values: v(empty)=1/2, v(1)=(a+1)/2, v(2)=(b+1)/2, v(12)=1.
+phi1=(1+a-b)/4; phi2=(1-a+b)/4. All pairs lie on the segment phi1+phi2=1/2, phi1 in [0,1/2]. Models (a,b)=(1,0) and (0,1) reverse the ranking with exactly zero risk and identical on-support predictions. Individual attributions are not identified, but the sum is. Averaging chooses a point on the segment without identifying the ranking. Conditional Shapley defines a different functional; it does not identify the original interventional attribution. This is a simple counterexample, not a claim of previously unknown off-manifold failure.
+
+## G4 [CLASSICAL baseline] Continuous risk and linear functionals
+In unrestricted squared-loss regression with m in L2(P), excess risk is ||f-m||_P^2. A bounded linear explanation contrast on L2(P) has a Riesz representer g; its exact width on the population Rashomon ball is 2 sqrt(eps)||g||_P. A signed-measure contrast integral has such a representer when its measure is absolutely continuous wrt P and its density is in L2(P); otherwise on the rich function domain it is either not well-defined on a.e. equivalence classes or unbounded on positive-radius balls. Point evaluation in a nonatomic domain need not be identified even at a supported point without regularity. Restricted classes require their own modulus of continuity; off-policy minimax estimation already addresses closely related questions. Do not interpret the formula as new.
+
+## Decision / next gate
+Suspend generic explanation-targeted acquisition: finite hypothesis/claim acquisition is a special case of equivalence-class/decision-region determination. Prioritize *joint explanation structure* while retaining a fixed explanation semantics rather than substituting an on-manifold explainer. Hypothesis: useful group/contrast structure can be certified under sparse/structured model classes and weak overlap, beyond the trivial efficiency direction. Require a nontrivial family with interpretable invariant contrasts, a sharp finite-tolerance characterization (or lower/upper bounds), and a demonstration that known partial-order or manifold methods do not already solve it. If only linear algebra, standard modulus, or known grouping/consensus remains, reject. Audit continuous structured models, grouped Shapley, and support/overlap literature next. No experiments or novelty claims.
