@@ -56,3 +56,9 @@ Decision: suspend generic representation/dualization as main direction. These so
 - [Stability of persistence diagrams](https://scholars.duke.edu/publication/696545): sublevel perturbation stability is classical; R4 does not use persistent homology.
 - [Impact of Stochasticity on the Rashomon Effect, 2026 preprint](https://arxiv.org/abs/2609.32934): solution-space, predictive and decision-basis multiplicity need not align.
 Scope: MCR relevant full-text excerpt and publisher/abstract records checked; proof-level systematic comparison pending. Do not claim a novel threshold estimator yet.
+
+## Sixth screen: local and competing-witness inference
+- [Fisher et al., MCR full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8323609/#S12), Section 5.1 Proposition 7 and Appendix B.6: fixed-reference descriptor range CI, using fixed population extremizers and one-sided Hoeffding rather than uniform control over the entire class. Fixed tolerance range and best-relative disagreement threshold are different targets. Proposition 7 explicitly notes that unknown population-dependent descriptors require additional correction. Full text relevant section and proof excerpt inspected; no general superiority claim.
+- [Maurer and Pontil, COLT 2009](https://arxiv.org/abs/0907.3740), Theorem 4: sample-variance sensitive concentration; I1 is a direct application to paired loss differences.
+- [Shapiro, 1993](https://doi.org/10.1287/moor.18.4.829) and [Fang and Santos, 2019](https://doi.org/10.1093/restud/rdy049): directional differentiability and inference for nonsmooth optimization/statistical functionals; finite min/max delta method is established, naive bootstrap at ties not generally valid. Landing pages/abstracts screened.
+- I4 reduces to classical minimum-of-means and sparse mixture testing; no novelty for the generic minimax rate. A specific attribution-sensitive problem must differ from these standard constructions.
