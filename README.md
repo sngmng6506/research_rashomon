@@ -10,7 +10,8 @@ Theory first; predictive performance is a control or validation, not the primary
 - [RELATED_WORK](research/RELATED_WORK.md): closest prior art, overlaps, novelty gates.
 - [EXPLANATION_GEOMETRY](research/EXPLANATION_GEOMETRY.md): exact joint sets, invariant contrasts, support counterexample.
 - [STRUCTURED_EXPLANATIONS](research/STRUCTURED_EXPLANATIONS.md): partition obstruction, additive sufficiency, sparse disjunctions.
+- [EXPLANATION_CERTIFICATES](research/EXPLANATION_CERTIFICATES.md): support duality, full-rank sparse counterexample, witness completeness.
 - [AGENTS](AGENTS.md): compact research-record policy.
 
 ## Status (2026-11-30)
-Theory v0.3: exact invariant-group partition criterion and four-feature crossing counterexample derived; generic grouping and network geometry rejected as novelty. Pairwise marginals suffice for squared additive risk; convexification loses sparse disjunctive claims. Candidate: meaningful compact overlapping/disjunctive certificates with representation limits. Novelty unverified; next audit combinatorial and sparse explanation prior art. No empirical evaluation or venue readiness claimed.
+Theory v0.4: support necessity reduces to classical hypergraph duality. Derived robust sparse full-rank examples with exponential explicit clause gaps and exact witness completeness for unanimity sampling. Algebra check: `python experiments/support_duality.py` (NumPy), 28 covariance instances pass. Generic representation/dualization suspended as main novelty. Next: risk-to-explanation stability under model-class and loss assumptions beyond regular quadratic neighborhoods; audit existing modulus and singular learning theory. No empirical benchmark, novelty or venue readiness established.
