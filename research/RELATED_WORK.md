@@ -42,3 +42,9 @@ Scope: publisher abstracts/landing pages and relevant full-text MCR passage chec
 - [Exploring and Interacting with the Set of Good Sparse GAMs](https://pmc.ncbi.nlm.nih.gov/articles/PMC11018320/): support-specific ellipsoids and union approximation; simple extension to sparse sets not novel.
 - [Alternative feature selection with user control](https://doi.org/10.1007/s41060-024-00527-8), [Bayesian subset selection](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723825/): alternative feature sets are already studied; audit before claiming novelty for disjunctive support claims.
 Publisher pages/search excerpts screened; full theorem audit pending. S2/S3 are candidate obstruction results, not novelty established.
+
+## Fourth screen: support certificates
+- [Eiter, Gottlob, Makino, SIAM J. Comput.](https://doi.org/10.1137/S009753970240639X) and [recent dualization results](https://www.sciencedirect.com/science/article/pii/S0166218X24004542): minimal transversal enumeration and prime monotone CNF/DNF duality already established; exponential explicit representation gap is classical.
+- [Alternative feature selection with user control](https://doi.org/10.1007/s41060-024-00527-8) and [Bayesian subset selection](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723825/): competing good supports are already studied; support enumeration alone is insufficient novelty.
+- [Practical and Efficient Rashomon Set Sampling](https://proceedings.mlr.press/v300/li26a.html): attribution-diverse small samples; C4 limits only exact universal positive support-query certificates inferred by unanimity, not the paper's stated sampling goal.
+Decision: suspend generic representation/dualization as main direction. These sources were screened at abstract/landing-page level; no comprehensive proof-level novelty audit.
