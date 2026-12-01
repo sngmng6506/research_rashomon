@@ -23,10 +23,13 @@ If sup_f |L_n(f)-L_P(f)|<=eta, then for any fixed F and eps: R_P(eps) subset R_n
 ## T5 [CLASSICAL baseline] Additional information in a known linear model
 With fixed positive-definite information M, one observation direction x adds xx^T. Sherman-Morrison gives the reduction in c^T M^-1 c as (c^T M^-1 x)^2/(1+x^T M^-1 x). Under fixed ellipsoid radius and common noise assumptions this reduces contrast width. With singular M, estimability requires c in the range of updated M. This is classical c-optimal design, not novelty. Risk reweighting or new data can change the optimum and tolerance; Rashomon sets are not automatically nested. Valid acquisition needs declared support, costs, noise and invariant model assumptions.
 
+## T6 [DERIVED] Claim transport under covariate shift
+Exact Rashomon membership transfer and identical joint loss laws do not imply transfer of unanimous explanation claims (group PFI rankings). See EXPLANATION_TRANSPORT V1. Under TV(P,Q)<=delta, a source margin of Omega(delta) is necessary and sufficient (order-wise) for claim stability when membership is preserved. The bound is classical TV applied to switched losses; V1 shows it is tight. Additive structure plus group-restricted shifts allow replacement of delta by the group-marginal TV. Membership stability results (Hsu et al. ICML 2026, RID) do not imply claim stability.
+
 ## Candidate [HYPOTHESIS, not accepted]
 Investigate the cost of certifying *joint explanation claims* from admissible data/evidence when competing near-optimal models disagree: distinguish irreducible ambiguity, insufficient information, and uncertainty due to model/target shift. A meaningful contribution must go beyond standard constrained risk gaps, confidence sets, partial orders, c-optimal design and active learning. A possible target is non-linear/nonconvex or model-class-robust claims with an explicit evidence model and matching impossibility/achievability; no theorem yet.
 
 ## Next gate
-1. Read closest full papers (MCR, Partial Order, sparse GAM, Anatomy, UNREAL, AXE), and classical design/active hypothesis testing/partial identification.
-2. Specify explanation functional, admissible evidence, loss/tolerance semantics, target population, and a nonclassical task. Find a counterexample where classical solution or existing consensus fails for a principled reason.
-3. Only then derive lower bounds/constructive methods; use synthetic tests to falsify, not to advertise accuracy. No experimental evidence recorded yet.
+1. Audit full papers on shift-stable Rashomon sets and distributionally robust explanations for any sharper claim-level certificates.
+2. Extend beyond marginal group PFI to other functionals where classical TV may not be tight.
+3. Only pursue new bounds if a concrete setting shows Omega(delta) is avoidable for a non-trivial reason.
