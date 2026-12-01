@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [FROZEN_OUTPUT_ADAPTER](research/FROZEN_OUTPUT_ADAPTER.md): exact convex mask evaluation count and constituent-risk overhead for a frozen quadratic backbone.
 - [NONLINEAR_MASK_FIS](research/NONLINEAR_MASK_FIS.md): exact nonlinear mask interaction sign thresholds and risk-matched explanation gap.
 - [GRS_JOINT_AUDIT](research/GRS_JOINT_AUDIT.md): executed pinned combination generator, joint risk budget limitation and radial normalization control.
 - [GRS_COMPONENT_AUDIT](research/GRS_COMPONENT_AUDIT.md): executed SHA-pinned upstream single-mask search and independent dense-control failure.
@@ -56,4 +57,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v3.9: I8–I9 audit same-model FISC in independent-input dense nonlinear polynomials. Full interaction-zero cost c^2 vs unrestricted diagonal mask cost c^2+min(a^2,b^2), with exactly risk-matched opposite-score witnesses. Exact symmetric-case profile; executed 8,405 donor moment checks, 4,410 threshold assertions, 549 profile configurations (20 comparisons each), five matched-risk checks. ICLR 2024 PDF pages 3 and 5 inspected, Eq. (3) distinguished from mixed-model Eq. (9). No upstream execution this turn, model training, real data, CI or proof-level novelty exclusion. Elementary representation limitation; direct coefficient adaptation obvious baseline. Retain all earlier negative gates; no standalone submission or venue readiness.
+v4.0: I10–I11 reduce convex masked-output representation of quadratic coefficients to classical minimum-rank PSD completion. At most d evaluations suffice for every target; d necessary for preserving mains and deleting all pairs. Exact minimal constituent mean-risk overhead; equal main magnitudes give matched worst-member cost, nonnegative masks require amplitude >=d. Executed 330 seeded targets, 10,890 moment checks, 2,640 prediction checks, 100 donor FIS checks, 310 weighted cost and 310 covariance witness checks. No upstream execution, learned model, latency benchmark, independent CI or established applied interface constraint. Close mask/FISC exploratory branch; all earlier negative gates retained. No conference readiness. See FROZEN_OUTPUT_ADAPTER.
