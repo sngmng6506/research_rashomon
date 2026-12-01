@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [STATISTICAL_TRANSPORT](research/STATISTICAL_TRANSPORT.md): exact source-dependent modulus, honest adaptation cost, finite-class certificate.
 - [APPROXIMATE_TRANSPORT](research/APPROXIMATE_TRANSPORT.md): approximate risk constraints, matched two-parameter modulus, tied active margins.
 - [TRANSPORT_AUDIT](research/TRANSPORT_AUDIT.md): review of 39 commits, counterexamples, sharp quadratic transport and validation.
 - [NORTH_STAR](research/NORTH_STAR.md): question, successive conjectures, rejections, current replacement.
@@ -27,4 +28,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v1.0: preserved the transport audit and scoped quadratic counterexample. A3–A5 derive a classical LP first-order sensitivity formula with quadratic remainder, matched Theta(min(delta,r)+delta^2) rate in A1, and tied active-model criteria. Executed JS checks: 187 (delta,r) witness configurations, 2,000 seeded mass-transfer populations, 65 abstract tie checks. No full checkout/CI or empirical benchmark. General optimization novelty not established. Next: honest statistical certification of unknown first-order cancellation and comparison with second-order U-statistic/influence-function theory. See APPROXIMATE_TRANSPORT and NORTH_STAR.
+v1.1: A6–A8 extend the constrained transport baseline to unknown source distributions. Exact PFI degradation 8|t|delta+8delta^2, matched fixed-confidence adaptation cost delta/sqrt(n) and order delta^-2 sample requirement for quadratic-scale honest certification at t=0 in a specified family. Finite-class certificate with known alphabet and conditional mechanism; membership and source margin estimation may dominate. Executed JS checks: 561 sharp witnesses, 7,968 within-loss-cell transfers, 24 chi-square identities; no independent full checkout/CI or coverage benchmark. Classical statistical ingredients, novelty unverified. Next: seek a nonclassical joint risk/claim inference question for learned/continuous classes and unknown conditional mechanisms, or suspend transport as a primary contribution. See STATISTICAL_TRANSPORT and NORTH_STAR.
