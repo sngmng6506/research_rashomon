@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [MASK_FAMILY_AUDIT](research/MASK_FAMILY_AUDIT.md): exact singleton FER and rank undercoverage of a published zero-noise mask family.
 - [SAMPLING_ADEQUACY](research/SAMPLING_ADEQUACY.md): uniform sampling dimension penalty and marginal coverage versus ranking consensus.
 - [METRIC_INVERSION](research/METRIC_INVERSION.md): efficiency-preserving metric inversion control and matched-target check.
 - [EXPLANATION_EVALUATION](research/EXPLANATION_EVALUATION.md): standardized exact-SHAP sensitivity mismatch and semantics-aware regression checks.
@@ -52,4 +53,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v3.5: I1–I3 audit sampling adequacy with exact population linear PFI: fixed contrast range despite exponential uniform-volume sampling cost as irrelevant dimensions increase; exact marginal ranges can miss a joint ranking reversal. Executed 27 two-resolution quadrature configurations, 5,049 marginal-range checks, 99 joint witness cases. No Monte Carlo draws, model fitting, independent CI or published-sampler replication. AISTATS 2026 publisher abstract retrieved, linked PDF failed; no claim against exact FER or targeted samplers. Classical cap and joint-range geometry; retain diagnostic, no new submission candidate. Earlier negative gates unchanged. No conference readiness.
+v3.6: I4 directly audits AISTATS 2026 cached Eq. 7–14. Optimal linear reference with correlated inputs can have zero-noise mask/full first-order FER ratio tending to zero and miss a feasible rank reversal. Executed 21,021 mask grid checks, 172,032 full boundary moment checks, 21 exact feature-2 extrema and 11 feasible swap witnesses. Original code not located, PDF screenshot blocked, no GRS replication, training, full CI or established novelty. Authors acknowledge subset inclusion. All previous negative gates retained; no standalone paper or venue readiness.
