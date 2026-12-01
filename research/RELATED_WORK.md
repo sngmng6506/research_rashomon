@@ -261,3 +261,10 @@ H1–H3 are specific diagnostic examples using elementary linear Shapley identit
 - [Yeh et al., On the (In)fidelity and Sensitivity for Explanations](https://arxiv.org/abs/1901.09392): directly opened abstract/introduction, existing analysis of metric-optimal explanations and perturbation-dependent evaluation.
 - [Tomsett et al., Sanity Checks for Saliency Metrics](https://arxiv.org/abs/1912.01451): retrieved search/abstract evidence on metric reliability and differing rankings.
 The deliberately incorrect-SHAP control establishes an explicit metric inversion with efficiency retained, but not a new general metric-gaming problem. No full proof-level novelty exclusion or replication of original datasets.
+
+## Sampling adequacy audit — 2026-12-01
+- [Li, Barnard and Deng, Practical and Efficient Rashomon Set Sampling for Model Interpretability, AISTATS 2026](https://proceedings.mlr.press/v300/li26a.html): publisher abstract directly retrieved, lines 12–16. Efficient attribution-diverse sampling, SER and FER already studied. Linked PDF retrieval failed (unsupported content type); exact FER definition and algorithm not inspected. I2 concerns generic marginal ranges, not a verified failure of FER or their sampler.
+- [Exploring the Whole Rashomon Set of Sparse Decision Trees](https://pmc.ncbi.nlm.nih.gov/articles/PMC10544768/): indexed excerpt discusses sample estimates of MCR when enumeration impractical.
+- [Allocation Multiplicity](https://doi.org/10.1145/3715275.3732138): indexed excerpt notes unrepresentative recovered allocations.
+- [Worst-Case Violation of Sampled Convex Programs](https://optimization-online.org/wp-content/uploads/2010/01/2525.pdf), [Best and random approximation of a convex body by a polytope](https://www.sciencedirect.com/science/article/am/pii/S0885064X22000176): indexed excerpts only; established probability-vs-worst-case and polytope approximation distinctions. No PDF or proof-level audit.
+I1 is classical spherical-cap probability specialized to PFI; I2 is a concrete joint-vs-marginal diagnostic. No priority claim or replication.
