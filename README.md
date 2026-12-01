@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [NONLINEAR_MASK_FIS](research/NONLINEAR_MASK_FIS.md): exact nonlinear mask interaction sign thresholds and risk-matched explanation gap.
 - [GRS_JOINT_AUDIT](research/GRS_JOINT_AUDIT.md): executed pinned combination generator, joint risk budget limitation and radial normalization control.
 - [GRS_COMPONENT_AUDIT](research/GRS_COMPONENT_AUDIT.md): executed SHA-pinned upstream single-mask search and independent dense-control failure.
 - [MASK_FAMILY_AUDIT](research/MASK_FAMILY_AUDIT.md): exact singleton FER and rank undercoverage of a published zero-noise mask family.
@@ -55,4 +56,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v3.8: executed SHA-verified upstream search and joint combination functions, reassembled mask tables and independently evaluated risk/PFI. 2112 joint rows, 1760 feasible, 352 outside cap (package flags such points). Existing joint masks recover independent dense reversal; correlated dense split-budget restriction persists even at continuous resolution, but classical radial normalization nearly reaches full optimum. Zero-support restriction persists. No full package import, FIS/original-data replication, CI or new optimization claim. Prior suspensions unchanged; no conference readiness. See GRS_JOINT_AUDIT.
+v3.9: I8–I9 audit same-model FISC in independent-input dense nonlinear polynomials. Full interaction-zero cost c^2 vs unrestricted diagonal mask cost c^2+min(a^2,b^2), with exactly risk-matched opposite-score witnesses. Exact symmetric-case profile; executed 8,405 donor moment checks, 4,410 threshold assertions, 549 profile configurations (20 comparisons each), five matched-risk checks. ICLR 2024 PDF pages 3 and 5 inspected, Eq. (3) distinguished from mixed-model Eq. (9). No upstream execution this turn, model training, real data, CI or proof-level novelty exclusion. Elementary representation limitation; direct coefficient adaptation obvious baseline. Retain all earlier negative gates; no standalone submission or venue readiness.
