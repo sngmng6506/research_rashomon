@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [RESEARCH_AUDIT_V50](research/RESEARCH_AUDIT_V50.md): replay of fourteen experiments, scoped mathematical audit, and consolidated research decision.
 - [JOINT_SUMMARY_IDENTIFICATION](research/JOINT_SUMMARY_IDENTIFICATION.md): sharp joint summary bounds and exact coordinate query complexity.
 - [SUMMARY_IDENTIFICATION](research/SUMMARY_IDENTIFICATION.md): sharp threshold interval from separate risk summaries and paired score information.
 - [UNKNOWN_DESIGN_DETECTION](research/UNKNOWN_DESIGN_DETECTION.md): detection-only sample bound under hidden parity dependence.
@@ -49,7 +50,7 @@ Theory first; predictive performance is a control or validation, not the primary
 - [APPROXIMATE_TRANSPORT](research/APPROXIMATE_TRANSPORT.md): approximate risk constraints, matched two-parameter modulus, tied active margins.
 - [TRANSPORT_AUDIT](research/TRANSPORT_AUDIT.md): review of 39 commits, counterexamples, sharp quadratic transport and validation.
 - [NORTH_STAR](research/NORTH_STAR.md): question, successive conjectures, rejections, current replacement.
-- [PAPER_SKETCH](research/PAPER_SKETCH.md): honest one-page sketch; no main theorem yet.
+- [PAPER_SKETCH](research/PAPER_SKETCH.md): archived transport manuscript sketch; all candidates suspended.
 - [EXPLANATION_TRANSPORT](research/EXPLANATION_TRANSPORT.md): V1 separation construction and V2--V4.
 - [RELATED_WORK](research/RELATED_WORK.md): prior-art screens, including Hsu Theorem 5.4 audit.
 - [AGENTS](AGENTS.md): research-record policy.
@@ -66,4 +67,6 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.9: grouped Gaussian residual Gram construction establishes attainable closure under exact risk summaries; sharp complete-order threshold inf/sup and worst-case exact coordinate query counts d-1 for full-order verdict, d(d-1)/2 for all pair thresholds. Executed 90 summary settings, 1439 realization checks, 14280 pair checks, 713 query checks. Strong grouped redundancy and exact moment-query assumptions; no raw-sample/bit complexity claim, learned models, independent CI, real application or established novelty. Prior gates unchanged; close summary diagnostics. See JOINT_SUMMARY_IDENTIFICATION. No conference readiness.
+v5.0: twelve saved JS experiments replayed, all match (v2.5 timing excluded); v4.2/v4.3 Python source blobs verified and local outputs reproduced. Three locked negative gates remain failed. Limited proof-scope review; no complete novelty audit or independent full checkout/CI. Added local replay runner (not executed end-to-end on a checkout). Retain B1–B25 as theoretical baseline, other results as oracle formulas and diagnostics. No active manuscript, conference readiness or concrete external application. Stop routine extensions; resume only for a specific defect or independently motivated application. See RESEARCH_AUDIT_V50.
+
+To replay the twelve stored JS results in a local checkout: `node experiments/replay_saved_results.mjs` (Node 22 recommended).
