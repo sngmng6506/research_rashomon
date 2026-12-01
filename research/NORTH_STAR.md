@@ -1,36 +1,19 @@
-# North Star — 2026-12-01
+# North Star — 2026-12-01 (STEP-BACK)
 
 ## (a) Main research question
-When does a covariate shift that preserves Rashomon membership, or the joint loss law of a finite candidate class, also preserve unanimous group-PFI claims? Can a certificate that uses the same reweighting for risk and explanation be strictly sharper than applying total variation separately to each?
+When does exact Rashomon membership transfer under a pure covariate shift imply transfer of unanimous explanation claims (group-PFI rankings), and when does it fail? Is the failure only a finite-class curiosity, or does it identify a requirement strictly stronger than membership stability?
 
-## (b) Main conjecture (as posed)
-For squared loss and difference-based marginal group PFI: there exist covariate shifts with TV(P,Q) ≤ δ, identical joint loss laws on a finite candidate class, and identical Rashomon membership for every tolerance below a fixed gap, such that a unanimous group-PFI ranking reverses and the contrast changes by Θ(δ). Moreover, requiring the density ratio to govern both the risk functional and the PFI functional does not reduce the worst-case contrast change below Ω(δ).
+## (b) Main conjecture
+There exist a finite linear model class, squared loss, and pure covariate shifts of arbitrarily small total variation, with identical joint loss laws and identical Rashomon sets for every tolerance below a fixed gap, such that every near-optimal model reverses a unanimous difference-based group-PFI ranking and the contrast changes by Theta(delta). No prior membership-stability theorem (Hsu et al. ICML 2026, RID) states or implies this failure. The matching positive certificate remains the classical TV margin Omega(delta).
 
-## (c) Why a positive resolution would have been a contribution
-A strict improvement in order (o(δ) under coupling) would be a certificate unavailable from independent TV inflation of risk and of explanation. The membership-versus-claim separation is not implied by existing membership-stability theorems. Either half, if non-classical, would go beyond ellipsoid geometry, c-optimal design, and constrained-risk gaps.
+## (c) Why proving it would be a contribution
+Hsu Theorem 5.4 and RID address membership or reliance variability, not unanimous claim transfer. An explicit, fully specified counterexample showing that exact membership and identical loss laws can reverse a unanimous ranking is not implied by those results, nor by ellipsoid geometry, c-optimal design, or constrained-risk gaps. The contribution is the separation itself. It is not a new quantitative bound: T7--T12 show every sharpening reduces to classical TV or to an IPM. Venue readiness is not claimed; the separation is the only surviving non-classical statement.
 
 ## (d) Kill criterion
-If every covariate shift of TV ≤ δ that preserves the joint loss law of a finite class still changes a group-PFI contrast by Θ(δ) in the worst case, and this is matched by an explicit construction, then coupling does not improve the order and the quantitative claim reduces to classical TV.
+Reject if (i) V1 is invalid under standard definitions of difference-based group-PFI or of pure covariate shift, or (ii) a prior paper already states that exact membership transfer does not imply unanimous explanation-claim transfer, with a comparable construction or a general theorem. If either holds, the separation is not new and the program has no remaining contribution.
 
-## Status [REJECTED on the order-improvement half]
-V1 supplies the matching construction. See THEORY T7.
+## Closed (do not reopen)
+Order improvement under risk coupling (T7). Moment constraints (T8, T9). Likelihood-ratio-plus-moments (T10). IPM reduction for expectation contrasts and the unanimity gap (T11). Infinite linear class escape (T12). Geometry, support certificates, threshold inference, and risk-query branches were earlier rated classical or incremental.
 
-## Revised conjecture [REJECTED]
-Moment constraints yield a non-classical intermediate modulus. Killed by T8 and T9.
-
-## Replacement conjecture [REJECTED]
-Non-polynomial functionals under moments have a projection rate. Killed by T9.
-
-## Second replacement conjecture [REJECTED]
-Moments plus uniform likelihood ratio beat either alone. Killed by T10.
-
-## Third replacement conjecture [REJECTED]
-Some constraint inequivalent to TV, finite-dimensional agreement, and uniform LR produces a non-classical o(delta) modulus. Killed by T11, including the unanimity gap.
-
-## Fourth replacement [REJECTED]
-Infinite linear class: some shift preserves the joint loss law of every finite subclass but reverses a unanimous ranking over the full class.
-
-Killed by T12: identical risks for all beta recover (b, Sigma), which determine every linear marginal PFI. V1 cannot be enlarged to the full linear class without losing loss-law invariance.
-
-## Program status
-Closed. No open conjecture. No further replacement: finite and full linear classes, expectation contrasts, the unanimity gap, moment constraints, and likelihood-ratio constraints are all reduced to classical facts. The only retained non-classical statement is the finite-class separation V1/T6.
+## Most promising new direction if the separation is judged insufficient
+A general necessary and sufficient condition for claim transport that is not equivalent to a TV or IPM margin on the switched losses, for an explanation functional that is not an expectation of a fixed data function. None is currently stated. Absent that, the program's only candidate contribution is the separation above.
