@@ -211,3 +211,10 @@ Decision: B39–B41 give a concrete rate improvement over B38 under certified ra
 - [Practical and Efficient Rashomon Set Sampling](https://proceedings.mlr.press/v300/li26a.html): attribution-diverse model representatives are established as a sampling target.
 - [Why are there many equally good models? An Anatomy of the Rashomon Effect](https://arxiv.org/abs/2601.06730): broad taxonomy of statistical, structural and procedural causes already exists.
 Retrieved search results and abstract excerpts, not full theorem audit. D1 classical convex-cover connectivity and D2 exact budget–risk curve are scoped results, not priority claims. No reason to impose continuous replacement absent a concrete application.
+
+## Selection symmetry screen — 2026-12-01
+- [Nogueira et al., On the Stability of Feature Selection Algorithms](https://www.jmlr.org/beta/papers/v18/17-514.html): chance-corrected measures and inference.
+- [Meinshausen and Buehlmann, Stability selection](https://rss.onlinelibrary.wiley.com/doi/10.1111/j.1467-9868.2010.00740.x): search excerpt explicitly connects feature-order-independent procedures with exchangeability of selected noise variables.
+- [Quantifying uncertainty and stability among highly correlated predictors](https://arxiv.org/abs/2505.06760): correlated-feature subspace stability.
+- [Reproducibility in Learning](https://arxiv.org/abs/2201.08430), [List and Certificate Complexities in Replicable Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/61d0a96d4a73b626367310b3ad32579d-Abstract-Conference.html), [On the Structure of Replicable Hypothesis Testers](https://arxiv.org/abs/2507.02842): established reproducibility with shared randomness, list/certificate variants, and symmetry in testing. Independent-run support agreement is different.
+Actual search results/abstracts checked; no proof-level exclusion. E1–E4 use elementary invariance and TV arguments. Do not claim generic stability or replicability novelty.
