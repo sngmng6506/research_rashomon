@@ -1,0 +1,2101 @@
+{
+  "seed": 20261201,
+  "results": [
+    {
+      "law": "independent",
+      "n": 512,
+      "reps": 100,
+      "meanMaxNuisance": 0.5968179477916226,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 1.8248011452389157,
+          "meanCenterRadius": 1.0863541964962484,
+          "meanEvaluationMs": 0.04
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 2.0176812571200498,
+          "meanCenterRadius": 1.3928711685338164,
+          "meanEvaluationMs": 0.02
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 2.036389420786761,
+          "meanCenterRadius": 1.424053914906464,
+          "meanEvaluationMs": 0.02
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.6706594637984165,
+          "meanCenterRadius": 0.7415560967091739,
+          "meanEvaluationMs": 0.01
+        }
+      }
+    },
+    {
+      "law": "independent",
+      "n": 4096,
+      "reps": 100,
+      "meanMaxNuisance": 0.19322206666471092,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 41,
+          "correct": 41,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            41,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.008541666666666666,
+          "abstain": 0.9914583333333333,
+          "nearYield": 0,
+          "meanNormRadius": 0.6197921303627557,
+          "meanCenterRadius": 0.18708638811130363,
+          "meanEvaluationMs": 0.02
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.8764244368416968,
+          "meanCenterRadius": 0.31476291029178266,
+          "meanEvaluationMs": 0.02
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.8595713529196665,
+          "meanCenterRadius": 0.32578767599984304,
+          "meanEvaluationMs": 0
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 283,
+          "correct": 283,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            283,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.058958333333333335,
+          "abstain": 0.9410416666666667,
+          "nearYield": 0,
+          "meanNormRadius": 0.23711392735939868,
+          "meanCenterRadius": 0.15005180711267782,
+          "meanEvaluationMs": 0.03
+        }
+      }
+    },
+    {
+      "law": "independent",
+      "n": 32768,
+      "reps": 100,
+      "meanMaxNuisance": 0.06639291298106884,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 799,
+          "correct": 799,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            799,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.16645833333333335,
+          "abstain": 0.8335416666666666,
+          "nearYield": 0,
+          "meanNormRadius": 0.2161606296795187,
+          "meanCenterRadius": 0.04345328830332208,
+          "meanEvaluationMs": 0.03
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 558,
+          "correct": 558,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            558,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.11625,
+          "abstain": 0.88375,
+          "nearYield": 0,
+          "meanNormRadius": 0.42412985753613164,
+          "meanCenterRadius": 0.09369750583247223,
+          "meanEvaluationMs": 0.02
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 597,
+          "correct": 597,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            597,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.124375,
+          "abstain": 0.875625,
+          "nearYield": 0,
+          "meanNormRadius": 0.31136644322998364,
+          "meanCenterRadius": 0.09759534912905432,
+          "meanEvaluationMs": 0.01
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 1381,
+          "correct": 1381,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            1063,
+            0,
+            318,
+            0
+          ],
+          "yield": 0.28770833333333334,
+          "abstain": 0.7122916666666667,
+          "nearYield": 0,
+          "meanNormRadius": 0.08383243297480206,
+          "meanCenterRadius": 0.03904047650086178,
+          "meanEvaluationMs": 0.01
+        }
+      }
+    },
+    {
+      "law": "independent",
+      "n": 131072,
+      "reps": 100,
+      "meanMaxNuisance": 0.03293601531347096,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 1800,
+          "correct": 1800,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            1400,
+            0,
+            400,
+            0
+          ],
+          "yield": 0.375,
+          "abstain": 0.625,
+          "nearYield": 0,
+          "meanNormRadius": 0.10768562631345305,
+          "meanCenterRadius": 0.018681339280184308,
+          "meanEvaluationMs": 0.04
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 800,
+          "correct": 800,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            800,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.16666666666666666,
+          "abstain": 0.8333333333333334,
+          "nearYield": 0,
+          "meanNormRadius": 0.2718833710111407,
+          "meanCenterRadius": 0.04461024189199257,
+          "meanEvaluationMs": 0.01
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 800,
+          "correct": 800,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            800,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.16666666666666666,
+          "abstain": 0.8333333333333334,
+          "nearYield": 0,
+          "meanNormRadius": 0.15872383736104081,
+          "meanCenterRadius": 0.04655916354028336,
+          "meanEvaluationMs": 0.03
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 2429,
+          "correct": 2429,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2800,
+            0,
+            2000,
+            0
+          ],
+          "correctBy": [
+            1608,
+            0,
+            821,
+            0
+          ],
+          "yield": 0.5060416666666666,
+          "abstain": 0.4939583333333334,
+          "nearYield": 0,
+          "meanNormRadius": 0.04191621648740103,
+          "meanCenterRadius": 0.017602829607237604,
+          "meanEvaluationMs": 0.03
+        }
+      }
+    },
+    {
+      "law": "ising",
+      "n": 512,
+      "reps": 100,
+      "meanMaxNuisance": 1.6529061522922448,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 3.3033043764006114,
+          "meanCenterRadius": 2.514034631248867,
+          "meanEvaluationMs": 0.06
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 4.129857666121281,
+          "meanCenterRadius": 6.260440870236441,
+          "meanEvaluationMs": 0
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 4.1485658297879935,
+          "meanCenterRadius": 6.2916236166091,
+          "meanEvaluationMs": 0.02
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.6706594637984165,
+          "meanCenterRadius": 0.6946514906265852,
+          "meanEvaluationMs": 0.04
+        }
+      }
+    },
+    {
+      "law": "ising",
+      "n": 4096,
+      "reps": 100,
+      "meanMaxNuisance": 0.5185901094646195,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 1.1207292667632027,
+          "meanCenterRadius": 0.3336394940966355,
+          "meanEvaluationMs": 0.03
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 1.5271605224415166,
+          "meanCenterRadius": 0.779821890666534,
+          "meanEvaluationMs": 0.01
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 1.5103074385194801,
+          "meanCenterRadius": 0.7908466563745966,
+          "meanEvaluationMs": 0.02
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 14,
+          "correct": 14,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            14,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.002916666666666667,
+          "abstain": 0.9970833333333333,
+          "nearYield": 0,
+          "meanNormRadius": 0.23711392735939868,
+          "meanCenterRadius": 0.13355272542964042,
+          "meanEvaluationMs": 0.01
+        }
+      }
+    },
+    {
+      "law": "ising",
+      "n": 32768,
+      "reps": 100,
+      "meanMaxNuisance": 0.1776263363223228,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 328,
+          "correct": 328,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            328,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.06833333333333333,
+          "abstain": 0.9316666666666666,
+          "nearYield": 0,
+          "meanNormRadius": 0.39427863864991913,
+          "meanCenterRadius": 0.05769244633267728,
+          "meanEvaluationMs": 0.03
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.6465967042186397,
+          "meanCenterRadius": 0.14799694887376266,
+          "meanEvaluationMs": 0.06
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.533833289912491,
+          "meanCenterRadius": 0.15189479217034466,
+          "meanEvaluationMs": 0
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 761,
+          "correct": 761,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            660,
+            0,
+            101,
+            0
+          ],
+          "yield": 0.15854166666666666,
+          "abstain": 0.8414583333333333,
+          "nearYield": 0,
+          "meanNormRadius": 0.08383243297480206,
+          "meanCenterRadius": 0.033139639773472375,
+          "meanEvaluationMs": 0.04
+        }
+      }
+    },
+    {
+      "law": "ising",
+      "n": 131072,
+      "reps": 100,
+      "meanMaxNuisance": 0.08802705293696347,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 600,
+          "correct": 600,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            600,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.125,
+          "abstain": 0.875,
+          "nearYield": 0,
+          "meanNormRadius": 0.19676710918334991,
+          "meanCenterRadius": 0.020770607263141283,
+          "meanEvaluationMs": 0.03
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 500,
+          "correct": 500,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            500,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.10416666666666667,
+          "abstain": 0.8958333333333334,
+          "nearYield": 0,
+          "meanNormRadius": 0.3820654462581273,
+          "meanCenterRadius": 0.057939215966546095,
+          "meanEvaluationMs": 0.01
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 500,
+          "correct": 500,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            500,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.10416666666666667,
+          "abstain": 0.8958333333333334,
+          "nearYield": 0,
+          "meanNormRadius": 0.268905912608026,
+          "meanCenterRadius": 0.05988813761483662,
+          "meanEvaluationMs": 0.01
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 2184,
+          "correct": 2184,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            2400,
+            0,
+            2400,
+            0
+          ],
+          "correctBy": [
+            1200,
+            0,
+            984,
+            0
+          ],
+          "yield": 0.455,
+          "abstain": 0.5449999999999999,
+          "nearYield": 0,
+          "meanNormRadius": 0.04191621648740103,
+          "meanCenterRadius": 0.014667047610625285,
+          "meanEvaluationMs": 0
+        }
+      }
+    },
+    {
+      "law": "rare",
+      "n": 512,
+      "reps": 100,
+      "meanMaxNuisance": 1.99,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 3.941755638918662,
+          "meanCenterRadius": 3.6949358251124895,
+          "meanEvaluationMs": 0.01
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 4.804045361536751,
+          "meanCenterRadius": 8.619050757870394,
+          "meanEvaluationMs": 0.02
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 4.822753525203534,
+          "meanCenterRadius": 8.65023350424284,
+          "meanEvaluationMs": 0.02
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.6706594637984165,
+          "meanCenterRadius": 0.6240289416818521,
+          "meanEvaluationMs": 0.04
+        }
+      }
+    },
+    {
+      "law": "rare",
+      "n": 4096,
+      "reps": 100,
+      "meanMaxNuisance": 1.7130551779400602,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 2.7282934183999714,
+          "meanCenterRadius": 2.0591934112347565,
+          "meanEvaluationMs": 0.02
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 3.916090659392373,
+          "meanCenterRadius": 6.171834791537798,
+          "meanEvaluationMs": 0.04
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 3.899237575470389,
+          "meanCenterRadius": 6.182859557245847,
+          "meanEvaluationMs": 0.01
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.23711392735939868,
+          "meanCenterRadius": 0.10839348395556472,
+          "meanEvaluationMs": 0
+        }
+      }
+    },
+    {
+      "law": "rare",
+      "n": 32768,
+      "reps": 100,
+      "meanMaxNuisance": 0.5026088908035414,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.8538419461750076,
+          "meanCenterRadius": 0.20687123036667923,
+          "meanEvaluationMs": 0.03
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 1.29656181318108,
+          "meanCenterRadius": 0.59145359198776,
+          "meanEvaluationMs": 0.04
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 1.1837983988749265,
+          "meanCenterRadius": 0.595351435284342,
+          "meanEvaluationMs": 0.01
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 400,
+          "correct": 400,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            100,
+            30,
+            270,
+            0
+          ],
+          "yield": 0.08333333333333333,
+          "abstain": 0.9166666666666666,
+          "nearYield": 0,
+          "meanNormRadius": 0.08383243297480206,
+          "meanCenterRadius": 0.024319684752034575,
+          "meanEvaluationMs": 0.05
+        }
+      }
+    },
+    {
+      "law": "rare",
+      "n": 131072,
+      "reps": 100,
+      "meanMaxNuisance": 0.241358376590048,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.41673552393808794,
+          "meanCenterRadius": 0.05335730107296642,
+          "meanEvaluationMs": 0.01
+        },
+        "B38": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.6887280935642947,
+          "meanCenterRadius": 0.15901221256079587,
+          "meanEvaluationMs": 0.06
+        },
+        "B40": {
+          "total": 4800,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.5755685599141965,
+          "meanCenterRadius": 0.16096113420908692,
+          "meanEvaluationMs": 0.01
+        },
+        "oracle_B31": {
+          "total": 4800,
+          "decisive": 1440,
+          "correct": 1440,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 1200,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            600,
+            3000,
+            0
+          ],
+          "correctBy": [
+            306,
+            100,
+            1034,
+            0
+          ],
+          "yield": 0.3,
+          "abstain": 0.7,
+          "nearYield": 0,
+          "meanNormRadius": 0.04191621648740103,
+          "meanCenterRadius": 0.01024893422402847,
+          "meanEvaluationMs": 0.02
+        }
+      }
+    },
+    {
+      "law": "interaction",
+      "n": 512,
+      "reps": 100,
+      "meanMaxNuisance": 0.5971373636586436,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 1.8262099655543838,
+          "meanCenterRadius": 1.080594228923709,
+          "meanEvaluationMs": 0.04
+        },
+        "B38": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 2.018320088854093,
+          "meanCenterRadius": 1.3930436618540802,
+          "meanEvaluationMs": 0.04
+        },
+        "B40": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 2.037028252520803,
+          "meanCenterRadius": 1.4242264082267233,
+          "meanEvaluationMs": 0.01
+        },
+        "oracle_B31": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.6706594637984165,
+          "meanCenterRadius": 0.7282986049624749,
+          "meanEvaluationMs": 0.02
+        }
+      }
+    },
+    {
+      "law": "interaction",
+      "n": 4096,
+      "reps": 100,
+      "meanMaxNuisance": 0.19283705564370898,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.619093570277039,
+          "meanCenterRadius": 0.18331843318892135,
+          "meanEvaluationMs": 0
+        },
+        "B38": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.8756544147996936,
+          "meanCenterRadius": 0.31446242531074736,
+          "meanEvaluationMs": 0.01
+        },
+        "B40": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.85880133087766,
+          "meanCenterRadius": 0.3254871910188093,
+          "meanEvaluationMs": 0.01
+        },
+        "oracle_B31": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.23711392735939868,
+          "meanCenterRadius": 0.1452171776824939,
+          "meanEvaluationMs": 0.02
+        }
+      }
+    },
+    {
+      "law": "interaction",
+      "n": 32768,
+      "reps": 100,
+      "meanMaxNuisance": 0.06644088066996452,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 3600,
+          "decisive": 502,
+          "correct": 502,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            300,
+            0,
+            202,
+            0
+          ],
+          "yield": 0.13944444444444445,
+          "abstain": 0.8605555555555555,
+          "nearYield": 0,
+          "meanNormRadius": 0.21622413136424182,
+          "meanCenterRadius": 0.04185473231983068,
+          "meanEvaluationMs": 0.03
+        },
+        "B38": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.4242257929139239,
+          "meanCenterRadius": 0.09371021950861985,
+          "meanEvaluationMs": 0.02
+        },
+        "B40": {
+          "total": 3600,
+          "decisive": 0,
+          "correct": 0,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "yield": 0,
+          "abstain": 1,
+          "nearYield": 0,
+          "meanNormRadius": 0.3114623786077738,
+          "meanCenterRadius": 0.0976080628052017,
+          "meanEvaluationMs": 0.03
+        },
+        "oracle_B31": {
+          "total": 3600,
+          "decisive": 1329,
+          "correct": 1329,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            569,
+            0,
+            760,
+            0
+          ],
+          "yield": 0.36916666666666664,
+          "abstain": 0.6308333333333334,
+          "nearYield": 0,
+          "meanNormRadius": 0.08383243297480206,
+          "meanCenterRadius": 0.03732587881594135,
+          "meanEvaluationMs": 0.06
+        }
+      }
+    },
+    {
+      "law": "interaction",
+      "n": 131072,
+      "reps": 100,
+      "meanMaxNuisance": 0.032940164121173135,
+      "nuisanceMiss": 0,
+      "methods": {
+        "B31": {
+          "total": 3600,
+          "decisive": 1596,
+          "correct": 1596,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            636,
+            0,
+            960,
+            0
+          ],
+          "yield": 0.44333333333333336,
+          "abstain": 0.5566666666666666,
+          "nearYield": 0,
+          "meanNormRadius": 0.10768547878786718,
+          "meanCenterRadius": 0.017876049186628145,
+          "meanEvaluationMs": 0.03
+        },
+        "B38": {
+          "total": 3600,
+          "decisive": 300,
+          "correct": 300,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            300,
+            0,
+            0,
+            0
+          ],
+          "yield": 0.08333333333333333,
+          "abstain": 0.9166666666666666,
+          "nearYield": 0,
+          "meanNormRadius": 0.27189166862654535,
+          "meanCenterRadius": 0.044610789406900504,
+          "meanEvaluationMs": 0.03
+        },
+        "B40": {
+          "total": 3600,
+          "decisive": 773,
+          "correct": 773,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            373,
+            0,
+            400,
+            0
+          ],
+          "yield": 0.21472222222222223,
+          "abstain": 0.7852777777777777,
+          "nearYield": 0,
+          "meanNormRadius": 0.15873213497644534,
+          "meanCenterRadius": 0.04655971105519112,
+          "meanEvaluationMs": 0.01
+        },
+        "oracle_B31": {
+          "total": 3600,
+          "decisive": 2300,
+          "correct": 2300,
+          "wrong": 0,
+          "familyWrong": 0,
+          "familyMiss": 0,
+          "nearTotal": 600,
+          "nearCorrect": 0,
+          "truth": [
+            1200,
+            0,
+            2000,
+            400
+          ],
+          "correctBy": [
+            900,
+            0,
+            1400,
+            0
+          ],
+          "yield": 0.6388888888888888,
+          "abstain": 0.36111111111111116,
+          "nearYield": 0,
+          "meanNormRadius": 0.04191621648740103,
+          "meanCenterRadius": 0.016746621368292264,
+          "meanEvaluationMs": 0.04
+        }
+      }
+    }
+  ],
+  "gates": [
+    {
+      "n": 512,
+      "yieldLaws": 0,
+      "gainLaws": 0
+    },
+    {
+      "n": 4096,
+      "yieldLaws": 0,
+      "gainLaws": 0
+    },
+    {
+      "n": 32768,
+      "yieldLaws": 0,
+      "gainLaws": 0
+    }
+  ],
+  "pass": false,
+  "truth": [
+    {
+      "law": "independent",
+      "pairs": [
+        {
+          "C": 0.23999999999999996,
+          "R": 0.6041522986797286,
+          "theta": 0.15780821917808213
+        },
+        {
+          "C": 0.2881,
+          "R": 0.5629387178015027,
+          "theta": 0.26191735563269186
+        },
+        {
+          "C": 0.30000000000000004,
+          "R": 0.5522680508593631,
+          "theta": 0.29508196721311475
+        },
+        {
+          "C": 0.04810000000000003,
+          "R": 0.27730849247724093,
+          "theta": 0.03008595578673606
+        },
+        {
+          "C": 0.06000000000000005,
+          "R": 0.2549509756796393,
+          "theta": 0.055384615384615456
+        },
+        {
+          "C": 0.011900000000000022,
+          "R": 0.13000000000000003,
+          "theta": 0.008379289940828429
+        }
+      ]
+    },
+    {
+      "law": "ising",
+      "pairs": [
+        {
+          "C": 0.16522505993676573,
+          "R": 0.534323538684245,
+          "theta": 0.09561878541010303
+        },
+        {
+          "C": 0.18898945681122248,
+          "R": 0.45079757230667483,
+          "theta": 0.17575675129554477
+        },
+        {
+          "C": 0.1944832601696601,
+          "R": 0.44466239759974574,
+          "theta": 0.19129501000294447
+        },
+        {
+          "C": 0.02376439687445675,
+          "R": 0.2191063127608135,
+          "theta": 0.011763696533562372
+        },
+        {
+          "C": 0.029258200232894382,
+          "R": 0.18027642081644712,
+          "theta": 0.02634009647873786
+        },
+        {
+          "C": 0.005493803358437632,
+          "R": 0.10624847521851445,
+          "theta": 0.002673626940505192
+        }
+      ]
+    },
+    {
+      "law": "rare",
+      "pairs": [
+        {
+          "C": -0.05259999999999987,
+          "R": 0.26907248094147423,
+          "theta": 0.038214917127071625
+        },
+        {
+          "C": -0.012599999999999889,
+          "R": 0.18000000000000002,
+          "theta": 0.004899999999999913
+        },
+        {
+          "C": 0.007400000000000073,
+          "R": 0.11135528725660043,
+          "theta": 0.004416129032258152
+        },
+        {
+          "C": 0.03999999999999998,
+          "R": 0.2915475947422651,
+          "theta": 0.018823529411764676
+        },
+        {
+          "C": 0.05999999999999994,
+          "R": 0.25495097567963926,
+          "theta": 0.055384615384615275
+        },
+        {
+          "C": 0.019999999999999962,
+          "R": 0.15811388300841897,
+          "theta": 0.015999999999999938
+        }
+      ]
+    },
+    {
+      "law": "interaction",
+      "pairs": [
+        {
+          "C": 0.13999999999999996,
+          "R": 0.51478150704935,
+          "theta": 0.07396226415094337
+        },
+        {
+          "C": 0.13999999999999996,
+          "R": 0.51478150704935,
+          "theta": 0.07396226415094337
+        },
+        {
+          "C": 0.13999999999999996,
+          "R": 0.51478150704935,
+          "theta": 0.07396226415094337
+        },
+        {
+          "C": 0,
+          "R": 0.35355339059327373,
+          "theta": 0
+        },
+        {
+          "C": 0,
+          "R": 0.35355339059327373,
+          "theta": 0
+        },
+        {
+          "C": 0,
+          "R": 0,
+          "theta": 0
+        }
+      ]
+    }
+  ]
+}
