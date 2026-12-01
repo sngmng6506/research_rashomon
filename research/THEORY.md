@@ -1,6 +1,6 @@
 # Theory — consolidated living record, 2026-12-01
 
-This file holds the definitions and every retained negative or baseline result T1--T15. Topic notes under research/ remain as archived detail; they are not duplicated here. See NORTH_STAR.md for the conjecture history and PAPER_SKETCH.md for the honest submission assessment.
+This file holds the definitions and retained baseline and negative results T1--T15, with corrections from TRANSPORT_AUDIT.md. Topic notes under research/ remain as archived detail; they are not duplicated here. See NORTH_STAR.md for the conjecture history and PAPER_SKETCH.md for the honest submission assessment.
 
 ## Problem
 Fix a model class F, loss L_P(f)=E_P ell(f(X),Y), attainable optimum L*, additive tolerance eps >= 0, and a declared explanation functional phi:F -> R^k. R_eps={f:L_P(f)-L*<=eps}. E_eps=phi(R_eps). Distinguish the empirical set (replace P by sample) from the population set. A statement C is supported at tolerance eps iff E_eps subset C. A causal interpretation requires additional structural assumptions; this is predictive explanation analysis.
@@ -26,39 +26,39 @@ If sup_f |L_n(f)-L_P(f)|<=eta, then for any fixed F and eps: R_P(eps) subset R_n
 With fixed positive-definite information M, one observation direction x adds xx^T. Sherman-Morrison gives the reduction in c^T M^-1 c as (c^T M^-1 x)^2/(1+x^T M^-1 x). Under fixed ellipsoid radius and common noise assumptions this reduces contrast width. With singular M, estimability requires c in the range of updated M. This is classical c-optimal design, not novelty. Risk reweighting or new data can change the optimum and tolerance; Rashomon sets are not automatically nested. Valid acquisition needs declared support, costs, noise and invariant model assumptions.
 
 ## T6 [DERIVED] Claim transport under covariate shift
-Exact Rashomon membership transfer and identical joint loss laws do not imply transfer of unanimous explanation claims (group PFI rankings). See EXPLANATION_TRANSPORT V1. Under TV(P,Q)<=delta, a source margin of Omega(delta) is necessary and sufficient (order-wise) for claim stability when membership is preserved. The bound is classical TV applied to switched losses; V1 shows it is tight. Additive structure plus group-restricted shifts allow replacement of delta by the group-marginal TV. Membership stability results (Hsu et al. ICML 2026, RID) do not imply claim stability. The separation is real but incremental: see T13.
+V1 proves exact membership transfer and identical candidate loss laws need not imply unanimous group-PFI ranking transfer. For bounded switched loss a sufficient worst-case margin is O(delta) under TV<=delta. V1 exhibits order-sharp linear sensitivity, not necessity for every class or source. No general reverse implication, group-marginal-only bound, or conditional-PFI fragility ordering is asserted.
 
-## T7 [DERIVED negative] Finite-class risk coupling does not improve the order
-Let F be the three-model class of V1. For every h in (0,1/8], the covariate shift between p=1/4-h and p=1/4+h has TV=2h, identical joint loss law on F, and identical R_eps for every eps in [0,1/4). The group-PFI contrast I_G - I_H equals 2(p-1/4) for both near-optimal models, hence changes by 4h = 2·TV. Therefore exact preservation of the candidate loss law does not force the contrast change to be o(delta). The V2 independent-inflation bound O(delta) is order-sharp even under this coupling. No asymptotic improvement is available from requiring the reweighting to preserve risks of a finite candidate class.
+## T7 [DERIVED, scoped] Worst-case linear sensitivity survives exact loss preservation
+In V1, p=1/4+/-h, TV=2h and group-PFI contrast changes by 4h=2 TV while the full finite-class loss law agrees. This rules out a uniform o(delta) guarantee over all such problems, not improvement for particular classes or source laws. A1 below demonstrates a contrasting quadratic regime.
 
-## T8 [DERIVED negative] Moment constraints yield no intermediate modulus for linear group-PFI
-For linear predictors and squared loss, difference-based marginal PFI is a polynomial in the cross-moment vector (b, Sigma). In the V1 family, I_G = 2p with p = E[C^2]. Preserving this single moment freezes the contrast. Not preserving it permits the V1 shifts of TV = 2h with contrast change 4h. No intermediate rate.
+## T8 [DERIVED, scoped] One-parameter V1 moment constraint
+In V1 the contrast depends linearly on p=E[C^2]. Fixing p freezes it; allowing the V1 shifts permits linear variation. This dichotomy is specific to that family.
 
-## T9 [DERIVED negative] Moment-constrained modulus is classical approximation
-For a bounded functional phi and pairs with TV <= delta that agree on a finite-dimensional space V_k,
-|phi(P)-phi(Q)| <= 2 delta * inf_v ||phi - v||_infty.
-This is the TV modulus of best approximation from V_k.
+## T9 [CLASSICAL baseline] Moment-constrained expectation modulus
+For a fixed bounded integrand g and laws P,Q agreeing on expectations of v in a linear subspace V, with TV<=delta:
+|E_P g-E_Q g|<=2 delta inf_{v in V} ||g-v||_infty.
+Proof: subtract the matched expectation E_P v-E_Q v and apply the TV bound. Not a formula for general nonlinear population functionals.
 
-## T10 [DERIVED negative] Likelihood-ratio plus moments collapses to implied TV
-A uniform likelihood-ratio bound Gamma=1+eps implies TV <= eps/(2+eps). Moment agreement at that TV reproduces T9. The joint constraint is not strictly stronger than the better pure constraint.
+## T10 [CORRECTED] Likelihood-ratio bounds imply TV, not equivalence
+If 1/Gamma<=dQ/dP<=Gamma, TV<=(Gamma-1)/(Gamma+1). Replacing the ratio constraint by this TV bound is a relaxation. Joint moment and ratio constraints can be strictly stronger than either alone; see three-atom counterexample in TRANSPORT_AUDIT. Former collapse claim rejected.
 
-## T11 [DERIVED negative] Expectation-type contrasts and the unanimity gap reduce to classical IPMs
-Difference-based group-PFI of a fixed model is the expectation of a fixed switched-loss function. Under an arbitrary constraint C on pairs (P,Q), the sharp modulus of this contrast is the integral probability metric generated by that function, restricted to C. The unanimity gap on a finite class with fixed membership is the minimum of finitely many such contrasts, hence the same IPM. Membership jumps are risk-boundary crossings controlled by the loss IPM (T4).
+## T11 [CORRECTED] PFI is a quadratic law functional
+Marginal switched risk is E_{P x P} k_f with fixed kernel, not generally E_P of a fixed single-observation function. Difference PFI subtracts original risk; a group contrast cancels original risk. A fixed-membership minimum is Lipschitz in the maximum component change, not in general equal to the same IPM. First-order cancellation is possible under risk constraints. See A1/A2.
 
-## T12 [DERIVED negative] Infinite linear class does not escape
-For squared loss, L(beta)=c-2 b^T beta + beta^T Sigma beta. If every finite set of coefficient vectors has the same risks under P and under Q, then every single beta has the same risk. Probing the standard basis and the pairs +/- e_j recovers every entry of b and Sigma (classical moment estimability). Marginal PFI of every linear predictor is a polynomial in (b, Sigma), so it agrees under P and Q. Therefore no covariate shift can preserve the joint loss law of every finite subclass and still reverse a unanimous group-PFI ranking over the full linear class. V1 requires a finite class precisely because enlarging to all linear predictors destroys loss-law invariance. The infinite-class escape is closed.
+## T12 [DERIVED, scoped] Full unrestricted linear risk identifies PFI
+If all linear coefficient vectors have identical squared risk under P and Q, then the quadratic risk coefficients c,b,Sigma coincide. With centered inputs and outcome (or fixed equal means), marginal PFI is determined by these moments; hence no separation of this kind in that centered unrestricted class. Without centering, risk moments alone need not determine covariance-based PFI; the stronger full joint loss-law premise requires separate analysis. The finite-class V1 result is unaffected.
 
-## T13 [DERIVED negative] The separation is an instance of functional non-equivalence
-Let F be finite. The joint loss law of F is the law of a finite-dimensional random vector. Any explanation contrast that is an expectation of a fixed bounded data function is not, in general, a function of that law. Under TV <= delta the change is at most the IPM of the switched-loss functions. V1 is one such direction. The separation is real but incremental.
+## T13 [DERIVED, scoped] Loss-law nonidentifiability
+A finite loss-vector law need not determine a population-dependent explanation functional. V1/J1 exhibit this. The observation is consistent with classical sufficiency and IPM bounds; novelty not established.
 
-## T14 [DERIVED negative] Ratios and conditional expectations do not yield a forced cancellation
-Any smooth function of finitely many expectations has worst-case modulus Theta(delta) under a membership constraint that leaves those expectations free, as in V1. Conditional invariance under a preserved conditional law is definitional. The replacement conjecture is rejected.
+## T14 [REJECTED as universal claim] Smoothness does not imply linear sensitivity
+A1 gives a fixed source and finite nontrivial Rashomon class with exact joint loss-law preservation and sharp quadratic unanimous PFI margin variation. The earlier universal linear-order claim and the associated closure inference are false. Classical second-order sensitivity may explain the result; novelty unverified.
 
-## T15 [DERIVED negative] Nonconvex branch entry reduces to a loss IPM
-In a nonconvex class the explanation width can jump when a new branch's excess risk crosses the tolerance (R2). The excess risk is an expectation. A pure covariate shift of TV <= delta can change that expectation by at most O(delta). The jump occurs only when the excess risk is within O(delta) of the tolerance; its location is controlled by the IPM of the loss functions (T4). The size of the jump is the explanation width of the entering branch, a constant once the branch is fixed. Away from the boundary the modulus is 0 or the modulus of the active branch's explanation, itself an expectation. The discontinuity is a boundary crossing of an expectation, not a non-classical modulus. The nonconvex escape is closed.
+## T15 [CORRECTED] Risk-boundary entry
+For bounded loss, uniform risk change <=B TV implies excess-risk change <=2B TV by comparing infima. Membership changes require proximity to the tolerance boundary; this does not determine the entering branch's explanation, nor preclude higher-order variation inside unchanged membership. No general nonconvex impossibility established.
 
-## Candidate
-None. Finite-class smooth functions of expectations, including nonconvex branch entry, are closed.
+## A1/A2 [DERIVED; novelty unverified]
+See [TRANSPORT_AUDIT](TRANSPORT_AUDIT.md) for an exact quadratic modulus 8 delta^2 under loss-law preservation, linear variation under membership preservation alone, and the finite-support local projected derivative criterion. No submission-ready theorem or empirical benchmark claimed.
 
-## Closed
-T7--T15. Do not reopen. Third consecutive attack without an open conjecture; closure stands. No replacement inside this program.
+## Current gate
+Reopen only constrained first/second-order explanation transport. Assess constrained influence functions, second-order expansions and DRO sensitivity before accepting novelty. Keep already rejected generic geometry, support enumeration, threshold and risk-only tracks closed as primary contributions. No repeated no-progress commits.
