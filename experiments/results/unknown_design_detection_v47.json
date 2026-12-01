@@ -1,0 +1,142 @@
+{
+  "likelihood": 12189,
+  "exhaustive": 14856,
+  "geometry": 297,
+  "rows": [
+    {
+      "d": 4,
+      "rho": 0.1,
+      "M": 4,
+      "lower": 265,
+      "upper": 3506,
+      "epsilon": 0.995,
+      "knownDirectionUpper": 2397
+    },
+    {
+      "d": 4,
+      "rho": 0.3,
+      "M": 4,
+      "lower": 31,
+      "upper": 390,
+      "epsilon": 0.955,
+      "knownDirectionUpper": 267
+    },
+    {
+      "d": 4,
+      "rho": 0.5,
+      "M": 4,
+      "lower": 12,
+      "upper": 141,
+      "epsilon": 0.875,
+      "knownDirectionUpper": 96
+    },
+    {
+      "d": 8,
+      "rho": 0.1,
+      "M": 120,
+      "lower": 600,
+      "upper": 6227,
+      "epsilon": 0.995,
+      "knownDirectionUpper": 2397
+    },
+    {
+      "d": 8,
+      "rho": 0.3,
+      "M": 120,
+      "lower": 70,
+      "upper": 692,
+      "epsilon": 0.955,
+      "knownDirectionUpper": 267
+    },
+    {
+      "d": 8,
+      "rho": 0.5,
+      "M": 120,
+      "lower": 27,
+      "upper": 250,
+      "epsilon": 0.875,
+      "knownDirectionUpper": 96
+    },
+    {
+      "d": 16,
+      "rho": 0.1,
+      "M": 32752,
+      "lower": 1164,
+      "upper": 10714,
+      "epsilon": 0.995,
+      "knownDirectionUpper": 2397
+    },
+    {
+      "d": 16,
+      "rho": 0.3,
+      "M": 32752,
+      "lower": 135,
+      "upper": 1191,
+      "epsilon": 0.955,
+      "knownDirectionUpper": 267
+    },
+    {
+      "d": 16,
+      "rho": 0.5,
+      "M": 32752,
+      "lower": 52,
+      "upper": 429,
+      "epsilon": 0.875,
+      "knownDirectionUpper": 96
+    },
+    {
+      "d": 32,
+      "rho": 0.1,
+      "M": 2147483616,
+      "lower": 2278,
+      "upper": 19587,
+      "epsilon": 0.995,
+      "knownDirectionUpper": 2397
+    },
+    {
+      "d": 32,
+      "rho": 0.3,
+      "M": 2147483616,
+      "lower": 263,
+      "upper": 2177,
+      "epsilon": 0.955,
+      "knownDirectionUpper": 267
+    },
+    {
+      "d": 32,
+      "rho": 0.5,
+      "M": 2147483616,
+      "lower": 102,
+      "upper": 784,
+      "epsilon": 0.875,
+      "knownDirectionUpper": 96
+    },
+    {
+      "d": 64,
+      "rho": 0.1,
+      "M": 9223372036854776000,
+      "lower": 4507,
+      "upper": 37332,
+      "epsilon": 0.995,
+      "knownDirectionUpper": 2397
+    },
+    {
+      "d": 64,
+      "rho": 0.3,
+      "M": 9223372036854776000,
+      "lower": 521,
+      "upper": 4148,
+      "epsilon": 0.955,
+      "knownDirectionUpper": 267
+    },
+    {
+      "d": 64,
+      "rho": 0.5,
+      "M": 9223372036854776000,
+      "lower": 201,
+      "upper": 1494,
+      "epsilon": 0.875,
+      "knownDirectionUpper": 96
+    }
+  ]
+}
