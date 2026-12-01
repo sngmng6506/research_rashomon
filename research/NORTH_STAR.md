@@ -1,23 +1,21 @@
 # North Star — 2026-12-01
 
 ## (a) Main research question
-When does exact Rashomon membership transfer under a pure covariate shift imply transfer of unanimous explanation claims, and is the failure a contribution beyond classical functional non-equivalence?
+When does exact Rashomon membership transfer under a pure covariate shift imply transfer of unanimous explanation claims, and can any explanation functional have a non-classical transport modulus under that constraint?
 
-## (b) Main conjecture [REJECTED on novelty]
-There exist a finite linear model class, squared loss, and pure covariate shifts of arbitrarily small total variation, with identical joint loss laws and identical Rashomon sets for every tolerance below a fixed gap, such that every near-optimal model reverses a unanimous difference-based group-PFI ranking and the contrast changes by Theta(delta). No prior membership-stability theorem states this failure. The matching positive certificate is the classical TV margin.
+## (b) Main conjecture [REJECTED]
+There exists an explanation functional that is not an expectation of any fixed bounded data function (for example a ratio of expectations, or a conditional expectation), together with a constraint on pure covariate shifts that preserves Rashomon membership of a finite class, such that the modulus of a unanimous claim is o(delta) while the TV modulus of each component expectation is Theta(delta), and the improvement is a cancellation forced by the constraint rather than a classical IPM bound.
 
-Existence stands (V1, reconfirmed in T13). Novelty rejected by T13: the separation is an instance of the classical fact that a functional outside a finite-dimensional constraint can vary while the constraint is held fixed, with the variation rate given by an IPM. Hsu and RID do not state the failure, but that does not make the instance a contribution.
+Killed by T14: in the V1 family the ratio I_G/I_H = 4p changes by 4*TV while membership is preserved. No cancellation is forced. Conditional invariance under a preserved conditional law is definitional, not a membership-driven cancellation. Every smooth function of finitely many expectations has worst-case modulus Theta(delta) when the membership constraint leaves those expectations free.
 
 ## (c) Why a positive resolution would have been a contribution
-Only if the separation were not reducible to functional non-equivalence under a finite constraint. It is reducible. The quantitative certificate was already classical (T7--T12).
+A forced o(delta) cancellation under membership preservation would be a certificate unavailable from independent IPM bounds on the components. None exists for this class of functionals.
 
 ## (d) Kill criterion
-Met on the novelty half by T13. Existence half survives but is insufficient.
+Met. Every such functional has worst-case modulus Theta(delta) under membership-preserving shifts.
 
-## Replacement conjecture
-There exists an explanation functional that is not an expectation of any fixed bounded data function (for example a ratio of expectations, or a conditional expectation that is not reducible to a marginal IPM), together with a constraint on pure covariate shifts that preserves Rashomon membership of a finite class, such that the modulus of a unanimous claim is o(delta) while the TV modulus of each component expectation is Theta(delta), and the improvement is a cancellation forced by the constraint rather than a classical IPM bound.
-
-Kill criterion: if every such functional still has worst-case modulus Theta(delta) under membership-preserving shifts, or if every apparent cancellation is an IPM on a derived function, reject and stop.
+## Program status
+Closed. No open conjecture. No replacement is proposed: finite-class expectation contrasts, ratios, conditional expectations, the unanimity gap, moment constraints, and the infinite linear class are all reduced to classical facts or to the incremental separation V1/T13. A new program would need a question outside smooth functions of finitely many expectations on a finite class. None is stated.
 
 ## Closed
-Separation as a main contribution (T13). Order improvement (T7). Moments (T8, T9). Likelihood ratio (T10). IPM reduction (T11). Infinite linear class (T12).
+Separation novelty (T13). Order improvement (T7). Moments (T8, T9). Likelihood ratio (T10). IPM reduction (T11). Infinite linear class (T12). Ratios and conditionals (T14).
