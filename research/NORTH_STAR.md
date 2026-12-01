@@ -24,5 +24,8 @@ Closed. No open conjecture. No further replacement is proposed. Finite-class exp
 
 A new program would need a question outside this domain. None is stated.
 
+## Attack recheck
+A further attack found no open conjecture. Closure stands. No replacement is proposed.
+
 ## Closed
 T7--T15.
