@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [GRAPH_COMPLETENESS](research/GRAPH_COMPLETENESS.md): local blanket completion, propagated interaction order and known-law dimension bound.
 - [ADAPTIVE_COMPLETENESS](research/ADAPTIVE_COMPLETENESS.md): adaptive dimension budgets, list-decoding lower bound and matched sample rate.
 - [MANDATORY_INTERACTIONS](research/MANDATORY_INTERACTIONS.md): sharp interaction-order separation, known-law closure and exact/approximate universal dimension bounds.
 - [UNIFORM_COMPLETENESS](research/UNIFORM_COMPLETENESS.md): invariant closure, infinite exact dimension and finite approximate extensions.
@@ -34,4 +35,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v1.7: B15–B18 convert explanation half-width accuracy for arbitrary adaptive linear extensions into bounded list size; matched fixed-confidence sample rate Theta(log(M/q)/rho^2) in the specified known-Bayes parity family for q<=M/8, rho<=1/2 and eta<=C/2. Classical list Fano/LPN, not a new general learning rate or unconditional computational hardness. Executed JS checks: 369 weighted projections, 27 trace/list checks, 2,660 enumerated sample outcomes, 90 posterior/Fano checks. No full checkout/CI or empirical benchmark. Next: non-parity graphical dependencies, local Markov-blanket augmentation versus uniform propagated closure. See ADAPTIVE_COMPLETENESS and NORTH_STAR.
+v1.8: B19–B22 show exact local completion for original additive means on binary graphical models (dimension <=2d+1), and distinguish recursive uniform completeness. Positive-field Ising paths have exact original completion dimension 2d-1, order 2; recursive ranking completeness forces order d-1 and dimension >=d+1+(d-2)^2, with no exact closure dimension claimed. Zero-field paths remain additive. Executed JS checks: 32,736 conditional identities, 84 local pair checks, 42 zero-field checks, 504 propagation checks, 21 leading-monomial counts. No full checkout/CI or empirical benchmark. Classical Markov/spin-hierarchy mechanisms; novelty unverified. Next: justify recursive uniformity and quantify approximate margin loss, not merely exact interaction degree. See GRAPH_COMPLETENESS and NORTH_STAR.
