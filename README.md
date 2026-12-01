@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [SUMMARY_IDENTIFICATION](research/SUMMARY_IDENTIFICATION.md): sharp threshold interval from separate risk summaries and paired score information.
 - [UNKNOWN_DESIGN_DETECTION](research/UNKNOWN_DESIGN_DETECTION.md): detection-only sample bound under hidden parity dependence.
 - [DIRECTION_SELECTION_PROTOCOL](research/DIRECTION_SELECTION_PROTOCOL.md) / [DIRECTION_SELECTION](research/DIRECTION_SELECTION.md): matched direction-learning test, invariant full-norm comparator.
 - [DIRECT_LEAKAGE](research/DIRECT_LEAKAGE.md): common-risk missing-width witness and exact fixed-design directional test.
@@ -64,4 +65,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.7: unknown-design detection in existing B15 parity family plus uniform null. Known mean and identical affine risks, but differing full ranking verdicts at specified tolerance. Exact mixture chi-square and max-score upper match log(1+M)/rho^2 order for fixed error. 12189 likelihood, 14856 sequence-summand, 297 geometry checks. No empirical power, real data, independent CI or new statistical machinery. Prior failed gates unchanged; close routine parity/statistical extensions. See UNKNOWN_DESIGN_DETECTION. No conference readiness.
+v4.8: sharp full-reference conditional-PFI consensus threshold interval given exact separate full/reduced risk summaries and outcome variance. Classical PSD bound, attained by grouped conditional regression laws with fixed score/outcome marginals. Paired oracle reduced predictions suffice to identify remaining cross moment. 225 geometry, 225 conditional mean, 675 independent donor endpoint checks executed in discrete analog. No learned regression inference, real-data study, independent CI, actual sharing constraint or novelty claim. Earlier negative gates retained. See SUMMARY_IDENTIFICATION. No conference readiness.
