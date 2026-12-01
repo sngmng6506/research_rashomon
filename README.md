@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [FALSIFICATION_PROTOCOL](research/FALSIFICATION_PROTOCOL.md) / [FALSIFICATION_RESULTS](research/FALSIFICATION_RESULTS.md): locked learned-nuisance study; failed utility gate.
 - [SIMULTANEOUS_NORM](research/SIMULTANEOUS_NORM.md): rank-aware simultaneous norm bounds, hybrid certificate, root-n lower scale and oracle diagnostic.
 - [RANKING_REPRESENTATION](research/RANKING_REPRESENTATION.md): sharp obstruction size, explicit forbidden-pattern limits and simultaneous confidence regions.
 - [JOINT_RANKING](research/JOINT_RANKING.md): exact joint order feasibility, pairwise noncomposition and aggregate certificates.
@@ -41,4 +42,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v2.4: B39–B41 derive simultaneous norm discrepancy O(sqrt(r log(n)/n)) for bounded fitted contrast class of certified rank r, hybrid B38/B39 confidence region, and rank-one root-n lower scale with known reduced functions. Corrected B31 score Bernstein constant. Executed JS: 300 algebra checks, 6 lower-bound cases, 16 radius comparisons, 800 seeded oracle sampling replicates and 264,800 finite grid directions; zero grid-bound violations, conservative bounds, not nominal coverage validation. No independent full checkout/CI or learned-nuisance benchmark. Classical tools; recent preprint on joint Rashomon verdicts overlaps with generic certification, novelty unverified. Next: pre-register target-matched falsification with learned reduced regressions and honest radii; stop geometry-only extensions. See SIMULTANEOUS_NORM and NORTH_STAR.
+v2.5 [negative result]: locked protocol commit 3a0fd59; 1,600 train/evaluation draws over four finite laws and four n per split. B31/B38/B40/oracle B31 each evaluated 72,000 queries, correct decisions 5,666/2,158/2,670/12,521; zero wrong, zero near-threshold decisions (16,800 queries each). B40 failed prespecified utility criteria at every n<=32768 per split. Stronger norm bound did not yield practical certificate gain; rare-cell and oracle conservatism persist. Suspend current practical flagship and full-reference submission candidate; preserve B26–B41. No independent checkout/CI, joint-order benchmark, external method comparison or real data. Coarse runtime not interpretable. See FALSIFICATION_RESULTS and NORTH_STAR; no venue readiness.
