@@ -236,3 +236,9 @@ No full proof-level novelty exclusion; unbounded loss/density-ratio arguments ar
 - [Bregman Divergence Bounds and Universality Properties of the Logarithmic Loss](https://arxiv.org/abs/1810.07014): retrieved abstract establishes related regret comparisons.
 - [Conditional permutation importance revisited](https://pmc.ncbi.nlm.nih.gov/articles/PMC7362659/) and [Conditional variable importance for random forests](https://pmc.ncbi.nlm.nih.gov/articles/PMC2491635/): established conditional permutation methods.
 No full proof-level comparison this turn. F3–F5 specialize classical convex duality, recession and local curvature to PFI; fixed-law counterexample is not proof of novelty.
+
+## Clipping and calibration — 2026-12-01
+- [Bach, Self-concordant analysis for logistic regression](https://arxiv.org/abs/0910.4627), [Adaptivity of Averaged SGD to Local Strong Convexity](https://jmlr.org/beta/papers/v15/bach14a.html): retrieved abstracts; established generalized logistic curvature analysis, used in F6.
+- [Classifier calibration: a survey](https://doi.org/10.1007/s10994-023-06336-7): indexed excerpt on proper scoring rules and probability calibration. F8 uses the population conditional-expectation identity, not empirical calibration metrics.
+- [Conditional permutation importance revisited](https://pmc.ncbi.nlm.nih.gov/articles/PMC7362659/): retrieved indexed excerpt on conditional permutation.
+No full proof-level exclusion. F6–F8 are scoped derivations using established tools; no priority claim. Suspend standalone loss-semantics direction.
