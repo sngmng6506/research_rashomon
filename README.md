@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [SYMMETRY_STABILITY](research/SYMMETRY_STABILITY.md): orbit-wise stability ceilings, label preference audit and near-symmetry bound.
 - [TRANSITION_BARRIER](research/TRANSITION_BARRIER.md): exploratory continuous sparse-model replacement and exact feature-budget/risk curve.
 - [FALSIFICATION_PROTOCOL](research/FALSIFICATION_PROTOCOL.md) / [FALSIFICATION_RESULTS](research/FALSIFICATION_RESULTS.md): locked learned-nuisance study; failed utility gate.
 - [SIMULTANEOUS_NORM](research/SIMULTANEOUS_NORM.md): rank-aware simultaneous norm bounds, hybrid certificate, root-n lower scale and oracle diagnostic.
@@ -43,4 +44,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v2.6: retain v2.5 failed utility gate and suspend full-reference submission candidate. D1–D2 explore continuous resource-constrained model replacement: support-intersection graph minimax connectivity and exact peak-risk curve for two disjoint k-feature Gaussian blocks with nearly identical optimal predictions. Every temporary budget q<2k has positive barrier in this family; q=2k permits zero excess-risk transition. Executed JS: 13,456 support risk checks, 100 minimax graph cases, 80 positive barrier checks. No independent checkout/CI, sampled-data benchmark, or proof-level novelty exclusion. Existing mode connectivity/sparse optimization overlap; continuity may be unnecessary for actual deployment. Next: justify a concrete continuous replacement constraint and compare prior art, or suspend. See TRANSITION_BARRIER and NORTH_STAR.
+v2.7: suspend continuous transition branch (practical continuity requirement not established); v2.5 negative result retained. E1–E4 derive orbit-based support agreement/fidelity ceilings, Gaussian equal-risk near-identical prediction example, relabel-and-undo stability decomposition, and TV-ball collision bound under near symmetry. Executed JS: 45 symmetry checks, 180 Gaussian checks, 42 TV configurations, 8,400 orbit inequality checks. Classical mechanisms, no novelty established. No CI or empirical selector benchmark. Next: controlled known-symmetry audit with genuine distinguished-signal controls and correlated-feature stability baselines; suspend if no substantive gain. See SYMMETRY_STABILITY and NORTH_STAR.
