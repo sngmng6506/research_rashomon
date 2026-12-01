@@ -13,7 +13,8 @@ Theory first; predictive performance is a control or validation, not the primary
 - [EXPLANATION_CERTIFICATES](research/EXPLANATION_CERTIFICATES.md): support duality, full-rank sparse counterexample, witness completeness.
 - [RISK_EXPLANATION_STABILITY](research/RISK_EXPLANATION_STABILITY.md): sparse boundary counterexample, estimation impossibility, stable disagreement threshold profile.
 - [THRESHOLD_INFERENCE](research/THRESHOLD_INFERENCE.md): paired confidence bounds, local reduction, local and worst-case lower bounds.
+- [POPULATION_EXPLANATIONS](research/POPULATION_EXPLANATIONS.md): joint loss-law nonidentifiability of PFI, reverse boundary lower bound, joint tolerance bands.
 - [AGENTS](AGENTS.md): compact research-record policy.
 
-## Status (2026-11-30)
-Theory v0.6: finite-class threshold inference admits local paired-loss reduction and variance lower bound under separation; a competing-witness star example has matched worst-case log(K) complexity. `python experiments/threshold_complexity.py`: 291 finite graphs and 12 exact mixture enumerations passed locally. Generic finite-class min/max inference suspended as primary novelty due to classical overlap. Next: population-dependent explanation distances, joint risk/explanation boundaries, explanation-specific identifiability; compare MCR descriptor corrections. No empirical benchmark or conference readiness established.
+## Status (2026-12-01)
+Theory v0.7: identical joint candidate-loss distributions can conceal different PFI disagreement thresholds even with full-rank bounded features. Full-data uniform estimation also fails at an explanation eligibility boundary. Joint tolerance bands are classical; MCR/RID already handle population-dependent descriptors. `python experiments/joint_pfi.py`: 99 exact rational populations passed locally. Next: minimal observable information for PFI disagreement and sufficiency conditions; reject generic moment algebra as main novelty. No empirical benchmark or conference readiness established.
