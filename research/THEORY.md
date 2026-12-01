@@ -26,10 +26,13 @@ With fixed positive-definite information M, one observation direction x adds xx^
 ## T6 [DERIVED] Claim transport under covariate shift
 Exact Rashomon membership transfer and identical joint loss laws do not imply transfer of unanimous explanation claims (group PFI rankings). See EXPLANATION_TRANSPORT V1. Under TV(P,Q)<=delta, a source margin of Omega(delta) is necessary and sufficient (order-wise) for claim stability when membership is preserved. The bound is classical TV applied to switched losses; V1 shows it is tight. Additive structure plus group-restricted shifts allow replacement of delta by the group-marginal TV. Membership stability results (Hsu et al. ICML 2026, RID) do not imply claim stability.
 
+## T7 [DERIVED negative] Finite-class risk coupling does not improve the order
+Let F be the three-model class of V1. For every h in (0,1/8], the covariate shift between p=1/4-h and p=1/4+h has TV=2h, identical joint loss law on F, and identical R_eps for every eps in [0,1/4). The group-PFI contrast I_G - I_H equals 2(p-1/4) for both near-optimal models, hence changes by 4h = 2·TV. Therefore exact preservation of the candidate loss law does not force the contrast change to be o(delta). The V2 independent-inflation bound O(delta) is order-sharp even under this coupling. No asymptotic improvement is available from requiring the reweighting to preserve risks of a finite candidate class. This rejects the order-improvement half of the north-star conjecture; constants and moment-constrained families remain open.
+
 ## Candidate [HYPOTHESIS, not accepted]
 Investigate the cost of certifying *joint explanation claims* from admissible data/evidence when competing near-optimal models disagree: distinguish irreducible ambiguity, insufficient information, and uncertainty due to model/target shift. A meaningful contribution must go beyond standard constrained risk gaps, confidence sets, partial orders, c-optimal design and active learning. A possible target is non-linear/nonconvex or model-class-robust claims with an explicit evidence model and matching impossibility/achievability; no theorem yet.
 
 ## Next gate
-1. Audit full papers on shift-stable Rashomon sets and distributionally robust explanations for any sharper claim-level certificates.
-2. Extend beyond marginal group PFI to other functionals where classical TV may not be tight.
-3. Only pursue new bounds if a concrete setting shows Omega(delta) is avoidable for a non-trivial reason.
+1. Moment-constrained shifts: determine whether preserving a declared finite set of moments can force a group-PFI contrast change o(delta) or a strictly smaller leading constant than unrestricted TV, with a rate not implied by classical perturbation bounds.
+2. If every such moment constraint reduces to a TV or Wasserstein constraint already covered classically, reject the revised conjecture.
+3. Do not reopen unrestricted risk-coupling; T7 closes it.
