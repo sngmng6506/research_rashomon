@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [JOINT_SUMMARY_IDENTIFICATION](research/JOINT_SUMMARY_IDENTIFICATION.md): sharp joint summary bounds and exact coordinate query complexity.
 - [SUMMARY_IDENTIFICATION](research/SUMMARY_IDENTIFICATION.md): sharp threshold interval from separate risk summaries and paired score information.
 - [UNKNOWN_DESIGN_DETECTION](research/UNKNOWN_DESIGN_DETECTION.md): detection-only sample bound under hidden parity dependence.
 - [DIRECTION_SELECTION_PROTOCOL](research/DIRECTION_SELECTION_PROTOCOL.md) / [DIRECTION_SELECTION](research/DIRECTION_SELECTION.md): matched direction-learning test, invariant full-norm comparator.
@@ -65,4 +66,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.8: sharp full-reference conditional-PFI consensus threshold interval given exact separate full/reduced risk summaries and outcome variance. Classical PSD bound, attained by grouped conditional regression laws with fixed score/outcome marginals. Paired oracle reduced predictions suffice to identify remaining cross moment. 225 geometry, 225 conditional mean, 675 independent donor endpoint checks executed in discrete analog. No learned regression inference, real-data study, independent CI, actual sharing constraint or novelty claim. Earlier negative gates retained. See SUMMARY_IDENTIFICATION. No conference readiness.
+v4.9: grouped Gaussian residual Gram construction establishes attainable closure under exact risk summaries; sharp complete-order threshold inf/sup and worst-case exact coordinate query counts d-1 for full-order verdict, d(d-1)/2 for all pair thresholds. Executed 90 summary settings, 1439 realization checks, 14280 pair checks, 713 query checks. Strong grouped redundancy and exact moment-query assumptions; no raw-sample/bit complexity claim, learned models, independent CI, real application or established novelty. Prior gates unchanged; close summary diagnostics. See JOINT_SUMMARY_IDENTIFICATION. No conference readiness.
