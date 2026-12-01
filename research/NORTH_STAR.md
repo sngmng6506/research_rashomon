@@ -32,4 +32,5 @@ Killed by T11. Extended: the unanimity gap on a finite class is the minimum of f
 ## Program status
 Closed. No open conjecture. No replacement is proposed: every formulation of claim transport for group-PFI on a finite class reduced to a classical IPM, and the only retained non-classical statement is the separation V1/T6.
 
-A new program would need a question that is not about the modulus of finitely many expectations of fixed data functions. None is stated here.
+## Attack recheck
+A further attack found no open conjecture to prove or kill. Reopening would require a question outside moduli of finitely many expectations of fixed data functions. None is stated. Closure stands. No replacement inside this program.
