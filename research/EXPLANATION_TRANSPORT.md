@@ -11,16 +11,8 @@ For fixed model f, a marginal group PFI is a switched loss expectation under P x
 ## V3 [VERIFIED exact arithmetic]
 experiments/shift_claim.py executed locally: 12 source/target pairs, h=2^-k, k=3..14; identical supports, conditional mechanism, loss-vector laws, PFI formula and exact density-ratio/TV checks passed. Not an empirical ML benchmark.
 
-## V4 [DERIVED] Claim stability is strictly stronger than membership stability
-Hsu et al. (ICML 2026) and RID study stability of Rashomon membership or the distribution of reliance under data shifts.
-V1 shows that exact membership transfer (R_eps(P)=R_eps(Q)) and identical joint loss laws do not imply transfer of unanimous group-PFI rankings.
-Thus membership stability does not entail explanation-claim stability.
-The separation holds for pure covariate shifts with bounded density ratios and vanishing TV distance.
-This does not contradict prior membership results; it identifies an additional requirement (source margin Omega(delta)) for claim transport.
+## V4 [DERIVED, scoped] Membership stability does not imply claim stability
+V1 separates exact membership transfer and unanimous group-PFI ranking transfer. The classical bounded-loss TV upper bound is order-sharp in the V1 family. It is not a necessary linear margin for every source or class, and does not establish the converse implication. Group-marginal-only and local/conditional PFI extensions require separate assumptions and proof.
 
-Under general covariate shifts the certificate requires source margin Omega(delta) and is order-wise sharp by the V1 construction.
-Under additive models with group-restricted shifts the TV distance may be replaced by the group-marginal TV delta_G; the Omega(delta_G) lower bound remains tight.
-Local/conditional group-PFI claims are at least as fragile (same order, potentially worse constants).
-
-## Gate [UPDATED]
-Sharp certificates for unanimous explanation claims under risk-constrained covariate shifts reduce to classical TV (or projected TV) margin requirements. No improvement beyond independent inflation found in the linear/squared-loss setting. Membership stability (Hsu, RID) is insufficient for claim stability. Novelty is the explicit separation, not a new quantitative bound. No conference readiness.
+## Gate [UPDATED 2026-12-01]
+See [TRANSPORT_AUDIT](TRANSPORT_AUDIT.md): exact loss-law preservation can force sharp quadratic rather than linear change in a unanimous PFI margin for another source and class. This refutes blanket closure, not the V1 worst-case result. Compare second-order sensitivity literature before claiming novelty.
