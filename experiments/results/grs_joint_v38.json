@@ -1,0 +1,127 @@
+{
+  "search_sha": "12e61f0b83cb7666f33b5bfaf88af590c1a51d62",
+  "combo_sha": "063c099f3047eb41b675776a5879386d8236d2fc",
+  "numpy": "2.3.5",
+  "rows": [
+    {
+      "case": "correlated_zero",
+      "delta": 0.1,
+      "total": 36,
+      "valid": 36,
+      "valid_min": 1.6206000000000005,
+      "normalized_min": 1.6,
+      "full_min": -3.6285703353605214,
+      "euclidean_lower": 1.4371358956195555
+    },
+    {
+      "case": "correlated_zero",
+      "delta": 0.05,
+      "total": 76,
+      "valid": 76,
+      "valid_min": 1.6102000000000016,
+      "normalized_min": 1.6,
+      "full_min": -3.6285703353605214,
+      "euclidean_lower": 1.4371358956195555
+    },
+    {
+      "case": "correlated_zero",
+      "delta": 0.02,
+      "total": 196,
+      "valid": 196,
+      "valid_min": 1.604200000000004,
+      "normalized_min": 1.5999999999999999,
+      "full_min": -3.6285703353605214,
+      "euclidean_lower": 1.4371358956195555
+    },
+    {
+      "case": "correlated_zero",
+      "delta": 0.01,
+      "total": 396,
+      "valid": 396,
+      "valid_min": 1.602200000000007,
+      "normalized_min": 1.5999999999999999,
+      "full_min": -3.6285703353605214,
+      "euclidean_lower": 1.4371358956195555
+    },
+    {
+      "case": "independent_dense",
+      "delta": 0.1,
+      "total": 36,
+      "valid": 36,
+      "valid_min": -0.03490999999999744,
+      "normalized_min": -0.03499579883775938,
+      "full_min": -0.03529411764705878,
+      "euclidean_lower": -0.03529411764705878
+    },
+    {
+      "case": "independent_dense",
+      "delta": 0.05,
+      "total": 76,
+      "valid": 76,
+      "valid_min": -0.0351999999999939,
+      "normalized_min": -0.03529411764705883,
+      "full_min": -0.03529411764705878,
+      "euclidean_lower": -0.03529411764705878
+    },
+    {
+      "case": "independent_dense",
+      "delta": 0.02,
+      "total": 196,
+      "valid": 196,
+      "valid_min": -0.035239999999990175,
+      "normalized_min": -0.03528199540790113,
+      "full_min": -0.03529411764705878,
+      "euclidean_lower": -0.03529411764705878
+    },
+    {
+      "case": "independent_dense",
+      "delta": 0.01,
+      "total": 396,
+      "valid": 396,
+      "valid_min": -0.03523999999998698,
+      "normalized_min": -0.035294117647058816,
+      "full_min": -0.03529411764705878,
+      "euclidean_lower": -0.03529411764705878
+    },
+    {
+      "case": "correlated_dense",
+      "delta": 0.1,
+      "total": 36,
+      "valid": 18,
+      "valid_min": 1.3609072000000004,
+      "normalized_min": -4.211422095198382,
+      "full_min": -4.211427239036356,
+      "euclidean_lower": 1.3608520693727546
+    },
+    {
+      "case": "correlated_dense",
+      "delta": 0.05,
+      "total": 76,
+      "valid": 38,
+      "valid_min": 1.360907200000002,
+      "normalized_min": -4.211422095198379,
+      "full_min": -4.211427239036356,
+      "euclidean_lower": 1.3608520693727546
+    },
+    {
+      "case": "correlated_dense",
+      "delta": 0.02,
+      "total": 196,
+      "valid": 98,
+      "valid_min": 1.3609072000000038,
+      "normalized_min": -4.21142209519837,
+      "full_min": -4.211427239036356,
+      "euclidean_lower": 1.3608520693727546
+    },
+    {
+      "case": "correlated_dense",
+      "delta": 0.01,
+      "total": 396,
+      "valid": 198,
+      "valid_min": 1.360907200000008,
+      "normalized_min": -4.211422095198384,
+      "full_min": -4.211427239036356,
+      "euclidean_lower": 1.3608520693727546
+    }
+  ]
+}
