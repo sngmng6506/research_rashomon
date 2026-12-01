@@ -1,0 +1,35 @@
+# Full-reference margin inference v2.0 — 2026-12-01
+
+Scope: squared population loss, conditional difference-PFI, full reference class L2(P_X), positive additive excess-risk tolerance eps relative to the Bayes optimum, Y in L2. No assumption that the fitted GAM contains the true Bayes mean. Individual or pairwise global importance, not causal or local attribution. The full class includes arbitrary L2 functions and may be broader than a desired practical reference.
+
+## B26 [DERIVED] Full-reference ranking margin needs only two reduced regressions
+Let m=E[Y|X], T_j=E[.|X_-j], A=T_k-T_j (self-adjoint contraction), u=T_k m=E[Y|X_-k], v=T_j m=E[Y|X_-j]. Set C=||u||^2-||v||^2, Q=||u-v||^2. The exact minimum of I_j(f)-I_k(f) over the full Bayes-relative Rashomon ball ||f-m||^2<=eps is
+M_full=2(C-sqrt(eps Q)).
+Proof: B2 gives contrast 2<Am,f>. The ball minimum equals 2<m,Am>-2 sqrt(eps)||Am||, attained by f=m-sqrt(eps) Am/||Am|| when Am!=0. Orthogonal projections imply <m,Am>=||T_k m||^2-||T_j m||^2. If Q=0, C=0 and every contrast is zero. For Q>0, strict positive consensus iff C>sqrt(eps Q), and if C>0 its exact loss-of-consensus threshold is eps*=C^2/Q (equality gives a tie). Neither full m nor the rich Rashomon set needs to be fitted to evaluate this population target, although u,v must be estimated. C is the difference of oracle reduced-model predictiveness values (classical variable importance); Q depends on their joint prediction geometry. For an absolute risk budget L_V*+eps rather than Bayes-relative eps, replace eps by eps+G, G=L_V*-L_Bayes*=||m-Pi_V m||^2. This requires an upper bound on G for a conservative certificate. Do not confuse the two tolerances.
+
+For misspecified restricted V with p=Pi_V m, r=m-p, tau=||r||, M_V=2<p,Am>-2 sqrt(eps)||Pi_V Am||. Exact difference at equal relative tolerances:
+M_V-M_full=-2<r,Am>+2 sqrt(eps)(||Am||-||Pi_V Am||).
+It need not be nonnegative (different centers). Put a=||Pi_V Ap||, b=||(I-Pi_V)Ap||, ell=||(I-Pi_V)A Pi_V||. Self-adjointness gives ||Pi_V Ar||<=ell tau. With proxy M_proxy=2<p,Ap>-2 sqrt(eps)a, the full margin is bounded below by
+2<p,Ap>-4 b tau-2 tau^2-2 sqrt(eps) sqrt((a+ell tau)^2+(b+tau)^2).
+Invariance of V for A gives b=ell=0, so the discrepancy M_proxy-M_full is at most 2 tau^2+2 sqrt(eps)(sqrt(a^2+tau^2)-a); quadratic in tau when a>0, only linear in tau in general when a=0. Sharp worst-case example: independent Rademachers, V=additive space, j=1,k=2, p=x1, r=tau x2 x3; A p=p, A r=-r, so upper bound attained exactly (a=1). If p=x3 instead, a=0 and the linear term is attained. This is elementary orthogonal geometry; no generic quadratic robustness claim under misspecification.
+
+## B27 [DERIVED baseline] One-sided orthogonal score for the full margin
+For bounded |Y|<=B, split training and independent evaluation samples. Train uhat(X_-k), vhat(X_-j) clipped to [-B,B]. Let d=u-v, a=T_k d, b=T_j d; train ahat(X_-k), bhat(X_-j) clipped to [-2B,2B]. These can be learned by regressions on cross-fitted estimates of d, but no nuisance rate is assumed here. All fitted functions are fixed conditional on training, independent of evaluation observations. Define
+S_C=2Y(uhat-vhat)-uhat^2+vhat^2,
+S_Q=(uhat-vhat)^2+2 ahat(Y-uhat)-2 bhat(Y-vhat).
+Write du=uhat-u, dv=vhat-v, da=ahat-a, db=bhat-b. Exact conditional-on-training expectation identities:
+E S_C-C=-||du||^2+||dv||^2,
+E S_Q-Q=||du-dv||^2-2<da,du>+2<db,dv>.
+Proof: use Y-u orthogonal to any X_-k measurable function, similarly for v; expand squared difference and cancel <d,du>=<a,du>, <d,dv>=<b,dv>. All norms under P_X. Notably the leading squared error term in S_Q is nonnegative and helps an UPPER bound on Q only if accounted for correctly: Q <= E S_Q+2||da||||du||+2||db||||dv||, with no extra squared-error penalty needed for this direction. C >= E S_C-||dv||^2. Thus the desired lower confidence bound for M_full uses one-sided bias bounds with only products of nuisance errors for Q; no claim of double robustness of the entire margin (C still has an error term).
+For known/independently certified error radii e_u,e_v,e_a,e_b, define on n evaluation observations
+C_lo=mean(S_C)-t_C-e_v^2,
+Q_hi=max(0,mean(S_Q)+t_Q+2 e_a e_u+2 e_b e_v).
+|S_C|<=5 B^2 (safe), |S_Q|<=20 B^2 (safe). Hoeffding with t_C=5 B^2 sqrt(2 log(2/alpha)/n), t_Q=20 B^2 sqrt(2 log(2/alpha)/n) yields both one-sided deviations with probability >=1-alpha (one-sided union bound). If radii jointly valid with probability >=1-beta, unconditional coverage >=1-alpha-beta, even if their event is not independent. Then
+M_full >= 2(C_lo-sqrt(eps Q_hi)).
+For C_lo>0 and Q_hi>0, eps<C_lo^2/Q_hi certifies all full-reference near-optimal models rank j above k; if Q_hi=0 with a positive C_lo the joint event is impossible (Q=0 implies C=0), so abstain in this inconsistent case. Swap j,k to certify opposite ranking. Bonferroni or simultaneous bounds needed over multiple pairs and data-dependent pair selection. Error radii cannot simply be replaced with validation RMSE against Y: irreducible noise confounds conditional mean error. Bounds are conditional on certified nuisance quality, not automatically valid with arbitrary ML fits. At fixed Q bounded away from zero, root-n score fluctuation and o(n^-1/2) nuisance products/squares yield root-n scale; near Q=0 square-root conversion can lose a rate. No efficiency or minimax claim.
+
+## B28 [DECISION] Why this direction matters and its prior-art gate
+B26 directly reduces the full-reference ranking certificate to reduced regressions even if the GAM is misspecified. B27 gives a sample-split baseline and an exact one-sided nuisance-bias identity, not new general orthogonal-score theory. The oracle predictiveness difference C is closely related to Williamson et al., A General Framework for Inference on Algorithm-Agnostic Variable Importance (JASA 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10652709/). Fisher et al. (JMLR 2019, https://pmc.ncbi.nlm.nih.gov/articles/PMC8323609/) explicitly discuss conditional model reliance and misspecification; Laberge et al. (JMLR 2023, https://www.jmlr.org/beta/papers/v24/23-0149.html) study consensus statements. Actual search results and HTML excerpts screened; no theorem-level novelty exclusion. The potentially useful target is the exact full-class tolerance threshold, with joint reduced-regression geometry Q rather than ordinary oracle importance alone. Next: compare directly with existing full-class importance bounds, derive honest nondegenerate/degenerate threshold inference and a feasible nuisance-radius or asymptotic cross-fitting procedure. If the method reduces entirely to standard variable importance inference, record that and consolidate. No submission readiness.
+
+## Verification
+experiments/full_reference_margin.mjs: underlying JS function executed before commit: 300 direct conditional switching/attainment cases, 300 score expectation identities, 300 one-sided population inequalities, 24 sharp invariant misspecification cases. Seeded finite-support numerical checks with tolerance 1e-9, not statistical coverage, not an empirical performance benchmark. No independent full checkout/CI.
