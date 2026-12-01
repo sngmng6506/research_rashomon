@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [RESEARCH_SELECTION](research/RESEARCH_SELECTION.md): consolidated research decisions, direct proof comparison and verified common finite-population oracle.
 - [FROZEN_OUTPUT_ADAPTER](research/FROZEN_OUTPUT_ADAPTER.md): exact convex mask evaluation count and constituent-risk overhead for a frozen quadratic backbone.
 - [NONLINEAR_MASK_FIS](research/NONLINEAR_MASK_FIS.md): exact nonlinear mask interaction sign thresholds and risk-matched explanation gap.
 - [GRS_JOINT_AUDIT](research/GRS_JOINT_AUDIT.md): executed pinned combination generator, joint risk budget limitation and radial normalization control.
@@ -57,4 +58,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.0: I10–I11 reduce convex masked-output representation of quadratic coefficients to classical minimum-rank PSD completion. At most d evaluations suffice for every target; d necessary for preserving mains and deleting all pairs. Exact minimal constituent mean-risk overhead; equal main magnitudes give matched worst-member cost, nonnegative masks require amplitude >=d. Executed 330 seeded targets, 10,890 moment checks, 2,640 prediction checks, 100 donor FIS checks, 310 weighted cost and 310 covariance witness checks. No upstream execution, learned model, latency benchmark, independent CI or established applied interface constraint. Close mask/FISC exploratory branch; all earlier negative gates retained. No conference readiness. See FROZEN_OUTPUT_ADAPTER.
+v4.1: consolidated all research branches; retain B1–B25 as strongest coherent baseline, not a reopened candidate. Executed shared finite-population oracle audit: 2400 conditional-donor endpoint checks, 400 budget conversions, 400 nested inclusions, 80 empty-budget checks, 400 original-mean completion checks and 12 parity cases. Direct JMLR 2023 Eq.26–27 and Appendix B.1.1 proof comparison; fixed-class optimizer established. No new theorem, learned-model experiment, independent checkout (DNS blocked), full CI or novelty claim. All earlier negative gates retained. Stop generic expansion absent concrete applied constraint and prespecified target-matched falsification. No conference readiness.
