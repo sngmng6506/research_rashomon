@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [JOINT_RANKING](research/JOINT_RANKING.md): exact joint order feasibility, pairwise noncomposition and aggregate certificates.
 - [THRESHOLD_IDENTIFIABILITY](research/THRESHOLD_IDENTIFIABILITY.md): oracle-summary separation, weak-direction lower bound and direct norm certificate.
 - [FULL_REFERENCE_MARGIN](research/FULL_REFERENCE_MARGIN.md): exact full-L2 ranking margin, misspecification and one-sided score inference.
 - [APPROXIMATE_GRAPH](research/APPROXIMATE_GRAPH.md): fourth-order Ising range deficit, uniform degree obstruction and learned local completion bound.
@@ -38,4 +39,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v2.1: B29–B31 show identical oracle-importance summaries and optimal risks can yield different full-reference ranking thresholds (9/20 vs 5/4); near-collinear sub-Gaussian family yields nonuniform threshold estimation and honest interval limits. Direct norm concentration provides simultaneous margin bounds with certified nuisance errors; finite-alphabet realization. Executed JS checks: 18 Gaussian moment configurations, 14 weak-direction cases, 1,080 confidence-event implications. No full checkout/CI, coverage or empirical benchmark. Actual Fisher Section 8.2 inspected; Williamson full-text access blocked, indexed excerpt checked. Classical tools; novelty unverified. Next: feasible regularity-based or simultaneous inference with concrete gain beyond generic bounds. See THRESHOLD_IDENTIFIABILITY and NORTH_STAR.
+v2.2: B32–B35 derive adjacent-comparison consensus threshold, exact joint weak-ranking risk cost via reduced-regression Gram QP, a three-feature counterexample to pairwise composition (all pair reversals feasible at eps=2, full reversal costs 44/19), and linear-in-d joint/pair cost gap in a specified family. Aggregate nonnegative contrast provides population impossibility witness and sample-split conditional confidence bound. Executed JS checks: 870 independent order projections, 180 dependent joint QPs/direct switching cases, 36 adjacent-threshold identities, 21 explicit/scaling witnesses. No independent full checkout/CI, empirical or coverage experiment. Retrieved prior-art excerpts; no full theorem-level audit, novelty unverified. Next: joint rank feasibility prior art and useful representation/statistical inference without exhaustive enumeration. See JOINT_RANKING and NORTH_STAR.
