@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [APPROXIMATE_GRAPH](research/APPROXIMATE_GRAPH.md): fourth-order Ising range deficit, uniform degree obstruction and learned local completion bound.
 - [GRAPH_COMPLETENESS](research/GRAPH_COMPLETENESS.md): local blanket completion, propagated interaction order and known-law dimension bound.
 - [ADAPTIVE_COMPLETENESS](research/ADAPTIVE_COMPLETENESS.md): adaptive dimension budgets, list-decoding lower bound and matched sample rate.
 - [MANDATORY_INTERACTIONS](research/MANDATORY_INTERACTIONS.md): sharp interaction-order separation, known-law closure and exact/approximate universal dimension bounds.
@@ -35,4 +36,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v1.8: B19–B22 show exact local completion for original additive means on binary graphical models (dimension <=2d+1), and distinguish recursive uniform completeness. Positive-field Ising paths have exact original completion dimension 2d-1, order 2; recursive ranking completeness forces order d-1 and dimension >=d+1+(d-2)^2, with no exact closure dimension claimed. Zero-field paths remain additive. Executed JS checks: 32,736 conditional identities, 84 local pair checks, 42 zero-field checks, 504 propagation checks, 21 leading-monomial counts. No full checkout/CI or empirical benchmark. Classical Markov/spin-hierarchy mechanisms; novelty unverified. Next: justify recursive uniformity and quantify approximate margin loss, not merely exact interaction degree. See GRAPH_COMPLETENESS and NORTH_STAR.
+v1.9: B23–B25 establish worst scalar conditional-PFI half-width deficit Theta(sqrt(eps) J^4) uniformly in dimension for unit original additive means on positive-field Ising paths, a spectator tensor counterexample to uniform degree-only approximation, and quadratic approximation-gap certificates from learned local conditional means. Executed JS checks: 60 Ising configurations, 210 lower witnesses, 3,320 contrast bounds, 3,320 certificate bounds, 5 tensor cases. No full checkout/CI, empirical benchmark or coverage experiment. Classical mechanisms; novelty unverified. Next: approximately additive/misspecified means and honest actual-margin inference; prioritize original-mean task over unjustified recursive uniformity. See APPROXIMATE_GRAPH and NORTH_STAR.
