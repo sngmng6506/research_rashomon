@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [ADAPTIVE_COMPLETENESS](research/ADAPTIVE_COMPLETENESS.md): adaptive dimension budgets, list-decoding lower bound and matched sample rate.
 - [MANDATORY_INTERACTIONS](research/MANDATORY_INTERACTIONS.md): sharp interaction-order separation, known-law closure and exact/approximate universal dimension bounds.
 - [UNIFORM_COMPLETENESS](research/UNIFORM_COMPLETENESS.md): invariant closure, infinite exact dimension and finite approximate extensions.
 - [COMPLETENESS_INFERENCE](research/COMPLETENESS_INFERENCE.md): joint explanation-set loss, full-data testing obstruction and matched classical rate.
@@ -33,4 +34,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v1.6: B11–B14 establish a full-support parity counterexample with predictive interaction order 1 and conditional-PFI completeness order d-1, a 2d+1-dimensional known-law invariant closure versus exact 2^d-1 universal linear dimension across pairwise-independent parity laws, and an exponential approximate universal dimension lower bound for sufficiently small fixed half-width error. Executed JS checks: 15 projection configurations, 436,800 pointwise operator identities, 15 consensus configurations, 629 parity-subset/direction configurations. No full checkout/CI or empirical benchmark. Classical parity and projection mechanisms; novelty unverified. Next: law-adaptive completeness and direction-discovery costs, compared with noisy parity/Fourier learning. See MANDATORY_INTERACTIONS and NORTH_STAR.
+v1.7: B15–B18 convert explanation half-width accuracy for arbitrary adaptive linear extensions into bounded list size; matched fixed-confidence sample rate Theta(log(M/q)/rho^2) in the specified known-Bayes parity family for q<=M/8, rho<=1/2 and eta<=C/2. Classical list Fano/LPN, not a new general learning rate or unconditional computational hardness. Executed JS checks: 369 weighted projections, 27 trace/list checks, 2,660 enumerated sample outcomes, 90 posterior/Fano checks. No full checkout/CI or empirical benchmark. Next: non-parity graphical dependencies, local Markov-blanket augmentation versus uniform propagated closure. See ADAPTIVE_COMPLETENESS and NORTH_STAR.
