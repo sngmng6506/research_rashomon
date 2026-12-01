@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [UNKNOWN_DESIGN_DETECTION](research/UNKNOWN_DESIGN_DETECTION.md): detection-only sample bound under hidden parity dependence.
 - [DIRECTION_SELECTION_PROTOCOL](research/DIRECTION_SELECTION_PROTOCOL.md) / [DIRECTION_SELECTION](research/DIRECTION_SELECTION.md): matched direction-learning test, invariant full-norm comparator.
 - [DIRECT_LEAKAGE](research/DIRECT_LEAKAGE.md): common-risk missing-width witness and exact fixed-design directional test.
 - [ADEQUACY_POWER](research/ADEQUACY_POWER.md): prospective Gaussian fixed-design power for predictive adequacy alone.
@@ -63,4 +64,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.6: locked known-design Gaussian row-space leakage test comparison. Classical norm chi-square UMP invariant; same-data naive direction selection false positives approach one; valid dense split projection has no advantage over full norm in all 15 dense alternatives. 35 settings, 700,000 paired Gaussian sequence draws, 20 null-size checks. Sparse coordinate max can improve power given basis sparsity. No real data, learned operator, unknown variance, full CI or novelty. All earlier negative gates binding. Close direction-learning diagnostic; no submission readiness. See DIRECTION_SELECTION.
+v4.7: unknown-design detection in existing B15 parity family plus uniform null. Known mean and identical affine risks, but differing full ranking verdicts at specified tolerance. Exact mixture chi-square and max-score upper match log(1+M)/rho^2 order for fixed error. 12189 likelihood, 14856 sequence-summand, 297 geometry checks. No empirical power, real data, independent CI or new statistical machinery. Prior failed gates unchanged; close routine parity/statistical extensions. See UNKNOWN_DESIGN_DETECTION. No conference readiness.
