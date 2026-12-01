@@ -5,6 +5,23 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
+## Current research decision (2026-12-01)
+
+**SUSPENDED — no active manuscript.** The retained question is whether a predictively adequate class preserves the explanation claims of a declared richer reference class under a shared risk cap. B1–B25 are the primary theoretical baseline, not a novelty claim or a validated procedure. See [research selection](research/RESEARCH_SELECTION.md) and [class dependence](research/CLASS_DEPENDENCE.md).
+
+| Evidence | Disposition |
+|---|---|
+| B1–B25, population squared loss and conditional difference-PFI | Retain scoped proofs, counterexamples and finite-population oracle. |
+| v2.5 / v2.8 / v4.2 | Locked empirical gates rejected; no posthoc rescue. See [audit](research/RESEARCH_AUDIT_V50.md). |
+| Common-cap Wisconsin pilot | No eligible nonlogistic model at either fixed cap; comparison infeasible, not evidence of consensus. |
+| Log-loss F6/F6-T | Exact all-budget obstruction, but no meaningful practical approximation failure demonstrated. |
+| External application and utility screens | No documented unmet requirement with matched data and strong comparator failure. |
+| Quantus / CASHomon | Scoped implementation diagnostics; original published-result impact unverified. |
+
+**Resume gate:** a new research increment requires (1) an independently specified decision or substantive open claim, (2) accessible evidence with a declared loss, explanation target and common risk budget, (3) a documented limitation of the nearest strong existing method, and (4) a falsifiable test with independent evaluation. A concrete verified defect may be investigated separately without treating it as a paper candidate. The absence of a new input is a stop condition, not a reason for another routine literature sweep, synthetic variant, retuning or status-only commit. Do not promote mathematical possibility to empirical prevalence or venue readiness.
+
+The detailed historical records below remain intact. This section supersedes historical uses of “Current” and “Active” elsewhere; [NORTH_STAR](research/NORTH_STAR.md) is the enduring question, not a second live status.
+
 ## Living record
 - [QUANTUS_BATCH_AUDIT](research/QUANTUS_BATCH_AUDIT.md): pinned-function component test demonstrates first-batch truncation; benchmark impact and novelty unverified.
 - External XAI screen: [reorientation](research/XAI_REORIENTATION_V55.md), [explanation utility](research/EXPLANATION_UTILITY_V56.md); no active manuscript.
@@ -70,8 +87,8 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_QUERY_INFORMATION](research/RISK_QUERY_INFORMATION.md)
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
-## Status (2026-12-01)
-Current: [common-cap feasibility pilot](research/RESEARCH_SELECTION.md) fit 15 classifiers on Wisconsin data (341/114/114), using empirical marginal group PFI and fixed validation Brier caps +5/+10%. Only two logistic configurations qualify at either cap; no eligible alternative class, so cross-class false consensus is not testable in this pilot. No posthoc retuning or claim of theoretical/clinical validation. Original CASHomon/RID paired arrays not identified; no active manuscript. Earlier negative gates remain binding; resume only on independently motivated decision/cap and matching evidence.
+## Historical status snapshots (2026-12-01)
+Common-cap pilot: [common-cap feasibility pilot](research/RESEARCH_SELECTION.md) fit 15 classifiers on Wisconsin data (341/114/114), using empirical marginal group PFI and fixed validation Brier caps +5/+10%. Only two logistic configurations qualify at either cap; no eligible alternative class, so cross-class false consensus is not testable in this pilot. No posthoc retuning or claim of theoretical/clinical validation. Original CASHomon/RID paired arrays not identified; no active manuscript. Earlier negative gates remain binding; resume only on independently motivated decision/cap and matching evidence.
 
 Occurrence-mechanism screen (suspended): [RESEARCH_SELECTION](research/RESEARCH_SELECTION.md) compares Semenova et al. 2023 (ratio versus volume) and Apicella et al. 2026 preprint (controlled training randomness). At fixed population squared-loss excess budget, mean-preserving outcome noise leaves the set and conditional PFI unchanged; relative risk budgets can widen it mechanically. Classical scope distinction, no new training or active manuscript. No further routine screens without new substantive evidence.
 
