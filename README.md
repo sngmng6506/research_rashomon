@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [ALLOCATION_TOLERANCE](research/ALLOCATION_TOLERANCE.md): complete top-k allocation recovery and sharp utility-distortion example.
 - [CLIPPING_CALIBRATION](research/CLIPPING_CALIBRATION.md): matched tail-dependent clipping rates; exact vs approximate calibration.
 - [LOG_LOSS_STABILITY](research/LOG_LOSS_STABILITY.md): directional overlap criterion, exact dual modulus and fixed-law finite-Fisher counterexample.
 - [CONSOLIDATION](research/CONSOLIDATION.md): question-based research audit and classification loss counterexamples.
@@ -48,4 +49,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v3.1: F6–F8 quantify the Bayes-relative clipping cost, matched clipped explanation-width rates across three power-tail regimes, and exact population calibration continuity versus failure of positive L1 calibration-error tolerances. Executed 60 quadrature budget/bound checks and 300 finite-population Jensen/tail checks. Numerical extrema approximate quadrature laws, not exact continuous-law widths; no model fitting, empirical calibration, full CI or theorem-level novelty audit. Classical mechanisms; suspend standalone loss-semantics flagship, preserve F1–F8 and prior negative gates. See CLIPPING_CALIBRATION and NORTH_STAR. No venue readiness.
+v3.2: G1–G2 show complete recovery of utility-good top-k allocations by one predictive risk tolerance can force Theta(sqrt(k)) worst-case multiplicative utility-regret distortion in balanced oracle populations. Minimum inducing costs quantified even for unrestricted probability scores. Executed 15,030 exhaustive small allocation checks and five scaling constructions (Brier/log loss). Direct FAccT allocation multiplicity and robust contextual decision literature inspected; qualitative mismatch established, no theorem-level novelty exclusion for scoped quantitative result. No independent CI, learned-model experiment or applied requirement for predictive score recovery instead of direct utility optimization. Suspend this direction as standalone flagship, preserve all earlier negative gates. See ALLOCATION_TOLERANCE and NORTH_STAR. No conference readiness.
