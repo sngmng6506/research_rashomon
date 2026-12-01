@@ -1,0 +1,30 @@
+# Joint mask audit v3.8 — 2026-12-01
+
+## Scope and source [VERIFIED]
+Pinned public GRS v0.2.0 commit 27eda13183e44a5cc0179c887746c47c934b14a8. Directly inspected [combination generator](https://github.com/Sichao-Li/generalized_rashomon_set/blob/27eda13183e44a5cc0179c887746c47c934b14a8/src/generalized_rashomon_set/_combinatorics.py), [explainer](https://github.com/Sichao-Li/generalized_rashomon_set/blob/27eda13183e44a5cc0179c887746c47c934b14a8/src/generalized_rashomon_set/_explainer.py), [results](https://github.com/Sichao-Li/generalized_rashomon_set/blob/27eda13183e44a5cc0179c887746c47c934b14a8/src/generalized_rashomon_set/_results.py). Verified local git blob hashes _search.py 12e61f0b83cb7666f33b5bfaf88af590c1a51d62 and _combinatorics.py 063c099f3047eb41b675776a5879386d8236d2fc; executed both original components. Reimplemented the mask-table assembly from explain_interactions (radii=(1.0,), order=2); independently computed exact marginal difference-PFI by all 8x8 row/donor pairs, not the package's permutation RNG. Used exact finite population covariance and independent Rademacher noise as in v3.7. Filtered using actual joint risk just as InteractionCloud.in_rashomon_set does. Out-of-budget evaluated combinations are NOT a package correctness bug: the package explicitly flags them. The interaction stage targets FIS, not certified ranking; we extract singleton scores of joint models for this diagnostic only. No full package import or pipeline run: git clone remains blocked by DNS/network, no original-data or AISTATS algorithm replication, no CI.
+
+## I6 [DERIVED; classical geometry] Additive per-axis budgets need not fill the joint risk ellipsoid
+Let the standardized input covariance S be SPD, b the exact linear Bayes predictor, h a coefficient displacement. Single-coordinate excess risk is h_j^2; any joint mask assembled by splitting eps across coordinates with total split <=eps has ||h||_2^2<=eps (up to the numerical search tolerance). Its actual excess is h^T S h; off-diagonal terms can make this greater OR smaller than eps. Filtering retains feasible points but cannot recover points outside the Euclidean ball. Even a continuous grid with arbitrary budget splits and signs, and dense nonzero b, does not repair the missing part. For two features put c=S b and v=(c1,-c2), contrast 2 v^T(b+h). Every split candidate has contrast >= 2(v^T b-sqrt(eps)||v||_2), while exact full-class min is 2(v^T b-sqrt(eps v^T S^-1 v)). With positive c1,c2 and rho>=0, the Euclidean minimizer moves the two coefficients in opposite directions and is itself risk-feasible; hence this lower bound is attained in the ideal continuous split class for dense b. At rho=.99, b=(1,.1), eps=.04, the split-class minimum is +1.360852069 while full min is -4.211427239. No grid refinement can find this reversal using the specified split budgets <=eps. This concerns the tested default radius, not arbitrary radii>1, general joint mask optimization, nonlinear models, or all GRS variants. Covariance conditioning deteriorates as rho approaches 1.
+
+## I7 [CLASSICAL control] Normalize by joint risk instead of summing single-coordinate costs
+For h!=0 at Bayes-optimal b, transform h to h'=sqrt(eps/(h^T S h))*h. The exact quadratic risk becomes eps. With unrestricted joint multiplicative masks and all b_j nonzero, each h' is representable; every continuous direction is available in the ideal split grid, so the normalized ideal boundary is the full ellipsoid. Finite direction grids remain approximate; a zero reference coefficient remains zero and cannot be recovered by radial scaling. This is elementary ellipsoid radial projection, not a novel query-aware algorithm or a guarantee for nonquadratic/nonconvex risk or a nonoptimal reference. Direct exact contrast optimization (I5) is the strong oracle baseline. No speed claim.
+
+## Results [VERIFIED]
+Python/NumPy 2.3.5. 3 exact eight-atom laws x 4 delta settings (.1,.05,.02,.01), default radius 1. 48 upstream single-coordinate search traces; 2112 joint combination rows (including duplicates); 1760 risk-feasible, 352 outside risk cap. Actual joint loss checked against moment formula; contrast checked against independent-donor enumeration. Normalized nonzero displacement loss checked against eps; lower bounds checked. See JSON and reproduction script. Rows below are at delta=.1:
+|population|joint min among valid|radially normalized min|exact full min|valid/total|
+|---|---:|---:|---:|---:|
+|correlated zero|1.620600|1.600000|-3.628570|36/36|
+|independent dense|-.034910|-.034996|-.035294|36/36|
+|correlated dense|1.360907|-4.211422|-4.211427|18/36|
+For independent dense the existing joint stage already finds the reversal; do not generalize v3.7's single-stage failure. For correlated dense the minimum stays about 1.360907 under all tested grid resolutions, while normalization nearly matches exact optimum (absolute gap ~5.14e-6). For zero support normalization fails structurally. Not a Monte Carlo or fitted-model experiment. The script was executed locally using the previous audit helper, and the exact result values were recorded in JSON.
+
+Reproduce:
+```sh
+git clone https://github.com/Sichao-Li/generalized_rashomon_set.git
+git -C generalized_rashomon_set checkout 27eda13183e44a5cc0179c887746c47c934b14a8
+python experiments/grs_joint_audit.py generalized_rashomon_set/src/generalized_rashomon_set
+```
+Requires NumPy and sibling grs_component_audit.py.
+
+## Decision
+This resolves the dense independent counterexample with existing multi-mask capability, and identifies a separate budget-splitting limitation in correlated inputs. The obvious correction is classical radial normalization in the exact quadratic setting; the package already acknowledges joint masks may leave the risk set. No new flagship, no implication that published FIS conclusions are false. Prior negative gates unchanged. A genuinely new research problem would require a specific nonquadratic or constrained setting with a target-matched existing optimization baseline and a demonstrated gap; do not merely rename radial projection. No venue readiness.
