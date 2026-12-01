@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [REAL_COVARIATE_PROTOCOL](research/REAL_COVARIATE_PROTOCOL.md) / [REAL_COVARIATE_RESULTS](research/REAL_COVARIATE_RESULTS.md): locked real-data descriptive pilot, gate failed.
 - [RESEARCH_SELECTION](research/RESEARCH_SELECTION.md): consolidated research decisions, direct proof comparison and verified common finite-population oracle.
 - [FROZEN_OUTPUT_ADAPTER](research/FROZEN_OUTPUT_ADAPTER.md): exact convex mask evaluation count and constituent-risk overhead for a frozen quadratic backbone.
 - [NONLINEAR_MASK_FIS](research/NONLINEAR_MASK_FIS.md): exact nonlinear mask interaction sign thresholds and risk-matched explanation gap.
@@ -58,4 +59,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.1: consolidated all research branches; retain B1–B25 as strongest coherent baseline, not a reopened candidate. Executed shared finite-population oracle audit: 2400 conditional-donor endpoint checks, 400 budget conversions, 400 nested inclusions, 80 empty-budget checks, 400 original-mean completion checks and 12 parity cases. Direct JMLR 2023 Eq.26–27 and Appendix B.1.1 proof comparison; fixed-class optimizer established. No new theorem, learned-model experiment, independent checkout (DNS blocked), full CI or novelty claim. All earlier negative gates retained. Stop generic expansion absent concrete applied constraint and prespecified target-matched falsification. No conference readiness.
+v4.2: executed locked five-fold Diabetes pilot (442 real observations, four train-median-binarized predictors). 240 actual empirical/known additive mean query cases match direct full formula. At eps=.10, actual-label 13/30 apparent false consensus, completion resolves 8, pairwise 12; zero queries meet full predictive adequacy gate. Known additive mean control 2/30 missed conflicts, neither recovered. Local script and compact all-query verdicts recorded; full numerical JSON reproducible but not uploaded. Empirical cell means noisy, no population/clinical/inference claim, no CI or novel method. All earlier negative gates binding. No manuscript readiness; no tuning or dataset sweeps absent external need.
