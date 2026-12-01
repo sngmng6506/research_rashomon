@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [CONSOLIDATION](research/CONSOLIDATION.md): question-based research audit and classification loss counterexamples.
 - [SYMMETRY_AUDIT_PROTOCOL](research/SYMMETRY_AUDIT_PROTOCOL.md) / [SYMMETRY_AUDIT_RESULTS](research/SYMMETRY_AUDIT_RESULTS.md): locked sparse-selector diagnostic; standalone gate failed.
 - [SYMMETRY_STABILITY](research/SYMMETRY_STABILITY.md): orbit-wise stability ceilings, label preference audit and near-symmetry bound.
 - [TRANSITION_BARRIER](research/TRANSITION_BARRIER.md): exploratory continuous sparse-model replacement and exact feature-budget/risk curve.
@@ -45,4 +46,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v2.8: locked symmetry audit (protocol ff480fe), 1,800 independent draws, 14,400 selected/refitted outputs, 5,400 paired invariance checks. BSS and forward invariant on all draws; deliberate tolerance-first control at n=4096 symmetric law collision .5931 vs .0621 shuffled with MSE .4336 vs .4335. E5 finite-support limit: raw collision 1 vs shuffled 1/16 with same limiting risk. Broken symmetry control shows raw-shuffled gap need not be positive. Existing order-sensitivity literature overlaps. Standalone symmetry gate failed; prior v2.5 and D1–D2 suspensions retained. No independent checkout/CI, LASSO/nonlinear GAM benchmark or external validation. Next: consolidate results by question and proof-level prior-art gate before distinct research direction. No conference readiness.
+v2.9: consolidate research by question; retain all prior negative gates. F1–F2 show unrestricted conditional log-loss PFI contrast can be unbounded at deterministic label atoms even with full input support, and opposite signs diverge at vanishing excess risk along a strictly stochastic near-deterministic family with identical classifications. Brier retains positive consensus for small budgets. Executed 27 direct finite-population switching/budget checks plus sign/decision assertions. Direct MCR bounded-loss and conditional switching sections inspected; no contradiction or established novelty. No full CI or real-data validation. Next: proof-level label-overlap and proper-scoring-rule comparison, or suspend. No venue readiness.
