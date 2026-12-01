@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [METRIC_INVERSION](research/METRIC_INVERSION.md): efficiency-preserving metric inversion control and matched-target check.
 - [EXPLANATION_EVALUATION](research/EXPLANATION_EVALUATION.md): standardized exact-SHAP sensitivity mismatch and semantics-aware regression checks.
 - [ALLOCATION_TOLERANCE](research/ALLOCATION_TOLERANCE.md): complete top-k allocation recovery and sharp utility-distortion example.
 - [CLIPPING_CALIBRATION](research/CLIPPING_CALIBRATION.md): matched tail-dependent clipping rates; exact vs approximate calibration.
@@ -50,4 +51,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v3.3: H1–H3 audit concrete MR1–MR5 definitions in a 2026 metamorphic explanation testing paper. Exact SHAP of the same affine Bayes model on independent standardized inputs can have near-zero or near-one equal-shift rank agreement; near-optimal models can share unsigned top indices yet have opposite responses. Executed 9 mixture configurations, 400 explicit subset-Shapley checks and 10 cross-model witnesses. No empirical explainer comparison or independent CI. Authors already qualify MR violations; classical attribution semantics and impossibility literature overlap. Retain as regression-test specification, not a standalone submission. All earlier negative gates unchanged. No conference readiness.
+v3.4: H4–H5 give an efficiency-preserving deliberately inaccurate SHAP control with perfect MR1 FS/FS_rank, and monotonic two-feature FS improvement while squared SHAP error increases. Executed 75 analytic population configurations, 375 vector checks and 154 general-d arithmetic cases; exact formula outputs retained. No original-dataset replication, trained model or library benchmark, full CI or theorem-level novelty audit. Close as diagnostic; earlier negative gates remain. No conference readiness.
