@@ -15,7 +15,12 @@ If every covariate shift of TV ≤ δ that preserves the joint loss law of a fin
 ## Status [REJECTED on the order-improvement half]
 V1 supplies the matching construction: identical joint loss laws, identical R_ε, TV = 2h, contrast change = 4h = 2·TV. Exact risk coupling does not force o(δ). The independent TV upper bound is order-sharp under the strongest finite-class risk constraint available. See THEORY T7.
 
-## Revised conjecture
+## Revised conjecture [REJECTED]
 Under covariate shifts constrained to preserve a declared finite set of moments (not merely TV and not the full loss law), the sharp modulus of a group-PFI contrast can be strictly smaller than the unrestricted TV modulus, with an explicit moment-determined rate that is not a corollary of TV or of ellipsoid geometry on a fixed design.
 
-Kill criterion for the revision: if every moment constraint that keeps the relevant switched expectations controlled is equivalent to a TV or Wasserstein constraint already covered by classical perturbation bounds, reject.
+Killed by T8: for linear models and squared loss, marginal group-PFI is a polynomial in a finite cross-moment vector. Preserving those moments freezes the functional (modulus 0). Omitting any of them permits a Θ(δ) perturbation at the same TV scale (V1). No intermediate rate exists. The kill criterion applies: the constraint is equivalent to exact preservation of the defining moments, not to a refined classical perturbation bound.
+
+## Replacement conjecture
+For an explanation functional that is not a polynomial in any fixed finite moment vector (conditional group-PFI, or marginal PFI of a non-linear model class whose switched risk depends on the full conditional law), there exist moment constraints of fixed order that keep the Rashomon membership stable while forcing the explanation-contrast modulus to be o(δ) but not identically zero, with the rate determined by the approximation of the functional by its moment projection.
+
+Kill criterion: if every such functional's modulus under moment constraints of order k is either 0 or Θ(δ) with no dependence on k, or if the rate is identical to the modulus of the best degree-k polynomial approximation under TV, reject as classical approximation theory.
