@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [LOG_LOSS_STABILITY](research/LOG_LOSS_STABILITY.md): directional overlap criterion, exact dual modulus and fixed-law finite-Fisher counterexample.
 - [CONSOLIDATION](research/CONSOLIDATION.md): question-based research audit and classification loss counterexamples.
 - [SYMMETRY_AUDIT_PROTOCOL](research/SYMMETRY_AUDIT_PROTOCOL.md) / [SYMMETRY_AUDIT_RESULTS](research/SYMMETRY_AUDIT_RESULTS.md): locked sparse-selector diagnostic; standalone gate failed.
 - [SYMMETRY_STABILITY](research/SYMMETRY_STABILITY.md): orbit-wise stability ceilings, label preference audit and near-symmetry bound.
@@ -46,4 +47,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v2.9: consolidate research by question; retain all prior negative gates. F1–F2 show unrestricted conditional log-loss PFI contrast can be unbounded at deterministic label atoms even with full input support, and opposite signs diverge at vanishing excess risk along a strictly stochastic near-deterministic family with identical classifications. Brier retains positive consensus for small budgets. Executed 27 direct finite-population switching/budget checks plus sign/decision assertions. Direct MCR bounded-loss and conditional switching sections inspected; no contradiction or established novelty. No full CI or real-data validation. Next: proof-level label-overlap and proper-scoring-rule comparison, or suspend. No venue readiness.
+v3.0: F3–F5 characterize unrestricted conditional log-loss PFI contrast boundedness and continuity via directional essential-ratio bounds, give exact convex dual and local Fisher scale, and show a fixed strictly stochastic independent-input law with finite Fisher quantity but infinite two-sided contrast range. Executed 60 finite-law dual checks, 10 local checks and 48 integrated spike checks; first numerical bracket failed for extreme large budgets, revised grid explicitly limited. No full CI, model fitting or proof-level novelty audit. Classical mechanisms, no submission candidate; earlier negative gates unchanged. See LOG_LOSS_STABILITY and NORTH_STAR.
