@@ -61,4 +61,4 @@ In a nonconvex class the explanation width can jump when a new branch's excess r
 None. Finite-class smooth functions of expectations, including nonconvex branch entry, are closed.
 
 ## Closed
-T7--T15. Do not reopen. Attack recheck: no open conjecture; closure stands.
+T7--T15. Do not reopen. Third consecutive attack without an open conjecture; closure stands. No replacement inside this program.
