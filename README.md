@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [APPROXIMATE_TRANSPORT](research/APPROXIMATE_TRANSPORT.md): approximate risk constraints, matched two-parameter modulus, tied active margins.
 - [TRANSPORT_AUDIT](research/TRANSPORT_AUDIT.md): review of 39 commits, counterexamples, sharp quadratic transport and validation.
 - [NORTH_STAR](research/NORTH_STAR.md): question, successive conjectures, rejections, current replacement.
 - [PAPER_SKETCH](research/PAPER_SKETCH.md): honest one-page sketch; no main theorem yet.
@@ -26,4 +27,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-Reviewed 39 commits from b854177 through 574afc1. Preserved V1 and scoped negative results; corrected overly broad T10/T11/T14/T15 closure claims and related scope. A1 establishes sharp quadratic unanimous-PFI margin variation under exact loss-law preservation versus linear variation under membership preservation alone. A2 gives a finite-support local derivative criterion. Deterministic JS checks: 304 loss-preserving and 32 membership-only cases passed (underlying test function executed, no full checkout/CI). Reopen only the constrained transport question; existing second-order sensitivity literature may subsume it. No established novelty, empirical benchmark or conference readiness. See TRANSPORT_AUDIT and NORTH_STAR.
+v1.0: preserved the transport audit and scoped quadratic counterexample. A3–A5 derive a classical LP first-order sensitivity formula with quadratic remainder, matched Theta(min(delta,r)+delta^2) rate in A1, and tied active-model criteria. Executed JS checks: 187 (delta,r) witness configurations, 2,000 seeded mass-transfer populations, 65 abstract tie checks. No full checkout/CI or empirical benchmark. General optimization novelty not established. Next: honest statistical certification of unknown first-order cancellation and comparison with second-order U-statistic/influence-function theory. See APPROXIMATE_TRANSPORT and NORTH_STAR.
