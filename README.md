@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [GRS_COMPONENT_AUDIT](research/GRS_COMPONENT_AUDIT.md): executed SHA-pinned upstream single-mask search and independent dense-control failure.
 - [MASK_FAMILY_AUDIT](research/MASK_FAMILY_AUDIT.md): exact singleton FER and rank undercoverage of a published zero-noise mask family.
 - [SAMPLING_ADEQUACY](research/SAMPLING_ADEQUACY.md): uniform sampling dimension penalty and marginal coverage versus ranking consensus.
 - [METRIC_INVERSION](research/METRIC_INVERSION.md): efficiency-preserving metric inversion control and matched-target check.
@@ -53,4 +54,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v3.6: I4 directly audits AISTATS 2026 cached Eq. 7–14. Optimal linear reference with correlated inputs can have zero-noise mask/full first-order FER ratio tending to zero and miss a feasible rank reversal. Executed 21,021 mask grid checks, 172,032 full boundary moment checks, 21 exact feature-2 extrema and 11 feasible swap witnesses. Original code not located, PDF screenshot blocked, no GRS replication, training, full CI or established novelty. Authors acknowledge subset inclusion. All previous negative gates retained; no standalone paper or venue readiness.
+v3.7: located author GRS v0.2.0 release and provenance commit 27eda13. Executed SHA-verified upstream greedy_mask_search with minimal adapters on two exact eight-atom populations, 88 returned rows checked. Correlated zero reference and independent dense reference both miss full-class rank reversal; dense case nearly recovers marginal FER and joint mask realizes exact witness. Full package download/install failed; no interaction-stage, original-data or AISTATS replication, no full CI or established novelty. Known geometric limitation verified at component level; retain all prior negative gates. See GRS_COMPONENT_AUDIT. No venue readiness.
