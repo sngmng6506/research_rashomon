@@ -1,0 +1,259 @@
+{
+  "seed": 20261204,
+  "targets": 330,
+  "momentChecks": 10890,
+  "predChecks": 2640,
+  "fisChecks": 100,
+  "costChecks": 310,
+  "rankChecks": 310,
+  "rows": [
+    {
+      "d": 2,
+      "passes": 2,
+      "finalRisk": 0.04,
+      "minMeanComponentRisk": 2.04,
+      "ratio": 51,
+      "nonnegativeAmplitude": 2
+    },
+    {
+      "d": 3,
+      "passes": 3,
+      "finalRisk": 0.12,
+      "minMeanComponentRisk": 6.12,
+      "ratio": 51,
+      "nonnegativeAmplitude": 3
+    },
+    {
+      "d": 4,
+      "passes": 4,
+      "finalRisk": 0.24,
+      "minMeanComponentRisk": 12.24,
+      "ratio": 51,
+      "nonnegativeAmplitude": 4
+    },
+    {
+      "d": 5,
+      "passes": 5,
+      "finalRisk": 0.4,
+      "minMeanComponentRisk": 20.4,
+      "ratio": 50.99999999999999,
+      "nonnegativeAmplitude": 5
+    },
+    {
+      "d": 6,
+      "passes": 6,
+      "finalRisk": 0.6,
+      "minMeanComponentRisk": 30.6,
+      "ratio": 51.00000000000001,
+      "nonnegativeAmplitude": 6
+    },
+    {
+      "d": 7,
+      "passes": 7,
+      "finalRisk": 0.8400000000000001,
+      "minMeanComponentRisk": 42.84,
+      "ratio": 51,
+      "nonnegativeAmplitude": 7
+    },
+    {
+      "d": 8,
+      "passes": 8,
+      "finalRisk": 1.12,
+      "minMeanComponentRisk": 57.12,
+      "ratio": 50.99999999999999,
+      "nonnegativeAmplitude": 8
+    },
+    {
+      "d": 9,
+      "passes": 9,
+      "finalRisk": 1.44,
+      "minMeanComponentRisk": 73.44,
+      "ratio": 51,
+      "nonnegativeAmplitude": 9
+    },
+    {
+      "d": 10,
+      "passes": 10,
+      "finalRisk": 1.8,
+      "minMeanComponentRisk": 91.8,
+      "ratio": 51,
+      "nonnegativeAmplitude": 10
+    },
+    {
+      "d": 11,
+      "passes": 11,
+      "finalRisk": 2.2,
+      "minMeanComponentRisk": 112.2,
+      "ratio": 51,
+      "nonnegativeAmplitude": 11
+    },
+    {
+      "d": 12,
+      "passes": 12,
+      "finalRisk": 2.6399999999999997,
+      "minMeanComponentRisk": 134.64,
+      "ratio": 51,
+      "nonnegativeAmplitude": 12
+    },
+    {
+      "d": 13,
+      "passes": 13,
+      "finalRisk": 3.12,
+      "minMeanComponentRisk": 159.12,
+      "ratio": 51,
+      "nonnegativeAmplitude": 13
+    },
+    {
+      "d": 14,
+      "passes": 14,
+      "finalRisk": 3.6400000000000006,
+      "minMeanComponentRisk": 185.64,
+      "ratio": 50.999999999999986,
+      "nonnegativeAmplitude": 14
+    },
+    {
+      "d": 15,
+      "passes": 15,
+      "finalRisk": 4.2,
+      "minMeanComponentRisk": 214.2,
+      "ratio": 50.99999999999999,
+      "nonnegativeAmplitude": 15
+    },
+    {
+      "d": 16,
+      "passes": 16,
+      "finalRisk": 4.8,
+      "minMeanComponentRisk": 244.8,
+      "ratio": 51.00000000000001,
+      "nonnegativeAmplitude": 16
+    },
+    {
+      "d": 17,
+      "passes": 17,
+      "finalRisk": 5.44,
+      "minMeanComponentRisk": 277.44,
+      "ratio": 50.99999999999999,
+      "nonnegativeAmplitude": 17
+    },
+    {
+      "d": 18,
+      "passes": 18,
+      "finalRisk": 6.12,
+      "minMeanComponentRisk": 312.12,
+      "ratio": 51,
+      "nonnegativeAmplitude": 18
+    },
+    {
+      "d": 19,
+      "passes": 19,
+      "finalRisk": 6.84,
+      "minMeanComponentRisk": 348.84,
+      "ratio": 51,
+      "nonnegativeAmplitude": 19
+    },
+    {
+      "d": 20,
+      "passes": 20,
+      "finalRisk": 7.6000000000000005,
+      "minMeanComponentRisk": 387.6,
+      "ratio": 51,
+      "nonnegativeAmplitude": 20
+    },
+    {
+      "d": 21,
+      "passes": 21,
+      "finalRisk": 8.4,
+      "minMeanComponentRisk": 428.4,
+      "ratio": 50.99999999999999,
+      "nonnegativeAmplitude": 21
+    },
+    {
+      "d": 22,
+      "passes": 22,
+      "finalRisk": 9.24,
+      "minMeanComponentRisk": 471.24,
+      "ratio": 51,
+      "nonnegativeAmplitude": 22
+    },
+    {
+      "d": 23,
+      "passes": 23,
+      "finalRisk": 10.120000000000001,
+      "minMeanComponentRisk": 516.12,
+      "ratio": 50.99999999999999,
+      "nonnegativeAmplitude": 23
+    },
+    {
+      "d": 24,
+      "passes": 24,
+      "finalRisk": 11.04,
+      "minMeanComponentRisk": 563.04,
+      "ratio": 51,
+      "nonnegativeAmplitude": 24
+    },
+    {
+      "d": 25,
+      "passes": 25,
+      "finalRisk": 12,
+      "minMeanComponentRisk": 612,
+      "ratio": 51,
+      "nonnegativeAmplitude": 25
+    },
+    {
+      "d": 26,
+      "passes": 26,
+      "finalRisk": 13,
+      "minMeanComponentRisk": 663,
+      "ratio": 51,
+      "nonnegativeAmplitude": 26
+    },
+    {
+      "d": 27,
+      "passes": 27,
+      "finalRisk": 14.040000000000001,
+      "minMeanComponentRisk": 716.04,
+      "ratio": 50.99999999999999,
+      "nonnegativeAmplitude": 27
+    },
+    {
+      "d": 28,
+      "passes": 28,
+      "finalRisk": 15.120000000000001,
+      "minMeanComponentRisk": 771.12,
+      "ratio": 51,
+      "nonnegativeAmplitude": 28
+    },
+    {
+      "d": 29,
+      "passes": 29,
+      "finalRisk": 16.24,
+      "minMeanComponentRisk": 828.24,
+      "ratio": 51.00000000000001,
+      "nonnegativeAmplitude": 29
+    },
+    {
+      "d": 30,
+      "passes": 30,
+      "finalRisk": 17.4,
+      "minMeanComponentRisk": 887.4,
+      "ratio": 51,
+      "nonnegativeAmplitude": 30
+    },
+    {
+      "d": 31,
+      "passes": 31,
+      "finalRisk": 18.6,
+      "minMeanComponentRisk": 948.6,
+      "ratio": 51,
+      "nonnegativeAmplitude": 31
+    },
+    {
+      "d": 32,
+      "passes": 32,
+      "finalRisk": 19.84,
+      "minMeanComponentRisk": 1011.84,
+      "ratio": 51,
+      "nonnegativeAmplitude": 32
+    }
+  ]
+}
