@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [COMPLETENESS_INFERENCE](research/COMPLETENESS_INFERENCE.md): joint explanation-set loss, full-data testing obstruction and matched classical rate.
 - [CLASS_DEPENDENCE](research/CLASS_DEPENDENCE.md): nested-class margin identity, conditional-PFI example, explanation completeness.
 - [CONTINUOUS_TRANSPORT](research/CONTINUOUS_TRANSPORT.md): homogeneous loss-law symmetry, continuous-class PFI reversal, affine ellipsoid sufficiency.
 - [STATISTICAL_TRANSPORT](research/STATISTICAL_TRANSPORT.md): exact source-dependent modulus, honest adaptation cost, finite-class certificate.
@@ -30,4 +31,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v1.3: B1–B4 establish exact nested-class margin geometry, linearity of conditional difference-PFI in predictors, an on-distribution consensus-loss example with identical unique Bayes optimum, and representer-based explanation completeness. Executed JS checks: 12 projection configurations, 432 conditional switching checks, 5 consensus-loss configurations. No full checkout/CI or empirical benchmark. Classical ingredients; novelty unverified. Multi-class Rashomon exploration already exists (CASHomon). Next: statistical explanation-completeness certificates relative to richer classes; compare conditional-mean residual tests and model-class selection. Generic transport remains suspended. See CLASS_DEPENDENCE and NORTH_STAR.
+v1.4: B5–B7 derive exact joint explanation ellipsoid loss via missing Gram energy, a known-Bayes conditional-PFI completeness/ranking-transfer testing family and matched Theta(sqrt(K)/a^2) sample complexity. The underlying test is classical discrete uniformity testing; generic completeness testing suspended as primary novelty. Executed JS checks: 90 geometries, 36 mixture identities, 36 collision-variance checks. No full checkout/CI or empirical benchmark. Next: uniform explanation-complete class design across all regression means in a class; invariant closure and finite approximation, with operator-theory novelty gate. Generic transport remains suspended. See COMPLETENESS_INFERENCE and NORTH_STAR.
