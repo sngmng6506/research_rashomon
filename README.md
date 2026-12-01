@@ -22,6 +22,10 @@ Theory first; predictive performance is a control or validation, not the primary
 
 The detailed historical records below remain intact. This section supersedes historical uses of “Current” and “Active” elsewhere; [NORTH_STAR](research/NORTH_STAR.md) is the enduring question, not a second live status.
 
+## Parallel exploratory candidate (2026-12-01)
+
+[Partial rationale and preference augmentation](research/PREFERENCE_AUGMENTATION.md): externally motivated by Peng et al. ICML 2024, with pinned FlightPref data from Lin et al. ACL 2022. Truthful strongest-feature feedback need not imply invariance to omitted-feature swaps; a noiseless worst-pair comparison using local group-contribution signs can certify all swaps under additive rewards. Exact arithmetic and exploratory data audit: 225/1035 oracle top-one pairs have a strict reversal (344/6151 swaps), including 68/345 all-nonnegative pairs; 2/19 narrow literal-carrier pairs reverse. Assigned reward and constructed alternatives, not actual counterfactual human feedback or replication of Peng et al. Next: locked unused-game evaluation, matched feedback cost, direct pairwise comparator and prior-art comparison. Neither exploratory candidate is a manuscript; all previous negative gates remain.
+
 ## Living record
 - [QUANTUS_BATCH_AUDIT](research/QUANTUS_BATCH_AUDIT.md): pinned-function component test demonstrates first-batch truncation; benchmark impact and novelty unverified.
 - External XAI screen: [reorientation](research/XAI_REORIENTATION_V55.md), [explanation utility](research/EXPLANATION_UTILITY_V56.md); no active manuscript.
