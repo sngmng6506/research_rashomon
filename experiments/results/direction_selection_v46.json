@@ -1,0 +1,743 @@
+{
+  "seed": 20261209,
+  "N": 20000,
+  "alpha": 0.05,
+  "checks": 20,
+  "rows": [
+    {
+      "q": 1,
+      "lambda": 0,
+      "law": "null",
+      "rates": {
+        "norm": 0.04975,
+        "split": 0.05075,
+        "max": 0.04975,
+        "naive": 0.04975,
+        "oracle": 0.04975
+      },
+      "counts": {
+        "norm": 995,
+        "split": 1015,
+        "max": 995,
+        "naive": 995,
+        "oracle": 995
+      },
+      "normMinusSplit": -0.001,
+      "pairedSE": 0.001593761903124238
+    },
+    {
+      "q": 1,
+      "lambda": 4,
+      "law": "dense",
+      "rates": {
+        "norm": 0.51515,
+        "split": 0.375,
+        "max": 0.51515,
+        "naive": 0.51515,
+        "oracle": 0.51515
+      },
+      "counts": {
+        "norm": 10303,
+        "split": 7500,
+        "max": 10303,
+        "naive": 10303,
+        "oracle": 10303
+      },
+      "normMinusSplit": 0.14015,
+      "pairedSE": 0.003319781607650739
+    },
+    {
+      "q": 1,
+      "lambda": 4,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.52245,
+        "split": 0.3802,
+        "max": 0.52245,
+        "naive": 0.52245,
+        "oracle": 0.52245
+      },
+      "counts": {
+        "norm": 10449,
+        "split": 7604,
+        "max": 10449,
+        "naive": 10449,
+        "oracle": 10449
+      },
+      "normMinusSplit": 0.14225,
+      "pairedSE": 0.0033077626788657294
+    },
+    {
+      "q": 1,
+      "lambda": 16,
+      "law": "dense",
+      "rates": {
+        "norm": 0.98095,
+        "split": 0.8801,
+        "max": 0.98095,
+        "naive": 0.98095,
+        "oracle": 0.98095
+      },
+      "counts": {
+        "norm": 19619,
+        "split": 17602,
+        "max": 19619,
+        "naive": 19619,
+        "oracle": 19619
+      },
+      "normMinusSplit": 0.10085,
+      "pairedSE": 0.00220662804644706
+    },
+    {
+      "q": 1,
+      "lambda": 16,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.9799,
+        "split": 0.88325,
+        "max": 0.9799,
+        "naive": 0.9799,
+        "oracle": 0.9799
+      },
+      "counts": {
+        "norm": 19598,
+        "split": 17665,
+        "max": 19598,
+        "naive": 19598,
+        "oracle": 19598
+      },
+      "normMinusSplit": 0.09665,
+      "pairedSE": 0.0021818975477426623
+    },
+    {
+      "q": 1,
+      "lambda": 64,
+      "law": "dense",
+      "rates": {
+        "norm": 1,
+        "split": 1,
+        "max": 1,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 20000,
+        "split": 20000,
+        "max": 20000,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0,
+      "pairedSE": 0
+    },
+    {
+      "q": 1,
+      "lambda": 64,
+      "law": "sparse",
+      "rates": {
+        "norm": 1,
+        "split": 0.99995,
+        "max": 1,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 20000,
+        "split": 19999,
+        "max": 20000,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0.00005,
+      "pairedSE": 0.00005
+    },
+    {
+      "q": 2,
+      "lambda": 0,
+      "law": "null",
+      "rates": {
+        "norm": 0.05005,
+        "split": 0.0481,
+        "max": 0.0504,
+        "naive": 0.1479,
+        "oracle": 0.05235
+      },
+      "counts": {
+        "norm": 1001,
+        "split": 962,
+        "max": 1008,
+        "naive": 2958,
+        "oracle": 1047
+      },
+      "normMinusSplit": 0.00195,
+      "pairedSE": 0.0016286320938520328
+    },
+    {
+      "q": 2,
+      "lambda": 4,
+      "law": "dense",
+      "rates": {
+        "norm": 0.4131,
+        "split": 0.29565,
+        "max": 0.3644,
+        "naive": 0.61825,
+        "oracle": 0.5153
+      },
+      "counts": {
+        "norm": 8262,
+        "split": 5913,
+        "max": 7288,
+        "naive": 12365,
+        "oracle": 10306
+      },
+      "normMinusSplit": 0.11745,
+      "pairedSE": 0.0031919091918810065
+    },
+    {
+      "q": 2,
+      "lambda": 4,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.41195,
+        "split": 0.29195,
+        "max": 0.41995,
+        "naive": 0.6139,
+        "oracle": 0.51205
+      },
+      "counts": {
+        "norm": 8239,
+        "split": 5839,
+        "max": 8399,
+        "naive": 12278,
+        "oracle": 10241
+      },
+      "normMinusSplit": 0.12,
+      "pairedSE": 0.0032032035566993368
+    },
+    {
+      "q": 2,
+      "lambda": 16,
+      "law": "dense",
+      "rates": {
+        "norm": 0.9591,
+        "split": 0.82875,
+        "max": 0.9246,
+        "naive": 0.9871,
+        "oracle": 0.98035
+      },
+      "counts": {
+        "norm": 19182,
+        "split": 16575,
+        "max": 18492,
+        "naive": 19742,
+        "oracle": 19607
+      },
+      "normMinusSplit": 0.13035,
+      "pairedSE": 0.0024986508435157345
+    },
+    {
+      "q": 2,
+      "lambda": 16,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.95345,
+        "split": 0.82525,
+        "max": 0.96085,
+        "naive": 0.9848,
+        "oracle": 0.9776
+      },
+      "counts": {
+        "norm": 19069,
+        "split": 16505,
+        "max": 19217,
+        "naive": 19696,
+        "oracle": 19552
+      },
+      "normMinusSplit": 0.1282,
+      "pairedSE": 0.0025235998945596335
+    },
+    {
+      "q": 2,
+      "lambda": 64,
+      "law": "dense",
+      "rates": {
+        "norm": 1,
+        "split": 1,
+        "max": 1,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 20000,
+        "split": 20000,
+        "max": 20000,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0,
+      "pairedSE": 0
+    },
+    {
+      "q": 2,
+      "lambda": 64,
+      "law": "sparse",
+      "rates": {
+        "norm": 1,
+        "split": 0.99995,
+        "max": 1,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 20000,
+        "split": 19999,
+        "max": 20000,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0.00005,
+      "pairedSE": 0.00005
+    },
+    {
+      "q": 8,
+      "lambda": 0,
+      "law": "null",
+      "rates": {
+        "norm": 0.0489,
+        "split": 0.0495,
+        "max": 0.04835,
+        "naive": 0.8725,
+        "oracle": 0.0491
+      },
+      "counts": {
+        "norm": 978,
+        "split": 990,
+        "max": 967,
+        "naive": 17450,
+        "oracle": 982
+      },
+      "normMinusSplit": -0.0006,
+      "pairedSE": 0.0016538194447816234
+    },
+    {
+      "q": 8,
+      "lambda": 4,
+      "law": "dense",
+      "rates": {
+        "norm": 0.2371,
+        "split": 0.1715,
+        "max": 0.1612,
+        "naive": 0.9671,
+        "oracle": 0.51815
+      },
+      "counts": {
+        "norm": 4742,
+        "split": 3430,
+        "max": 3224,
+        "naive": 19342,
+        "oracle": 10363
+      },
+      "normMinusSplit": 0.0656,
+      "pairedSE": 0.0028178411969893855
+    },
+    {
+      "q": 8,
+      "lambda": 4,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.24035,
+        "split": 0.17265,
+        "max": 0.2691,
+        "naive": 0.9658,
+        "oracle": 0.5154
+      },
+      "counts": {
+        "norm": 4807,
+        "split": 3453,
+        "max": 5382,
+        "naive": 19316,
+        "oracle": 10308
+      },
+      "normMinusSplit": 0.0677,
+      "pairedSE": 0.002810912763059017
+    },
+    {
+      "q": 8,
+      "lambda": 16,
+      "law": "dense",
+      "rates": {
+        "norm": 0.8318,
+        "split": 0.6364,
+        "max": 0.54955,
+        "naive": 0.99955,
+        "oracle": 0.97935
+      },
+      "counts": {
+        "norm": 16636,
+        "split": 12728,
+        "max": 10991,
+        "naive": 19991,
+        "oracle": 19587
+      },
+      "normMinusSplit": 0.1954,
+      "pairedSE": 0.0031711898117648385
+    },
+    {
+      "q": 8,
+      "lambda": 16,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.828,
+        "split": 0.6352,
+        "max": 0.89845,
+        "naive": 0.9997,
+        "oracle": 0.9785
+      },
+      "counts": {
+        "norm": 16560,
+        "split": 12704,
+        "max": 17969,
+        "naive": 19994,
+        "oracle": 19570
+      },
+      "normMinusSplit": 0.1928,
+      "pairedSE": 0.0031673189917467695
+    },
+    {
+      "q": 8,
+      "lambda": 64,
+      "law": "dense",
+      "rates": {
+        "norm": 1,
+        "split": 0.99905,
+        "max": 0.99785,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 20000,
+        "split": 19981,
+        "max": 19957,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0.00095,
+      "pairedSE": 0.00021784684496772754
+    },
+    {
+      "q": 8,
+      "lambda": 64,
+      "law": "sparse",
+      "rates": {
+        "norm": 1,
+        "split": 0.99945,
+        "max": 1,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 20000,
+        "split": 19989,
+        "max": 20000,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0.00055,
+      "pairedSE": 0.00016578977445085575
+    },
+    {
+      "q": 32,
+      "lambda": 0,
+      "law": "null",
+      "rates": {
+        "norm": 0.04695,
+        "split": 0.0482,
+        "max": 0.048,
+        "naive": 1,
+        "oracle": 0.04875
+      },
+      "counts": {
+        "norm": 939,
+        "split": 964,
+        "max": 960,
+        "naive": 20000,
+        "oracle": 975
+      },
+      "normMinusSplit": -0.00125,
+      "pairedSE": 0.0016725913287733063
+    },
+    {
+      "q": 32,
+      "lambda": 4,
+      "law": "dense",
+      "rates": {
+        "norm": 0.12965,
+        "split": 0.1035,
+        "max": 0.0827,
+        "naive": 1,
+        "oracle": 0.5156
+      },
+      "counts": {
+        "norm": 2593,
+        "split": 2070,
+        "max": 1654,
+        "naive": 20000,
+        "oracle": 10312
+      },
+      "normMinusSplit": 0.02615,
+      "pairedSE": 0.002371410983887594
+    },
+    {
+      "q": 32,
+      "lambda": 4,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.13565,
+        "split": 0.1041,
+        "max": 0.16575,
+        "naive": 1,
+        "oracle": 0.5166
+      },
+      "counts": {
+        "norm": 2713,
+        "split": 2082,
+        "max": 3315,
+        "naive": 20000,
+        "oracle": 10332
+      },
+      "normMinusSplit": 0.03155,
+      "pairedSE": 0.0023681237880469374
+    },
+    {
+      "q": 32,
+      "lambda": 16,
+      "law": "dense",
+      "rates": {
+        "norm": 0.5352,
+        "split": 0.3649,
+        "max": 0.20865,
+        "naive": 1,
+        "oracle": 0.97985
+      },
+      "counts": {
+        "norm": 10704,
+        "split": 7298,
+        "max": 4173,
+        "naive": 20000,
+        "oracle": 19597
+      },
+      "normMinusSplit": 0.1703,
+      "pairedSE": 0.003419865534493089
+    },
+    {
+      "q": 32,
+      "lambda": 16,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.5371,
+        "split": 0.36515,
+        "max": 0.81565,
+        "naive": 1,
+        "oracle": 0.9805
+      },
+      "counts": {
+        "norm": 10742,
+        "split": 7303,
+        "max": 16313,
+        "naive": 20000,
+        "oracle": 19610
+      },
+      "normMinusSplit": 0.17195,
+      "pairedSE": 0.0034065730745142693
+    },
+    {
+      "q": 32,
+      "lambda": 64,
+      "law": "dense",
+      "rates": {
+        "norm": 0.99945,
+        "split": 0.9847,
+        "max": 0.7309,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 19989,
+        "split": 19694,
+        "max": 14618,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0.01475,
+      "pairedSE": 0.0008611962366080667
+    },
+    {
+      "q": 32,
+      "lambda": 64,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.99955,
+        "split": 0.984,
+        "max": 1,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 19991,
+        "split": 19680,
+        "max": 20000,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0.01555,
+      "pairedSE": 0.0008777518996959626
+    },
+    {
+      "q": 128,
+      "lambda": 0,
+      "law": "null",
+      "rates": {
+        "norm": 0.0507,
+        "split": 0.04895,
+        "max": 0.04925,
+        "naive": 1,
+        "oracle": 0.0503
+      },
+      "counts": {
+        "norm": 1014,
+        "split": 979,
+        "max": 985,
+        "naive": 20000,
+        "oracle": 1006
+      },
+      "normMinusSplit": 0.00175,
+      "pairedSE": 0.0016933665431655592
+    },
+    {
+      "q": 128,
+      "lambda": 4,
+      "law": "dense",
+      "rates": {
+        "norm": 0.0851,
+        "split": 0.0732,
+        "max": 0.0622,
+        "naive": 1,
+        "oracle": 0.5174
+      },
+      "counts": {
+        "norm": 1702,
+        "split": 1464,
+        "max": 1244,
+        "naive": 20000,
+        "oracle": 10348
+      },
+      "normMinusSplit": 0.0119,
+      "pairedSE": 0.002041599350116305
+    },
+    {
+      "q": 128,
+      "lambda": 4,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.08215,
+        "split": 0.0716,
+        "max": 0.10845,
+        "naive": 1,
+        "oracle": 0.51175
+      },
+      "counts": {
+        "norm": 1643,
+        "split": 1432,
+        "max": 2169,
+        "naive": 20000,
+        "oracle": 10235
+      },
+      "normMinusSplit": 0.01055,
+      "pairedSE": 0.002052351208315505
+    },
+    {
+      "q": 128,
+      "lambda": 16,
+      "law": "dense",
+      "rates": {
+        "norm": 0.25905,
+        "split": 0.18075,
+        "max": 0.093,
+        "naive": 1,
+        "oracle": 0.9796
+      },
+      "counts": {
+        "norm": 5181,
+        "split": 3615,
+        "max": 1860,
+        "naive": 20000,
+        "oracle": 19592
+      },
+      "normMinusSplit": 0.0783,
+      "pairedSE": 0.0029654502516076268
+    },
+    {
+      "q": 128,
+      "lambda": 16,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.25825,
+        "split": 0.1774,
+        "max": 0.69735,
+        "naive": 1,
+        "oracle": 0.97885
+      },
+      "counts": {
+        "norm": 5165,
+        "split": 3548,
+        "max": 13947,
+        "naive": 20000,
+        "oracle": 19577
+      },
+      "normMinusSplit": 0.08085,
+      "pairedSE": 0.002999352210175396
+    },
+    {
+      "q": 128,
+      "lambda": 64,
+      "law": "dense",
+      "rates": {
+        "norm": 0.9528,
+        "split": 0.79875,
+        "max": 0.2519,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 19056,
+        "split": 15975,
+        "max": 5038,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0.15405,
+      "pairedSE": 0.00269746060020985
+    },
+    {
+      "q": 128,
+      "lambda": 64,
+      "law": "sparse",
+      "rates": {
+        "norm": 0.956,
+        "split": 0.79945,
+        "max": 1,
+        "naive": 1,
+        "oracle": 1
+      },
+      "counts": {
+        "norm": 19120,
+        "split": 15989,
+        "max": 20000,
+        "naive": 20000,
+        "oracle": 20000
+      },
+      "normMinusSplit": 0.15655,
+      "pairedSE": 0.002711544301431369
+    }
+  ]
+}
