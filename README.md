@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [MANDATORY_INTERACTIONS](research/MANDATORY_INTERACTIONS.md): sharp interaction-order separation, known-law closure and exact/approximate universal dimension bounds.
 - [UNIFORM_COMPLETENESS](research/UNIFORM_COMPLETENESS.md): invariant closure, infinite exact dimension and finite approximate extensions.
 - [COMPLETENESS_INFERENCE](research/COMPLETENESS_INFERENCE.md): joint explanation-set loss, full-data testing obstruction and matched classical rate.
 - [CLASS_DEPENDENCE](research/CLASS_DEPENDENCE.md): nested-class margin identity, conditional-PFI example, explanation completeness.
@@ -32,4 +33,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v1.5: B8–B10 distinguish individual-PFI and ranking invariance, prove an infinite-dimensional exact closure obstruction for a single Gaussian nonlinear seed, and give finite approximate closure bounds. Executed JS checks: 80 canonical blocks, 80 ranking-only eigenvectors, 96 tail checks, 160 spectral-bin configurations. No full checkout/CI or empirical benchmark. Classical operator mechanisms; novelty unverified. Next: mandatory interaction directions for conditional-PFI completeness in additive classes with >=3 dependent features; audit dependent functional ANOVA. Generic transport and fixed-mean testing remain suspended. See UNIFORM_COMPLETENESS and NORTH_STAR.
+v1.6: B11–B14 establish a full-support parity counterexample with predictive interaction order 1 and conditional-PFI completeness order d-1, a 2d+1-dimensional known-law invariant closure versus exact 2^d-1 universal linear dimension across pairwise-independent parity laws, and an exponential approximate universal dimension lower bound for sufficiently small fixed half-width error. Executed JS checks: 15 projection configurations, 436,800 pointwise operator identities, 15 consensus configurations, 629 parity-subset/direction configurations. No full checkout/CI or empirical benchmark. Classical parity and projection mechanisms; novelty unverified. Next: law-adaptive completeness and direction-discovery costs, compared with noisy parity/Fourier learning. See MANDATORY_INTERACTIONS and NORTH_STAR.
