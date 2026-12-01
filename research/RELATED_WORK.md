@@ -202,3 +202,12 @@ B36 uses conic Caratheodory, B37 realizes a classical cardinality rule (exponent
 - [Empirical process lecture notes, Tibshirani](https://www.stat.berkeley.edu/~ryantibs/statlearn-s24/lectures/emp_process.pdf): search excerpt on localized empirical norm control; B39 elementary covering/Bernstein proof does not need a new localization theorem.
 - [Nearly tight oblivious subspace embeddings by trace inequalities](https://dspace.mit.edu/entities/publication/653e231f-841b-4cbf-b9ca-9767f76de2da): retrieved abstract describes simultaneous norm preservation by matrix Chernoff techniques. B39 leverage assumption is classical; no rank-only relative bound claimed.
 Decision: B39–B41 give a concrete rate improvement over B38 under certified rank, with classical tools and no established novelty. Prioritize falsification with learned nuisances and exact population targets; not more theory variants.
+
+## Transition barrier screen — 2026-12-01
+- [Linear Mode Connectivity in Sparse Neural Networks](https://arxiv.org/abs/2310.18769): existing sparse model interpolation and loss barrier research.
+- [A Path-Based Approach to Constrained Sparse Optimization](https://epubs.siam.org/doi/full/10.1137/22M1535498): path-based sparse optimization and optimality conditions; direct full proof comparison pending.
+- [Exploring and Interacting with the Set of Good Sparse GAMs](https://pmc.ncbi.nlm.nih.gov/articles/PMC11018320/): support-specific ellipsoid representation is established.
+- [The Double-Edged Nature of the Rashomon Set](https://proceedings.mlr.press/v306/hsu26a.html): switching near-optimal models for reactive robustness is already motivated.
+- [Practical and Efficient Rashomon Set Sampling](https://proceedings.mlr.press/v300/li26a.html): attribution-diverse model representatives are established as a sampling target.
+- [Why are there many equally good models? An Anatomy of the Rashomon Effect](https://arxiv.org/abs/2601.06730): broad taxonomy of statistical, structural and procedural causes already exists.
+Retrieved search results and abstract excerpts, not full theorem audit. D1 classical convex-cover connectivity and D2 exact budget–risk curve are scoped results, not priority claims. No reason to impose continuous replacement absent a concrete application.
