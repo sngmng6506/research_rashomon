@@ -60,5 +60,8 @@ For bounded loss, uniform risk change <=B TV implies excess-risk change <=2B TV 
 ## A1/A2 [DERIVED; novelty unverified]
 See [TRANSPORT_AUDIT](TRANSPORT_AUDIT.md) for an exact quadratic modulus 8 delta^2 under loss-law preservation, linear variation under membership preservation alone, and the finite-support local projected derivative criterion. No submission-ready theorem or empirical benchmark claimed.
 
+## A3–A5 [DERIVED; novelty unverified]
+See [APPROXIMATE_TRANSPORT](APPROXIMATE_TRANSPORT.md). Approximate risk preservation yields a first-order LP support function with a quadratic remainder. At a first-order-degenerate source, the upper modulus is O(min(delta,r)+delta^2); a unique active model with nonconstant gradient and nonzero constrained quadratic form gives a matching local absolute rate. A1 realizes the rate for absolute change and one-sided margin degradation. Tied active models require the minimum of their quadratic forms; nonzero curvature of one model alone does not ensure nonzero margin sensitivity.
+
 ## Current gate
-Reopen only constrained first/second-order explanation transport. Assess constrained influence functions, second-order expansions and DRO sensitivity before accepting novelty. Keep already rejected generic geometry, support enumeration, threshold and risk-only tracks closed as primary contributions. No repeated no-progress commits.
+Deterministic constrained transport now has a classical LP/quadratic baseline. Investigate statistical distinguishability of cancellation and honest certificates under estimated source/target risks; compare constrained influence functions, second-order U-statistics and DRO sensitivity before accepting novelty. Keep already rejected generic geometry, support enumeration, threshold and risk-only tracks closed as primary contributions. No repeated no-progress commits.
