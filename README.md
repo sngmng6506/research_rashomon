@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [UNIFORM_COMPLETENESS](research/UNIFORM_COMPLETENESS.md): invariant closure, infinite exact dimension and finite approximate extensions.
 - [COMPLETENESS_INFERENCE](research/COMPLETENESS_INFERENCE.md): joint explanation-set loss, full-data testing obstruction and matched classical rate.
 - [CLASS_DEPENDENCE](research/CLASS_DEPENDENCE.md): nested-class margin identity, conditional-PFI example, explanation completeness.
 - [CONTINUOUS_TRANSPORT](research/CONTINUOUS_TRANSPORT.md): homogeneous loss-law symmetry, continuous-class PFI reversal, affine ellipsoid sufficiency.
@@ -31,4 +32,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v1.4: B5–B7 derive exact joint explanation ellipsoid loss via missing Gram energy, a known-Bayes conditional-PFI completeness/ranking-transfer testing family and matched Theta(sqrt(K)/a^2) sample complexity. The underlying test is classical discrete uniformity testing; generic completeness testing suspended as primary novelty. Executed JS checks: 90 geometries, 36 mixture identities, 36 collision-variance checks. No full checkout/CI or empirical benchmark. Next: uniform explanation-complete class design across all regression means in a class; invariant closure and finite approximation, with operator-theory novelty gate. Generic transport remains suspended. See COMPLETENESS_INFERENCE and NORTH_STAR.
+v1.5: B8–B10 distinguish individual-PFI and ranking invariance, prove an infinite-dimensional exact closure obstruction for a single Gaussian nonlinear seed, and give finite approximate closure bounds. Executed JS checks: 80 canonical blocks, 80 ranking-only eigenvectors, 96 tail checks, 160 spectral-bin configurations. No full checkout/CI or empirical benchmark. Classical operator mechanisms; novelty unverified. Next: mandatory interaction directions for conditional-PFI completeness in additive classes with >=3 dependent features; audit dependent functional ANOVA. Generic transport and fixed-mean testing remain suspended. See UNIFORM_COMPLETENESS and NORTH_STAR.
