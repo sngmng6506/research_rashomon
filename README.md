@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [REAL_COVARIATE_NOISE_AUDIT](research/REAL_COVARIATE_NOISE_AUDIT.md): classical fixed-design noise bias and post-hoc diagnosis of v4.2.
 - [REAL_COVARIATE_PROTOCOL](research/REAL_COVARIATE_PROTOCOL.md) / [REAL_COVARIATE_RESULTS](research/REAL_COVARIATE_RESULTS.md): locked real-data descriptive pilot, gate failed.
 - [RESEARCH_SELECTION](research/RESEARCH_SELECTION.md): consolidated research decisions, direct proof comparison and verified common finite-population oracle.
 - [FROZEN_OUTPUT_ADAPTER](research/FROZEN_OUTPUT_ADAPTER.md): exact convex mask evaluation count and constituent-risk overhead for a frozen quadratic backbone.
@@ -59,4 +60,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.2: executed locked five-fold Diabetes pilot (442 real observations, four train-median-binarized predictors). 240 actual empirical/known additive mean query cases match direct full formula. At eps=.10, actual-label 13/30 apparent false consensus, completion resolves 8, pairwise 12; zero queries meet full predictive adequacy gate. Known additive mean control 2/30 missed conflicts, neither recovered. Local script and compact all-query verdicts recorded; full numerical JSON reproducible but not uploaded. Empirical cell means noisy, no population/clinical/inference claim, no CI or novel method. All earlier negative gates binding. No manuscript readiness; no tuning or dataset sweeps absent external need.
+v4.3: classical fixed-design pure-error/lack-of-fit decomposition shows raw empirical gap has additive noise bias sigma^2(K-r)/n under homoskedasticity. Executed 100,000 synthetic fixed-design draws with exactly additive mean on v4.2 splits; raw .05 gap criterion fails 72.72–79.57% Gaussian and 77.26–84.07% Rademacher. All five conservative Gaussian-assumption simultaneous gap upper bounds exceed .05. Real-data model assumptions unvalidated; no population adequacy, PFI inference, full CI or novelty claim. Local script SHA verified. v4.2 and all prior negative gates remain binding; close pilot audit, no post-hoc rescue or dataset sweeps. See REAL_COVARIATE_NOISE_AUDIT. No submission readiness.
