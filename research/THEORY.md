@@ -58,4 +58,4 @@ Let r = E[A]/E[B] with E[B] >= beta > 0 and A, B fixed and bounded. Under TV <= 
 None. Finite-class smooth functions of expectations are closed.
 
 ## Closed
-T7--T14. Do not reopen.
+T7--T14. Do not reopen. Attack recheck: no open conjecture; any g(E[f_1],...,E[f_k]) has modulus controlled by free directions left by membership, and V1 moves those directions at Theta(delta). Closure stands.
