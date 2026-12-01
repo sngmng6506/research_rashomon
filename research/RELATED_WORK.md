@@ -89,3 +89,13 @@ Decision: restricted risk-query branch remains rejected. V1 is a worst-case line
 - [Quantitative Stability Analysis for Distributionally Robust Optimization with Moment Constraints](https://doi.org/10.1137/15M1038529): local stability with moment constraints and second-order conditions; abstract screened, not a direct comparison of A1/A2.
 - [Distributionally Robust Optimization with Moment Ambiguity Sets](https://doi.org/10.1007/s10915-022-02063-8): moment-constrained optimization baseline; abstract screened.
 - Required next audit: constrained influence functions, second-order von Mises derivatives, degenerate U-statistics, and DRO local sensitivity. No claim that the A1/A2 mechanism is new. See TRANSPORT_AUDIT for corrected mathematical scope and counterexamples.
+
+## Approximate transport screen — 2026-12-01
+- [Evaluating sensitivity of distributionally robust optimization models](https://www.sciencedirect.com/science/article/pii/S0305054826002571): directional derivatives and tractable convex sensitivity subproblems for event-wise moment constraints. Important overlap with A3's moment-constrained first-order optimization; abstract screened, proof-level comparison pending.
+- [Bartl et al., Sensitivity analysis of Wasserstein distributionally robust optimization problems](https://pmc.ncbi.nlm.nih.gov/articles/PMC8670962/): distributional sensitivity expansions; Wasserstein rather than our TV intersection, but local expansion is established theory.
+- [Nonlinear Distributionally Robust Optimization](https://www.dcsc.tudelft.nl/~mohajerin/Publications/journal/2023/NDRO.pdf): nonlinear objectives and moment structure in DRO. Search excerpt screened, not a full theorem comparison.
+- [Distributionally Robust Feature Selection](https://pmc.ncbi.nlm.nih.gov/articles/PMC13298188/): features supporting prediction across subpopulations, different target from universal PFI margin preservation.
+- [Accurate and Robust Feature Importance Estimation under Distribution Shifts](https://ojs.aaai.org/index.php/AAAI/article/view/16963): robust feature-importance estimation under shift; abstract/search excerpts only.
+- [The Explainability–Reliability Gap in Fraud Detection](https://www.mdpi.com/2674-1032/5/3/77): empirical SHAP/PFI stability under distribution shifts, not evidence of novelty for our mathematical target.
+
+A3–A5 rely on standard LP duality and quadratic expansions; no new general DRO theorem claimed. A4 supplies a sharp-rate concrete PFI example. The statistical gate is whether unknown cancellation can be certified with honest and informative error bounds, beyond standard U-statistic/influence-function results. No comprehensive literature exclusion or conference readiness.
