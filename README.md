@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [EXPLANATION_EVALUATION](research/EXPLANATION_EVALUATION.md): standardized exact-SHAP sensitivity mismatch and semantics-aware regression checks.
 - [ALLOCATION_TOLERANCE](research/ALLOCATION_TOLERANCE.md): complete top-k allocation recovery and sharp utility-distortion example.
 - [CLIPPING_CALIBRATION](research/CLIPPING_CALIBRATION.md): matched tail-dependent clipping rates; exact vs approximate calibration.
 - [LOG_LOSS_STABILITY](research/LOG_LOSS_STABILITY.md): directional overlap criterion, exact dual modulus and fixed-law finite-Fisher counterexample.
@@ -49,4 +50,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v3.2: G1–G2 show complete recovery of utility-good top-k allocations by one predictive risk tolerance can force Theta(sqrt(k)) worst-case multiplicative utility-regret distortion in balanced oracle populations. Minimum inducing costs quantified even for unrestricted probability scores. Executed 15,030 exhaustive small allocation checks and five scaling constructions (Brier/log loss). Direct FAccT allocation multiplicity and robust contextual decision literature inspected; qualitative mismatch established, no theorem-level novelty exclusion for scoped quantitative result. No independent CI, learned-model experiment or applied requirement for predictive score recovery instead of direct utility optimization. Suspend this direction as standalone flagship, preserve all earlier negative gates. See ALLOCATION_TOLERANCE and NORTH_STAR. No conference readiness.
+v3.3: H1–H3 audit concrete MR1–MR5 definitions in a 2026 metamorphic explanation testing paper. Exact SHAP of the same affine Bayes model on independent standardized inputs can have near-zero or near-one equal-shift rank agreement; near-optimal models can share unsigned top indices yet have opposite responses. Executed 9 mixture configurations, 400 explicit subset-Shapley checks and 10 cross-model witnesses. No empirical explainer comparison or independent CI. Authors already qualify MR violations; classical attribution semantics and impossibility literature overlap. Retain as regression-test specification, not a standalone submission. All earlier negative gates unchanged. No conference readiness.
