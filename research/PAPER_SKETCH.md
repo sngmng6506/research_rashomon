@@ -9,10 +9,11 @@ Membership stability does not imply explanation-claim stability under covariate 
 - A1 (TRANSPORT_AUDIT): another finite linear class has sharp quadratic unanimous-margin sensitivity under exact loss-law preservation, versus linear variation under membership preservation alone.
 - A2: local first/second-order criterion for fixed finite support, unchanged membership and unique active model. Classical ingredients.
 - A3–A5 (APPROXIMATE_TRANSPORT): approximate risk constraints give an LP first-order modulus plus quadratic remainder; A1 attains Theta(min(delta,r)+delta^2). Tied active models require the minimum of quadratic forms.
+- A6–A8 (STATISTICAL_TRANSPORT): exact PFI modulus 8|t|delta+8delta^2, honest adaptation lower bound and matching fixed-confidence sample scaling in the specified family; finite-class U-statistic/LP certificate. Classical statistical mechanisms.
 - T10 prior reduction of moment-plus-density-ratio constraints to TV was an upper relaxation, not equivalence.
 
 ## Nearest prior art and gap
 MCR (Fisher et al., JMLR 2019) defines switched risk over two independent draws; Hsu et al. (ICML 2026) addresses membership transfer, not this specific claim modulus. The existence of second-order cancellation is not by itself a new statistical result. Need proof-level comparison with constrained sensitivity, influence-function and distributionally robust optimization literature. No submission-ready main theorem, empirical validation or established novelty.
 
 ## Next gate
-Seek honest finite-sample certificates and matching lower bounds when first-order cancellation is itself unknown, under full-data access. Distinguish population shift rates from statistical estimation rates. Close this branch if it is only classical quadratic sensitivity applied to PFI. No venue readiness claim.
+Seek a genuinely new joint risk/claim inference problem for learned or continuous classes and unknown conditional mechanism. The scoped cancellation-adaptation result uses ordinary mean concentration and testing; no new general minimax theorem. Close this branch if it is only classical quadratic sensitivity applied to PFI. No venue readiness claim.
