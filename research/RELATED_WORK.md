@@ -224,3 +224,9 @@ Actual search results/abstracts checked; no proof-level exclusion. E1–E4 use e
 - [Stability selection via variable decorrelation, 2026](https://link.springer.com/article/10.1007/s11222-026-10916-7): retrieved excerpt explicitly demonstrates order sensitivity and discusses correlated equally relevant predictors.
 - [On the Stability of Feature Selection Algorithms, 2018](https://www.jmlr.org/beta/papers/v18/17-514.html), [A Stability Measure for Correlated Features, 2019](https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/former-websites/2019/downloads/paper/211.pdf), [An Importance Weighted Feature Selection Stability Measure, 2021](https://jmlr2020.csail.mit.edu/papers/v22/20-366.html): existing chance-corrected and correlated-feature metrics.
 Actual search excerpts, not full proof comparison. E5 and the locked simulation are useful controls but do not establish novelty beyond known order dependence. No broad algorithm claim.
+
+## Classification loss audit — 2026-12-01
+- [Fisher et al. JMLR 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC8323609/): HTML Section 3 (difference reliance), Section 8.2 (conditional switching), Section 5 assumptions 1–3 (bounded loss) directly inspected. Unrestricted logit pathology does not refute their results.
+- [xplainfi, R Journal 2026](https://journal.r-project.org/articles/RJ-2026-054/): lines 53–60 directly inspected; conditional PFI preserves predictor dependence structure. [CPI documentation](https://search.r-project.org/CRAN/refmans/cpi/html/cpi.html) search result explicitly supports log-loss.
+- [Hooker et al., Unrestricted Permutation forces Extrapolation](https://arxiv.org/abs/1905.03151): retrieved abstract concerns input extrapolation. F1/F2 have full input support and independent inputs in the example, but label-overlap can fail.
+No full proof-level novelty exclusion; unbounded loss/density-ratio arguments are classical. No priority or venue claim.
