@@ -6,6 +6,8 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
 ## Living record
+- [QUANTUS_BATCH_AUDIT](research/QUANTUS_BATCH_AUDIT.md): pinned-function component test demonstrates first-batch truncation; benchmark impact and novelty unverified.
+- External XAI screen: [reorientation](research/XAI_REORIENTATION_V55.md), [explanation utility](research/EXPLANATION_UTILITY_V56.md); no active manuscript.
 - External problem screen v5.1–v5.4: [gap](research/GAP_SCREEN_V51.md), [sensor retirement](research/EXTERNAL_PROBLEM_V52.md), [multiplicity](research/MULTIPLICITY_SCREEN_V53.md), [interactive constraints](research/INTERACTIVE_CONSTRAINTS_V54.md). All candidates suspended; fixed linear explanation queries reduce to classical QP.
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
 - [CASHOMON_NORMALIZATION_AUDIT](research/CASHOMON_NORMALIZATION_AUDIT.md): public signed PFI scaling audit, actual empirical impact unknown.
@@ -69,6 +71,9 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
+Current: QBA-1 verified on synthetic records by executing pinned Quantus function excerpts. Same records produce +1/-1 under batch permutation and 0 when pooled. No full upstream installation or evidence of affected published results. No active manuscript. Next gate: full-package reproduction and real benchmark impact, then decide whether a broader research question exists; otherwise treat as software defect. See QUANTUS_BATCH_AUDIT. All prior failed gates remain binding.
+
+Earlier audit:
 v5.1: direct CASHomon paper and author-code audit. Unguarded divide-by-max reverses signed PFI ranking when maximum is negative and is undefined at zero; eight exact near-optimal Brier/RMSE fixtures, 45,100 max-absolute scaling order checks. No original vectors, R execution, empirical replication, or evidence of affected published results. Elementary arithmetic diagnostic, no active manuscript. v5.0 replay and all prior failures retained. Stop routine extensions; follow up only on actual raw VIC vectors or specific independently motivated defect/application. See CASHOMON_NORMALIZATION_AUDIT.
 
 To replay the twelve stored JS results from v5.0 in a local checkout: `node experiments/replay_saved_results.mjs` (Node 22 recommended).
