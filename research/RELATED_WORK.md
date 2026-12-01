@@ -106,3 +106,10 @@ A3–A5 rely on standard LP duality and quadratic expansions; no new general DRO
 - [Bartl et al., sensitivity analysis of Wasserstein DRO](https://pmc.ncbi.nlm.nih.gov/articles/PMC8670962/): first-order sensitivity and constrained corrections; TV and quadratic PFI are different settings, but derivative-based robustness is not new. Abstract screened.
 - [Cai, Low and Xia, adaptive confidence intervals under shape constraints](https://arxiv.org/abs/1305.5673): local modulus and honest adaptation are established statistical concepts. A7 is a direct two-point lower bound for an explicit mean family, not new adaptation theory.
 No proof-level comprehensive novelty audit. Treat A6–A8 as baseline/obstruction results; do not claim the delta/sqrt(n) term or delta^-2 sample count alone is novel.
+
+## Continuous-class transport screen — 2026-12-01
+- [Fisher et al., MCR](https://pmc.ncbi.nlm.nih.gov/articles/PMC8323609/), Proposition 15: covariance expression for marginal model reliance; A10/A11 directly use the established formula. No novelty in this formula.
+- [Exploring and Interacting with the Set of Good Sparse GAMs, NeurIPS 2023](https://papers.nips.cc/paper_files/paper/2023/hash/b1719f44953c2e0754a016ab267fe4e7-Abstract-Conference.html): support-specific ellipsoids, importance ranges and class restrictions; publisher abstract checked. A11 assumes a single full unrestricted affine ellipsoid, not a union.
+- [Robust outlier bound condition to phase retrieval with adversarial sparse outliers](https://www.sciencedirect.com/science/article/pii/S1063520325000739): rank-one lifting and global sign/phase ambiguity are classical; search excerpt checked. A9 is elementary exact interpolation, not a novel phase-retrieval result.
+- [Partial Order in Chaos, JMLR 2023](https://www.jmlr.org/papers/v24/23-0149.html): consensus across a declared Rashomon class; nearest prior art for the next class-expansion question. Re-audit the full text before asserting novelty.
+Decision: generic transport track suspended as primary novelty. No proof-level comprehensive exclusion of prior art.
