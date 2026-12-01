@@ -15,17 +15,12 @@ A forced o(delta) cancellation under membership preservation would be a certific
 Met.
 
 ## Replacement [REJECTED]
-Nonconvex branch entry: a pure covariate shift of TV o(1) causes a discontinuous jump in explanation width that is not controlled by an IPM on any fixed explanation functional.
-
-Killed by T15: the jump occurs when an excess risk (an expectation) crosses the tolerance. Its location is controlled by the loss IPM (T4). Away from the boundary the modulus is 0 or an expectation modulus. The discontinuity is a classical boundary crossing.
+Nonconvex branch entry. Killed by T15.
 
 ## Program status
-Closed. No open conjecture. No further replacement is proposed. Finite-class expectation contrasts, ratios, conditional expectations, the unanimity gap, moment constraints, the infinite linear class, and nonconvex branch entry are all reduced to classical facts or to the incremental separation V1/T13.
+Closed. No open conjecture. Third consecutive attack without progress on any open conjecture. No replacement is proposed inside this program: every natural extension (ratios, conditionals, infinite linear class, nonconvex branch entry) reduced to classical IPM, boundary crossing, or the incremental separation V1/T13.
 
-A new program would need a question outside this domain. None is stated.
-
-## Attack recheck
-A further attack found no open conjecture. Closure stands. No replacement is proposed.
+A new program would need a question outside finite-class smooth functions of expectations and their boundary crossings. None is stated here.
 
 ## Closed
 T7--T15.
