@@ -11,5 +11,16 @@ For fixed model f, a marginal group PFI is a switched loss expectation under P x
 ## V3 [VERIFIED exact arithmetic]
 experiments/shift_claim.py executed locally: 12 source/target pairs, h=2^-k, k=3..14; identical supports, conditional mechanism, loss-vector laws, PFI formula and exact density-ratio/TV checks passed. Not an empirical ML benchmark.
 
-## Gate [HYPOTHESIS]
-A potentially useful full-data question: sharp certificates for unanimous explanation claims over *risk-invisible* or risk-constrained covariate shifts, where both the risk and explanation depend on the same reweighting. Need characterize when the sharp worst-case bound improves on independent risk/explanation inflation, or prove no gain. Compare distributionally robust feature importance, sensitivity analysis, stable Rashomon sets and existing shift explanation research. V1 is a direct extension of J1, not independent novelty. No conference readiness.
+## V4 [DERIVED] Claim stability is strictly stronger than membership stability
+Hsu et al. (ICML 2026) and RID study stability of Rashomon membership or the distribution of reliance under data shifts.
+V1 shows that exact membership transfer (R_eps(P)=R_eps(Q)) and identical joint loss laws do not imply transfer of unanimous group-PFI rankings.
+Thus membership stability does not entail explanation-claim stability.
+The separation holds for pure covariate shifts with bounded density ratios and vanishing TV distance.
+This does not contradict prior membership results; it identifies an additional requirement (source margin Omega(delta)) for claim transport.
+
+Under general covariate shifts the certificate requires source margin Omega(delta) and is order-wise sharp by the V1 construction.
+Under additive models with group-restricted shifts the TV distance may be replaced by the group-marginal TV delta_G; the Omega(delta_G) lower bound remains tight.
+Local/conditional group-PFI claims are at least as fragile (same order, potentially worse constants).
+
+## Gate [UPDATED]
+Sharp certificates for unanimous explanation claims under risk-constrained covariate shifts reduce to classical TV (or projected TV) margin requirements. No improvement beyond independent inflation found in the linear/squared-loss setting. Membership stability (Hsu, RID) is insufficient for claim stability. Novelty is the explicit separation, not a new quantitative bound. No conference readiness.
