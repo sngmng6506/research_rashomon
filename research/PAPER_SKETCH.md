@@ -1,4 +1,4 @@
-# Paper sketch — 2026-12-01
+# Archived paper sketch (transport branch; suspended) — 2026-12-01
 
 ## Title
 Membership stability does not imply explanation-claim stability under covariate shift
@@ -17,4 +17,4 @@ Membership stability does not imply explanation-claim stability under covariate 
 MCR (Fisher et al., JMLR 2019) defines switched risk over two independent draws; Hsu et al. (ICML 2026) addresses membership transfer, not this specific claim modulus. The existence of second-order cancellation is not by itself a new statistical result. Need proof-level comparison with constrained sensitivity, influence-function and distributionally robust optimization literature. No submission-ready main theorem, empirical validation or established novelty.
 
 ## Next gate
-All previous submission candidates remain suspended. v4.2 locked descriptive real-covariate pilot failed predictive adequacy/consensus gate, including weak recovery on the known additive mean control. No new manuscript. B1–B25 and verified oracle retained. No novelty or conference readiness; reopen only for a concrete external application with independent larger data and target-matched learned comparison.
+All previous manuscript candidates remain suspended; this transport sketch is not the active submission plan. v5.0 RESEARCH_AUDIT_V50 confirms the locked v2.5, v2.8 and v4.2 failures and retains B1–B25 as the most coherent theoretical baseline. No submission readiness or proof-level novelty exclusion. Reopen only for a specific independently motivated application or concrete defect, with matched strong baseline and locked evaluation.
