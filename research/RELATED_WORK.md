@@ -255,3 +255,9 @@ G1–G2 elementary projection/norm geometry and a scoped lower construction. No 
 - [An Anatomy of the Rashomon Effect](https://arxiv.org/html/2601.06730v1): inspected Sections 1–2; taxonomy and multiplicity definitions already established.
 - [Impossibility Theorems for Feature Attribution](https://pmc.ncbi.nlm.nih.gov/articles/PMC10786278/), [Attribution-based Explanations that Provide Recourse Cannot be Robust](https://jmlr.org/papers/v24/23-0042.html), [Local Additive Feature Attribution: A Mathematical Taxonomy and Reporting Checklist](https://arxiv.org/abs/2607.14271), and [Do Feature Attribution Methods Correctly Attribute Features?](https://cdn.aaai.org/ojs/21196/21196-13-25209-1-2-20220628.pdf): retrieved abstracts or search excerpts only; distinction between attribution semantics and behavior probes is established. PDF not directly inspected.
 H1–H3 are specific diagnostic examples using elementary linear Shapley identities and Gaussian probability. No exhaustive proof-level novelty exclusion.
+
+## Metric inversion follow-up — 2026-12-01
+- [Spieker et al.](https://arxiv.org/abs/2606.06056): rechecked rendered full text Section III-B, lines 46–48, MR1 definition; H4 is specific to FS and FS_rank, not AOPC or all MR metrics.
+- [Yeh et al., On the (In)fidelity and Sensitivity for Explanations](https://arxiv.org/abs/1901.09392): directly opened abstract/introduction, existing analysis of metric-optimal explanations and perturbation-dependent evaluation.
+- [Tomsett et al., Sanity Checks for Saliency Metrics](https://arxiv.org/abs/1912.01451): retrieved search/abstract evidence on metric reliability and differing rankings.
+The deliberately incorrect-SHAP control establishes an explicit metric inversion with efficiency retained, but not a new general metric-gaming problem. No full proof-level novelty exclusion or replication of original datasets.
