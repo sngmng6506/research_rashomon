@@ -1,0 +1,78 @@
+{
+  "momentChecks": 8405,
+  "thresholdChecks": 4410,
+  "profileChecks": 549,
+  "matchChecks": 5,
+  "cases": [
+    {
+      "a": 1,
+      "b": 1,
+      "c": 0.2,
+      "fullZeroCost": 0.04000000000000001,
+      "maskZeroCost": 1.04,
+      "ratio": 25.999999999999996,
+      "matchedRisk": 0.54,
+      "fullWitnessFIS": 0.21393876913398358,
+      "maskWitnessFIS": -0.13764613536982995
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "c": 0.4,
+      "fullZeroCost": 0.16000000000000003,
+      "maskZeroCost": 1.1600000000000001,
+      "ratio": 7.249999999999999,
+      "matchedRisk": 0.6600000000000001,
+      "fullWitnessFIS": 0.3299230723708755,
+      "maskWitnessFIS": -0.5613753694259567
+    },
+    {
+      "a": 0.5,
+      "b": 1,
+      "c": 0.1,
+      "fullZeroCost": 0.010000000000000002,
+      "maskZeroCost": 0.26,
+      "ratio": 25.999999999999996,
+      "matchedRisk": 0.135,
+      "fullWitnessFIS": 0.05348469228349484,
+      "maskWitnessFIS": -0.034411533842457764
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "c": 1,
+      "fullZeroCost": 1,
+      "maskZeroCost": 5,
+      "ratio": 5,
+      "matchedRisk": 3,
+      "fullWitnessFIS": 1.4641016151377566,
+      "maskWitnessFIS": -3.549193338482981
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "c": -0.2,
+      "fullZeroCost": 0.04000000000000001,
+      "maskZeroCost": 1.04,
+      "ratio": 25.999999999999996,
+      "matchedRisk": 0.54,
+      "fullWitnessFIS": 0.2139387691339807,
+      "maskWitnessFIS": -0.13764613536982617
+    }
+  ],
+  "example": {
+    "a": 1,
+    "c": 0.2,
+    "eps": 0.08,
+    "fullFIS": [
+      -0.1931370849898476,
+      0.03313708498984759
+    ],
+    "maskFIS": [
+      -0.1134859202226287,
+      -0.051999512590547026
+    ],
+    "pmin": 0.6499939073818377,
+    "pmax": 1.4185740027828584
+  }
+}
