@@ -295,3 +295,7 @@ Narrow retained question is original-mean class adequacy relative to a declared 
 
 ## Direction learning — 2026-12-01
 - [Multiple-Splitting Projection Test for High-Dimensional Mean Vectors, JMLR 2022](https://jmlr.org/papers/v23/20-1103.html), [Projection Test for Mean Vector in High Dimensions, JASA 2024](https://doi.org/10.1080/01621459.2022.2142592), [Cross Projection Test for High-Dimension Mean Vectors](https://www3.stat.sinica.edu.tw/statistica/J35n2/J35N222/J35N222.html): retrieved abstracts/indexed excerpts establish projection learning, split inference and mitigation of split power loss. No full proof audit. v4.6 reduces known-design directional leakage to standard Gaussian mean testing; invariant norm comparator is classical, no novelty.
+
+## Summary identification — 2026-12-01
+- [NIST partial correlation](https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/partcorr.htm): retrieved formula for three-variable partial correlation; the PSD interval in K1 is classical.
+- [Fisher et al., MCR, JMLR 2019](https://www.jmlr.org/beta/papers/v20/18-760.html) and [Hooker et al., conditional permutation](https://link.springer.com/article/10.1007/s11222-021-10057-z): retrieved abstracts/excerpts, existing model reliance and conditional replacement targets. K1–K3 extend repository B29 endpoint example and B26 paired-score expression; no complete proof-level novelty comparison or actual federated information constraint.
