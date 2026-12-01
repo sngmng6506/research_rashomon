@@ -1,4 +1,4 @@
-// Deterministic integer moment checks and numerical chi-square identities; no empirical benchmark.
+// Deterministic exact dyadic moment checks and numerical chi-square identities; no empirical benchmark.
 function run(){
  const N=256, xs=[];for(const x of [-1,0,1])for(const y of [-1,0,1])xs.push([x,y]);
  const assert=(x,m)=>{if(!x)throw Error(m)};
