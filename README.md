@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [DIRECTION_SELECTION_PROTOCOL](research/DIRECTION_SELECTION_PROTOCOL.md) / [DIRECTION_SELECTION](research/DIRECTION_SELECTION.md): matched direction-learning test, invariant full-norm comparator.
 - [DIRECT_LEAKAGE](research/DIRECT_LEAKAGE.md): common-risk missing-width witness and exact fixed-design directional test.
 - [ADEQUACY_POWER](research/ADEQUACY_POWER.md): prospective Gaussian fixed-design power for predictive adequacy alone.
 - [REAL_COVARIATE_NOISE_AUDIT](research/REAL_COVARIATE_NOISE_AUDIT.md): classical fixed-design noise bias and post-hoc diagnosis of v4.2.
@@ -62,4 +63,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.5: direct directional leakage diagnostic, common cap L_V*+e. A nonzero orthogonal contrast witness implies positive halfwidth deficit without a small-G certificate. Classical t inference under known fixed Gaussian design; 16 population cases, 64 power cells, 1,280,000 simulated pivots. Oracle parity witness power .9285 at d=4,n=32; wrong direction misses positive deficit. Different target from v4.4; no claim of matched efficiency, rank reversal, predictive adequacy, learned witness, real-data trial, full CI or novelty. Local code SHA verified; output JSON reproducible. All previous failed gates retained. See DIRECT_LEAKAGE. No conference readiness.
+v4.6: locked known-design Gaussian row-space leakage test comparison. Classical norm chi-square UMP invariant; same-data naive direction selection false positives approach one; valid dense split projection has no advantage over full norm in all 15 dense alternatives. 35 settings, 700,000 paired Gaussian sequence draws, 20 null-size checks. Sparse coordinate max can improve power given basis sparsity. No real data, learned operator, unknown variance, full CI or novelty. All earlier negative gates binding. Close direction-learning diagnostic; no submission readiness. See DIRECTION_SELECTION.
