@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [ADEQUACY_POWER](research/ADEQUACY_POWER.md): prospective Gaussian fixed-design power for predictive adequacy alone.
 - [REAL_COVARIATE_NOISE_AUDIT](research/REAL_COVARIATE_NOISE_AUDIT.md): classical fixed-design noise bias and post-hoc diagnosis of v4.2.
 - [REAL_COVARIATE_PROTOCOL](research/REAL_COVARIATE_PROTOCOL.md) / [REAL_COVARIATE_RESULTS](research/REAL_COVARIATE_RESULTS.md): locked real-data descriptive pilot, gate failed.
 - [RESEARCH_SELECTION](research/RESEARCH_SELECTION.md): consolidated research decisions, direct proof comparison and verified common finite-population oracle.
@@ -60,4 +61,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.3: classical fixed-design pure-error/lack-of-fit decomposition shows raw empirical gap has additive noise bias sigma^2(K-r)/n under homoskedasticity. Executed 100,000 synthetic fixed-design draws with exactly additive mean on v4.2 splits; raw .05 gap criterion fails 72.72–79.57% Gaussian and 77.26–84.07% Rademacher. All five conservative Gaussian-assumption simultaneous gap upper bounds exceed .05. Real-data model assumptions unvalidated; no population adequacy, PFI inference, full CI or novelty claim. Local script SHA verified. v4.2 and all prior negative gates remain binding; close pilot audit, no post-hoc rescue or dataset sweeps. See REAL_COVARIATE_NOISE_AUDIT. No submission readiness.
+v4.4: prospective predictive-adequacy power calculation under fixed replicated design and independent Gaussian equal-variance errors; 110 grid points and 600,000 pivot draws. At assumed variance .6, d=4, alpha=.05, unknown variance, first tested doubling-grid n for 80% power is 512/2048/16384 at true G=0/.025/.04. Not exact minimum sample sizes, full PFI study power or real-data results. Script SHA verified; full numerical JSON reproducible, not uploaded. Classical inference; all previous failed gates remain binding. No external use case, independent data, full CI or conference readiness. See ADEQUACY_POWER.
