@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [CLASS_DEPENDENCE](research/CLASS_DEPENDENCE.md): nested-class margin identity, conditional-PFI example, explanation completeness.
 - [CONTINUOUS_TRANSPORT](research/CONTINUOUS_TRANSPORT.md): homogeneous loss-law symmetry, continuous-class PFI reversal, affine ellipsoid sufficiency.
 - [STATISTICAL_TRANSPORT](research/STATISTICAL_TRANSPORT.md): exact source-dependent modulus, honest adaptation cost, finite-class certificate.
 - [APPROXIMATE_TRANSPORT](research/APPROXIMATE_TRANSPORT.md): approximate risk constraints, matched two-parameter modulus, tied active margins.
@@ -29,4 +30,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v1.2: full homogeneous linear loss-vector laws identify the symmetrized data law, not its means; explicit common-conditional PFI reversal extends to a continuous class. Full affine positive-tolerance Rashomon ellipsoid equality instead identifies all difference-PFI maps (full rank, fixed coordinates). Executed JS checks: 181 populations, 1,448 pointwise identity cases, 10 reversal configurations; no independent full checkout/CI. Classical mechanisms, novelty unverified. Suspend generic transport as primary contribution; next investigate model-class dependence of consensus under nested classes with equal/nearly equal optimum risk, after prior-art audit. See CONTINUOUS_TRANSPORT and NORTH_STAR.
+v1.3: B1–B4 establish exact nested-class margin geometry, linearity of conditional difference-PFI in predictors, an on-distribution consensus-loss example with identical unique Bayes optimum, and representer-based explanation completeness. Executed JS checks: 12 projection configurations, 432 conditional switching checks, 5 consensus-loss configurations. No full checkout/CI or empirical benchmark. Classical ingredients; novelty unverified. Multi-class Rashomon exploration already exists (CASHomon). Next: statistical explanation-completeness certificates relative to richer classes; compare conditional-mean residual tests and model-class selection. Generic transport remains suspended. See CLASS_DEPENDENCE and NORTH_STAR.
