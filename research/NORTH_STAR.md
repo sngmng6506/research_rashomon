@@ -18,9 +18,14 @@ V1 supplies the matching construction: identical joint loss laws, identical R_ε
 ## Revised conjecture [REJECTED]
 Under covariate shifts constrained to preserve a declared finite set of moments (not merely TV and not the full loss law), the sharp modulus of a group-PFI contrast can be strictly smaller than the unrestricted TV modulus, with an explicit moment-determined rate that is not a corollary of TV or of ellipsoid geometry on a fixed design.
 
-Killed by T8: for linear models and squared loss, marginal group-PFI is a polynomial in a finite cross-moment vector. Preserving those moments freezes the functional (modulus 0). Omitting any of them permits a Θ(δ) perturbation at the same TV scale (V1). No intermediate rate exists. The kill criterion applies: the constraint is equivalent to exact preservation of the defining moments, not to a refined classical perturbation bound.
+Killed by T8: for linear models and squared loss, marginal group-PFI is a polynomial in a finite cross-moment vector. Preserving those moments freezes the functional (modulus 0). Omitting any of them permits a Θ(δ) perturbation at the same TV scale (V1). No intermediate rate exists.
 
-## Replacement conjecture
-For an explanation functional that is not a polynomial in any fixed finite moment vector (conditional group-PFI, or marginal PFI of a non-linear model class whose switched risk depends on the full conditional law), there exist moment constraints of fixed order that keep the Rashomon membership stable while forcing the explanation-contrast modulus to be o(δ) but not identically zero, with the rate determined by the approximation of the functional by its moment projection.
+## Replacement conjecture [REJECTED]
+For an explanation functional that is not a polynomial in any fixed finite moment vector, moment constraints of fixed order force the contrast modulus to be o(δ) but not zero, at a rate determined by moment projection.
 
-Kill criterion: if every such functional's modulus under moment constraints of order k is either 0 or Θ(δ) with no dependence on k, or if the rate is identical to the modulus of the best degree-k polynomial approximation under TV, reject as classical approximation theory.
+Killed by T9: for any bounded functional, moment agreement plus TV ≤ δ yields modulus ≤ 2δ times the best approximation error from the moment space. This is exactly the classical approximation-theoretic TV modulus. Discontinuous functionals retain Θ(δ). The kill criterion applies.
+
+## Second replacement conjecture
+Under the joint constraint of moment agreement up to order k and a uniform likelihood-ratio bound Γ (not implied by TV alone), the modulus of a conditional group-PFI contrast is o(δ) with a rate that depends on both k and Γ and is strictly smaller than the modulus available from either constraint alone.
+
+Kill criterion: if the joint constraint is equivalent to a smaller TV ball, or if the rate is the minimum of the pure-TV rate and the pure-moment rate, reject.
