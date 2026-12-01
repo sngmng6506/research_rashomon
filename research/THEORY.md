@@ -37,10 +37,15 @@ Let phi be any bounded measurable functional of the law, |phi|<=M. Let P,Q satis
 |phi(P)-phi(Q)| <= 2 delta * inf_{v in V_k} ||phi - v||_infty,
 because <P-Q, v>=0 and |<P-Q, phi-v>| <= 2 delta ||phi-v||_infty. The right-hand side is exactly the total-variation modulus of the best approximation of phi from V_k. For conditional expectations or switched risks of non-linear models the same bound applies whenever the functional is bounded. If phi is discontinuous the approximation error stays positive and the modulus remains Theta(delta) by placing the delta-mass at a jump. In all cases the rate is the classical approximation rate under TV; it is not an explanation-specific improvement. This meets the kill criterion of the replacement conjecture.
 
+## T10 [DERIVED negative] Likelihood-ratio plus moments collapses to implied TV
+Suppose dQ/dP lies in [1/Gamma, Gamma] with Gamma=1+eps. Then TV(P,Q) <= eps/(2+eps). Any pair obeying the joint constraint of this likelihood-ratio bound and moment agreement up to order k therefore obeys TV <= delta_Gamma := eps/(2+eps). Applying T9 at this delta_Gamma yields
+|phi(P)-phi(Q)| <= 2 delta_Gamma * approx_k(phi)
+for any bounded functional phi. The right-hand side is the moment-approximation modulus evaluated at the total variation already implied by the likelihood-ratio bound alone. It does not improve on the minimum of (i) the pure likelihood-ratio constraint via its implied TV and (ii) the pure moment constraint at that same TV. The joint constraint is therefore not strictly stronger than the better of the two pure constraints for bounded explanation functionals. This meets the kill criterion of the second replacement conjecture.
+
 ## Candidate [HYPOTHESIS, not accepted]
 Investigate the cost of certifying *joint explanation claims* from admissible data/evidence when competing near-optimal models disagree: distinguish irreducible ambiguity, insufficient information, and uncertainty due to model/target shift. A meaningful contribution must go beyond standard constrained risk gaps, confidence sets, partial orders, c-optimal design and active learning. A possible target is non-linear/nonconvex or model-class-robust claims with an explicit evidence model and matching impossibility/achievability; no theorem yet.
 
 ## Next gate
-1. T7, T8, T9 close risk-coupling, finite-moment, and moment-constrained-approximation routes for marginal and conditional PFI under TV.
-2. A remaining non-classical target requires a constraint strictly stronger than moments-plus-TV (for example a uniform bound on the likelihood ratio together with moment matching) that is not equivalent to a smaller TV ball.
-3. Do not reopen T7--T9.
+1. T7--T10 close risk coupling, pure moments, moment-plus-TV approximation, and likelihood-ratio-plus-moments for bounded explanation functionals.
+2. Further constraints that are not reducible to a TV ball or to polynomial approximation (for example shape constraints on the density ratio that are not uniform bounds, or constraints on conditional laws given a sigma-algebra coarser than the features) remain formally open but have not produced a non-classical rate.
+3. Do not reopen T7--T10. A new conjecture must name a constraint class that is provably not equivalent to TV or to moment matching.
