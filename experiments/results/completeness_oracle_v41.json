@@ -1,0 +1,142 @@
+{
+  "seed": 20261205,
+  "pairChecks": 400,
+  "donorChecks": 2400,
+  "completionChecks": 400,
+  "nestingChecks": 400,
+  "emptyChecks": 80,
+  "cases": [
+    {
+      "d": 3,
+      "rho": 0.2,
+      "epsilon": 0.98,
+      "additiveRank": 4,
+      "completedRank": 7,
+      "fullRank": 8,
+      "additiveMinimum": 0.019296972170560256,
+      "completedMinimum": -0.019896904477142652,
+      "fullMinimum": -0.019896904477142208
+    },
+    {
+      "d": 3,
+      "rho": 0.6,
+      "epsilon": 0.8200000000000001,
+      "additiveRank": 4,
+      "completedRank": 7,
+      "fullRank": 8,
+      "additiveMinimum": 0.12091070231841061,
+      "completedMinimum": -0.16886162210198674,
+      "fullMinimum": -0.16886162210198674
+    },
+    {
+      "d": 3,
+      "rho": 0.9,
+      "epsilon": 0.595,
+      "additiveRank": 4,
+      "completedRank": 7,
+      "fullRank": 8,
+      "additiveMinimum": 0.08688227620971128,
+      "completedMinimum": -0.2924581771381768,
+      "fullMinimum": -0.29245817713817707
+    },
+    {
+      "d": 4,
+      "rho": 0.2,
+      "epsilon": 0.98,
+      "additiveRank": 5,
+      "completedRank": 9,
+      "fullRank": 16,
+      "additiveMinimum": 0.019296972170560256,
+      "completedMinimum": -0.019896904477142652,
+      "fullMinimum": -0.019896904477142208
+    },
+    {
+      "d": 4,
+      "rho": 0.6,
+      "epsilon": 0.8200000000000001,
+      "additiveRank": 5,
+      "completedRank": 9,
+      "fullRank": 16,
+      "additiveMinimum": 0.12091070231841061,
+      "completedMinimum": -0.16886162210198674,
+      "fullMinimum": -0.16886162210198652
+    },
+    {
+      "d": 4,
+      "rho": 0.9,
+      "epsilon": 0.595,
+      "additiveRank": 5,
+      "completedRank": 9,
+      "fullRank": 16,
+      "additiveMinimum": 0.08688227620971128,
+      "completedMinimum": -0.29245817713817723,
+      "fullMinimum": -0.29245817713817723
+    },
+    {
+      "d": 5,
+      "rho": 0.2,
+      "epsilon": 0.98,
+      "additiveRank": 6,
+      "completedRank": 11,
+      "fullRank": 32,
+      "additiveMinimum": 0.019296972170560034,
+      "completedMinimum": -0.01989690447714243,
+      "fullMinimum": -0.019896904477142208
+    },
+    {
+      "d": 5,
+      "rho": 0.6,
+      "epsilon": 0.8200000000000001,
+      "additiveRank": 6,
+      "completedRank": 11,
+      "fullRank": 32,
+      "additiveMinimum": 0.12091070231841017,
+      "completedMinimum": -0.16886162210198674,
+      "fullMinimum": -0.16886162210198652
+    },
+    {
+      "d": 5,
+      "rho": 0.9,
+      "epsilon": 0.595,
+      "additiveRank": 6,
+      "completedRank": 11,
+      "fullRank": 32,
+      "additiveMinimum": 0.08688227620971134,
+      "completedMinimum": -0.29245817713817657,
+      "fullMinimum": -0.29245817713817684
+    },
+    {
+      "d": 6,
+      "rho": 0.2,
+      "epsilon": 0.98,
+      "additiveRank": 7,
+      "completedRank": 13,
+      "fullRank": 64,
+      "additiveMinimum": 0.019296972170560256,
+      "completedMinimum": -0.019896904477142208,
+      "fullMinimum": -0.019896904477141986
+    },
+    {
+      "d": 6,
+      "rho": 0.6,
+      "epsilon": 0.8200000000000001,
+      "additiveRank": 7,
+      "completedRank": 13,
+      "fullRank": 64,
+      "additiveMinimum": 0.12091070231841017,
+      "completedMinimum": -0.16886162210198652,
+      "fullMinimum": -0.1688616221019863
+    },
+    {
+      "d": 6,
+      "rho": 0.9,
+      "epsilon": 0.595,
+      "additiveRank": 7,
+      "completedRank": 13,
+      "fullRank": 64,
+      "additiveMinimum": 0.08688227620971123,
+      "completedMinimum": -0.2924581771381775,
+      "fullMinimum": -0.2924581771381774
+    }
+  ]
+}
