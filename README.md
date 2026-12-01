@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [TRANSITION_BARRIER](research/TRANSITION_BARRIER.md): exploratory continuous sparse-model replacement and exact feature-budget/risk curve.
 - [FALSIFICATION_PROTOCOL](research/FALSIFICATION_PROTOCOL.md) / [FALSIFICATION_RESULTS](research/FALSIFICATION_RESULTS.md): locked learned-nuisance study; failed utility gate.
 - [SIMULTANEOUS_NORM](research/SIMULTANEOUS_NORM.md): rank-aware simultaneous norm bounds, hybrid certificate, root-n lower scale and oracle diagnostic.
 - [RANKING_REPRESENTATION](research/RANKING_REPRESENTATION.md): sharp obstruction size, explicit forbidden-pattern limits and simultaneous confidence regions.
@@ -42,4 +43,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v2.5 [negative result]: locked protocol commit 3a0fd59; 1,600 train/evaluation draws over four finite laws and four n per split. B31/B38/B40/oracle B31 each evaluated 72,000 queries, correct decisions 5,666/2,158/2,670/12,521; zero wrong, zero near-threshold decisions (16,800 queries each). B40 failed prespecified utility criteria at every n<=32768 per split. Stronger norm bound did not yield practical certificate gain; rare-cell and oracle conservatism persist. Suspend current practical flagship and full-reference submission candidate; preserve B26–B41. No independent checkout/CI, joint-order benchmark, external method comparison or real data. Coarse runtime not interpretable. See FALSIFICATION_RESULTS and NORTH_STAR; no venue readiness.
+v2.6: retain v2.5 failed utility gate and suspend full-reference submission candidate. D1–D2 explore continuous resource-constrained model replacement: support-intersection graph minimax connectivity and exact peak-risk curve for two disjoint k-feature Gaussian blocks with nearly identical optimal predictions. Every temporary budget q<2k has positive barrier in this family; q=2k permits zero excess-risk transition. Executed JS: 13,456 support risk checks, 100 minimax graph cases, 80 positive barrier checks. No independent checkout/CI, sampled-data benchmark, or proof-level novelty exclusion. Existing mode connectivity/sparse optimization overlap; continuity may be unnecessary for actual deployment. Next: justify a concrete continuous replacement constraint and compare prior art, or suspend. See TRANSITION_BARRIER and NORTH_STAR.
