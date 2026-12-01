@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [CASHOMON_NORMALIZATION_AUDIT](research/CASHOMON_NORMALIZATION_AUDIT.md): public signed PFI scaling audit, actual empirical impact unknown.
 - [RESEARCH_AUDIT_V50](research/RESEARCH_AUDIT_V50.md): replay of fourteen experiments, scoped mathematical audit, and consolidated research decision.
 - [JOINT_SUMMARY_IDENTIFICATION](research/JOINT_SUMMARY_IDENTIFICATION.md): sharp joint summary bounds and exact coordinate query complexity.
 - [SUMMARY_IDENTIFICATION](research/SUMMARY_IDENTIFICATION.md): sharp threshold interval from separate risk summaries and paired score information.
@@ -67,6 +68,6 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v5.0: twelve saved JS experiments replayed, all match (v2.5 timing excluded); v4.2/v4.3 Python source blobs verified and local outputs reproduced. Three locked negative gates remain failed. Limited proof-scope review; no complete novelty audit or independent full checkout/CI. Added local replay runner (not executed end-to-end on a checkout). Retain B1–B25 as theoretical baseline, other results as oracle formulas and diagnostics. No active manuscript, conference readiness or concrete external application. Stop routine extensions; resume only for a specific defect or independently motivated application. See RESEARCH_AUDIT_V50.
+v5.1: direct CASHomon paper and author-code audit. Unguarded divide-by-max reverses signed PFI ranking when maximum is negative and is undefined at zero; eight exact near-optimal Brier/RMSE fixtures, 45,100 max-absolute scaling order checks. No original vectors, R execution, empirical replication, or evidence of affected published results. Elementary arithmetic diagnostic, no active manuscript. v5.0 replay and all prior failures retained. Stop routine extensions; follow up only on actual raw VIC vectors or specific independently motivated defect/application. See CASHOMON_NORMALIZATION_AUDIT.
 
-To replay the twelve stored JS results in a local checkout: `node experiments/replay_saved_results.mjs` (Node 22 recommended).
+To replay the twelve stored JS results from v5.0 in a local checkout: `node experiments/replay_saved_results.mjs` (Node 22 recommended).
