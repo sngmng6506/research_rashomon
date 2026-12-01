@@ -1,0 +1,906 @@
+{
+  "checks": 375,
+  "general": 154,
+  "rows": [
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0,
+      "fs": 0.7048327646991335,
+      "fsRank": 0.40966552939826695,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0.25,
+      "fs": 0.7312974407587234,
+      "fsRank": 0.46259488151744677,
+      "shapMSE": 0.1111111111111111,
+      "matchedRemovalMSE": 0.1111111111111111
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0.5,
+      "fs": 0.7744372519721974,
+      "fsRank": 0.5488745039443947,
+      "shapMSE": 0.4444444444444444,
+      "matchedRemovalMSE": 0.4444444444444444
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0.75,
+      "fs": 0.8524163823495667,
+      "fsRank": 0.7048327646991335,
+      "shapMSE": 1,
+      "matchedRemovalMSE": 1
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.7777777777777777,
+      "matchedRemovalMSE": 1.7777777777777777
+    },
+    {
+      "law": "normal",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0,
+      "fs": 0.6915717710993331,
+      "fsRank": 0.3831435421986662,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "normal",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0.25,
+      "fs": 0.7171576546379247,
+      "fsRank": 0.4343153092758494,
+      "shapMSE": 0.10731272294887038,
+      "matchedRemovalMSE": 0.10731272294887038
+    },
+    {
+      "law": "normal",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0.5,
+      "fs": 0.7597682536020707,
+      "fsRank": 0.5195365072041414,
+      "shapMSE": 0.42925089179548154,
+      "matchedRemovalMSE": 0.42925089179548154
+    },
+    {
+      "law": "normal",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0.75,
+      "fs": 0.8398033215463188,
+      "fsRank": 0.6796066430926375,
+      "shapMSE": 0.9658145065398335,
+      "matchedRemovalMSE": 0.9658145065398335
+    },
+    {
+      "law": "normal",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.7170035671819261,
+      "matchedRemovalMSE": 1.7170035671819261
+    },
+    {
+      "law": "normal",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0,
+      "fs": 0.7170739437569821,
+      "fsRank": 0.43414788751396416,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "normal",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0.25,
+      "fs": 0.7442089623326382,
+      "fsRank": 0.48841792466527645,
+      "shapMSE": 0.11472424557752343,
+      "matchedRemovalMSE": 0.11472424557752343
+    },
+    {
+      "law": "normal",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0.5,
+      "fs": 0.7875581640611637,
+      "fsRank": 0.5751163281223275,
+      "shapMSE": 0.45889698231009374,
+      "matchedRemovalMSE": 0.45889698231009374
+    },
+    {
+      "law": "normal",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0.75,
+      "fs": 0.863273376543673,
+      "fsRank": 0.726546753087346,
+      "shapMSE": 1.0325182101977108,
+      "matchedRemovalMSE": 1.0325182101977108
+    },
+    {
+      "law": "normal",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.835587929240375,
+      "matchedRemovalMSE": 1.835587929240375
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0,
+      "fs": 0.7308028298005091,
+      "fsRank": 0.4616056596010183,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0.25,
+      "fs": 0.7585239429456744,
+      "fsRank": 0.5170478858913488,
+      "shapMSE": 0.09631391200951249,
+      "matchedRemovalMSE": 0.09631391200951249
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0.5,
+      "fs": 0.801803657879779,
+      "fsRank": 0.6036073157595581,
+      "shapMSE": 0.38525564803804996,
+      "matchedRemovalMSE": 0.38525564803804996
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0.75,
+      "fs": 0.8746400745743784,
+      "fsRank": 0.7492801491487568,
+      "shapMSE": 0.8668252080856124,
+      "matchedRemovalMSE": 0.8668252080856124
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.5410225921521998,
+      "matchedRemovalMSE": 1.5410225921521998
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0,
+      "fs": 0.6798800695225216,
+      "fsRank": 0.3597601390450431,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0.25,
+      "fs": 0.7045637578637296,
+      "fsRank": 0.4091275157274592,
+      "shapMSE": 0.12591050988553593,
+      "matchedRemovalMSE": 0.12591050988553593
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0.5,
+      "fs": 0.7464368904100908,
+      "fsRank": 0.4928737808201815,
+      "shapMSE": 0.5036420395421437,
+      "matchedRemovalMSE": 0.5036420395421437
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0.75,
+      "fs": 0.8278719969569386,
+      "fsRank": 0.6557439939138772,
+      "shapMSE": 1.1331945889698234,
+      "matchedRemovalMSE": 1.1331945889698234
+    },
+    {
+      "law": "normal",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 2.014568158168575,
+      "matchedRemovalMSE": 2.014568158168575
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0,
+      "fs": 0.27651316285542216,
+      "fsRank": -0.4469736742891557,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0.25,
+      "fs": 0.30201365328387386,
+      "fsRank": -0.3959726934322523,
+      "shapMSE": 0.1111111111111111,
+      "matchedRemovalMSE": 0.1111111111111111
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0.5,
+      "fs": 0.36638833354464795,
+      "fsRank": -0.2672233329107041,
+      "shapMSE": 0.4444444444444444,
+      "matchedRemovalMSE": 0.4444444444444444
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0.75,
+      "fs": 0.638256581427711,
+      "fsRank": 0.27651316285542205,
+      "shapMSE": 1,
+      "matchedRemovalMSE": 1
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.7777777777777777,
+      "matchedRemovalMSE": 1.7777777777777777
+    },
+    {
+      "law": "moderate",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0,
+      "fs": 0.26582602177511483,
+      "fsRank": -0.46834795644977034,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "moderate",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0.25,
+      "fs": 0.28865445977844245,
+      "fsRank": -0.4226910804431151,
+      "shapMSE": 0.10731272294887038,
+      "matchedRemovalMSE": 0.10731272294887038
+    },
+    {
+      "law": "moderate",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0.5,
+      "fs": 0.3460082419308811,
+      "fsRank": -0.3079835161382378,
+      "shapMSE": 0.42925089179548154,
+      "matchedRemovalMSE": 0.42925089179548154
+    },
+    {
+      "law": "moderate",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0.75,
+      "fs": 0.6045075227805939,
+      "fsRank": 0.20901504556118788,
+      "shapMSE": 0.9658145065398335,
+      "matchedRemovalMSE": 0.9658145065398335
+    },
+    {
+      "law": "moderate",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.7170035671819261,
+      "matchedRemovalMSE": 1.7170035671819261
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0,
+      "fs": 0.287038791455699,
+      "fsRank": -0.425922417088602,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0.25,
+      "fs": 0.31516757169832627,
+      "fsRank": -0.36966485660334747,
+      "shapMSE": 0.11472424557752343,
+      "matchedRemovalMSE": 0.11472424557752343
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0.5,
+      "fs": 0.3862622396209693,
+      "fsRank": -0.22747552075806143,
+      "shapMSE": 0.45889698231009374,
+      "matchedRemovalMSE": 0.45889698231009374
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0.75,
+      "fs": 0.6660315902266127,
+      "fsRank": 0.33206318045322547,
+      "shapMSE": 1.0325182101977108,
+      "matchedRemovalMSE": 1.0325182101977108
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.835587929240375,
+      "matchedRemovalMSE": 1.835587929240375
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0,
+      "fs": 0.2996831901488738,
+      "fsRank": -0.4006336197022524,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0.25,
+      "fs": 0.33094549502400833,
+      "fsRank": -0.33810900995198334,
+      "shapMSE": 0.09631391200951249,
+      "matchedRemovalMSE": 0.09631391200951249
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0.5,
+      "fs": 0.4097291593918585,
+      "fsRank": -0.180541681216283,
+      "shapMSE": 0.38525564803804996,
+      "matchedRemovalMSE": 0.38525564803804996
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0.75,
+      "fs": 0.6935384130002241,
+      "fsRank": 0.38707682600044824,
+      "shapMSE": 0.8668252080856124,
+      "matchedRemovalMSE": 0.8668252080856124
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.5410225921521998,
+      "matchedRemovalMSE": 1.5410225921521998
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0,
+      "fs": 0.2569622509885481,
+      "fsRank": -0.48607549802290384,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0.25,
+      "fs": 0.27758262188113264,
+      "fsRank": -0.4448347562377347,
+      "shapMSE": 0.12591050988553593,
+      "matchedRemovalMSE": 0.12591050988553593
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0.5,
+      "fs": 0.329037574902453,
+      "fsRank": -0.341924850195094,
+      "shapMSE": 0.5036420395421437,
+      "matchedRemovalMSE": 0.5036420395421437
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0.75,
+      "fs": 0.5716659867091517,
+      "fsRank": 0.1433319734183034,
+      "shapMSE": 1.1331945889698234,
+      "matchedRemovalMSE": 1.1331945889698234
+    },
+    {
+      "law": "moderate",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 2.014568158168575,
+      "matchedRemovalMSE": 2.014568158168575
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0,
+      "fs": 0.0022618996004800103,
+      "fsRank": -0.99547620079904,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0.25,
+      "fs": 0.00242190096052776,
+      "fsRank": -0.9951561980789445,
+      "shapMSE": 0.1111111111111111,
+      "matchedRemovalMSE": 0.1111111111111111
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0.5,
+      "fs": 0.0029003929122331682,
+      "fsRank": -0.9941992141755337,
+      "shapMSE": 0.4444444444444444,
+      "matchedRemovalMSE": 0.4444444444444444
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 0.75,
+      "fs": 0.5011309498002432,
+      "fsRank": 0.0022618996004863945,
+      "shapMSE": 1,
+      "matchedRemovalMSE": 1
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.7777777777777777,
+      "matchedRemovalMSE": 1.7777777777777777
+    },
+    {
+      "law": "heavy",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0,
+      "fs": 0.0021977718851719594,
+      "fsRank": -0.9956044562296561,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "heavy",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0.25,
+      "fs": 0.002338191445976703,
+      "fsRank": -0.9953236171080466,
+      "shapMSE": 0.10731272294887038,
+      "matchedRemovalMSE": 0.10731272294887038
+    },
+    {
+      "law": "heavy",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0.5,
+      "fs": 0.002744042294257374,
+      "fsRank": -0.9945119154114852,
+      "shapMSE": 0.42925089179548154,
+      "matchedRemovalMSE": 0.42925089179548154
+    },
+    {
+      "law": "heavy",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 0.75,
+      "fs": 0.018499915774836527,
+      "fsRank": -0.963000168450327,
+      "shapMSE": 0.9658145065398335,
+      "matchedRemovalMSE": 0.9658145065398335
+    },
+    {
+      "law": "heavy",
+      "b": [
+        1.9,
+        1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.7170035671819261,
+      "matchedRemovalMSE": 1.7170035671819261
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0,
+      "fs": 0.0023259768603061254,
+      "fsRank": -0.9953480462793878,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0.25,
+      "fs": 0.0025061507212009917,
+      "fsRank": -0.994987698557598,
+      "shapMSE": 0.11472424557752343,
+      "matchedRemovalMSE": 0.11472424557752343
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0.5,
+      "fs": 0.0030630397247900414,
+      "fsRank": -0.9938739205504199,
+      "shapMSE": 0.45889698231009374,
+      "matchedRemovalMSE": 0.45889698231009374
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 0.75,
+      "fs": 0.9793261837969376,
+      "fsRank": 0.9586523675938752,
+      "shapMSE": 1.0325182101977108,
+      "matchedRemovalMSE": 1.0325182101977108
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2.1,
+        1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.835587929240375,
+      "matchedRemovalMSE": 1.835587929240375
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0,
+      "fs": 0.002404234916972686,
+      "fsRank": -0.9951915301660547,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0.25,
+      "fs": 0.0026098062638441346,
+      "fsRank": -0.9947803874723117,
+      "shapMSE": 0.09631391200951249,
+      "matchedRemovalMSE": 0.09631391200951249
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0.5,
+      "fs": 0.003270395159313407,
+      "fsRank": -0.9934592096813731,
+      "shapMSE": 0.38525564803804996,
+      "matchedRemovalMSE": 0.38525564803804996
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 0.75,
+      "fs": 0.9897536950638243,
+      "fsRank": 0.9795073901276485,
+      "shapMSE": 0.8668252080856124,
+      "matchedRemovalMSE": 0.8668252080856124
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        0.9
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 1.5410225921521998,
+      "matchedRemovalMSE": 1.5410225921521998
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0,
+      "fs": 0.002145260414587553,
+      "fsRank": -0.9957094791708249,
+      "shapMSE": 0,
+      "matchedRemovalMSE": 0
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0.25,
+      "fs": 0.002270129465855576,
+      "fsRank": -0.9954597410682888,
+      "shapMSE": 0.12591050988553593,
+      "matchedRemovalMSE": 0.12591050988553593
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0.5,
+      "fs": 0.002620793374521945,
+      "fsRank": -0.9947584132509562,
+      "shapMSE": 0.5036420395421437,
+      "matchedRemovalMSE": 0.5036420395421437
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 0.75,
+      "fs": 0.009953721220144332,
+      "fsRank": -0.9800925575597114,
+      "shapMSE": 1.1331945889698234,
+      "matchedRemovalMSE": 1.1331945889698234
+    },
+    {
+      "law": "heavy",
+      "b": [
+        2,
+        1.1
+      ],
+      "lambda": 1,
+      "fs": 1,
+      "fsRank": 1,
+      "shapMSE": 2.014568158168575,
+      "matchedRemovalMSE": 2.014568158168575
+    }
+  ]
+}
