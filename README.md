@@ -5,19 +5,24 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
-## Research record
-- [THEORY](research/THEORY.md): definitions, exact baseline, counterexamples, open questions.
-- [RELATED_WORK](research/RELATED_WORK.md): closest prior art, overlaps, novelty gates.
-- [EXPLANATION_GEOMETRY](research/EXPLANATION_GEOMETRY.md): exact joint sets, invariant contrasts, support counterexample.
-- [STRUCTURED_EXPLANATIONS](research/STRUCTURED_EXPLANATIONS.md): partition obstruction, additive sufficiency, sparse disjunctions.
-- [EXPLANATION_CERTIFICATES](research/EXPLANATION_CERTIFICATES.md): support duality, full-rank sparse counterexample, witness completeness.
-- [RISK_EXPLANATION_STABILITY](research/RISK_EXPLANATION_STABILITY.md): sparse boundary counterexample, estimation impossibility, stable disagreement threshold profile.
-- [THRESHOLD_INFERENCE](research/THRESHOLD_INFERENCE.md): paired confidence bounds, local reduction, local and worst-case lower bounds.
-- [POPULATION_EXPLANATIONS](research/POPULATION_EXPLANATIONS.md): joint loss-law nonidentifiability of PFI, reverse boundary lower bound, joint tolerance bands.
-- [RISK_QUERY_INFORMATION](research/RISK_QUERY_INFORMATION.md): moment estimability, risk probes, bounded-error oracle width rate and shared-sample caveat.
-- [RISK_REPORTS](research/RISK_REPORTS.md): exact risk-query count, deterministic rounding caveat, closed query branch.
-- [EXPLANATION_TRANSPORT](research/EXPLANATION_TRANSPORT.md): risk-invisible covariate shift and unanimous claim reversal; claim stability strictly stronger than membership stability.
-- [AGENTS](AGENTS.md): compact research-record policy.
+## Living record
+- [THEORY](research/THEORY.md): definitions, baselines, and all retained negative results T1--T10.
+- [NORTH_STAR](research/NORTH_STAR.md): question, successive conjectures, rejections, current replacement.
+- [PAPER_SKETCH](research/PAPER_SKETCH.md): honest one-page sketch; no main theorem yet.
+- [EXPLANATION_TRANSPORT](research/EXPLANATION_TRANSPORT.md): V1 separation construction and V2--V4.
+- [RELATED_WORK](research/RELATED_WORK.md): prior-art screens, including Hsu Theorem 5.4 audit.
+- [AGENTS](AGENTS.md): research-record policy.
+
+## Archived topic notes
+Retained for the negative results and counterexamples they contain. Not duplicated into THEORY.
+- [EXPLANATION_GEOMETRY](research/EXPLANATION_GEOMETRY.md)
+- [STRUCTURED_EXPLANATIONS](research/STRUCTURED_EXPLANATIONS.md)
+- [EXPLANATION_CERTIFICATES](research/EXPLANATION_CERTIFICATES.md)
+- [RISK_EXPLANATION_STABILITY](research/RISK_EXPLANATION_STABILITY.md)
+- [THRESHOLD_INFERENCE](research/THRESHOLD_INFERENCE.md)
+- [POPULATION_EXPLANATIONS](research/POPULATION_EXPLANATIONS.md)
+- [RISK_QUERY_INFORMATION](research/RISK_QUERY_INFORMATION.md)
+- [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-Theory v0.9/v0.9a: exact all-linear-PFI risk-query count via factorial design; deterministic quantization may be flat or reveal curvature through adaptive threshold search. Restricted risk-query track rejected as primary novelty. Full-data covariate shift: exact candidate-loss law and Rashomon membership can be preserved while all good models reverse a group PFI ranking (V1). Claim transport under TV-bounded shifts requires source margin Omega(delta) and is order-wise sharp; additive + group-restricted shifts allow replacement by delta_G. Membership stability (Hsu ICML 2026, RID) does not imply claim stability (V4). Local checks: `python experiments/risk_report.py`, `python experiments/shift_claim.py`. Novelty not established; no empirical benchmark or conference readiness.
+No main theorem. Strongest statement is a separation: exact Rashomon membership and identical joint loss laws can reverse a unanimous group-PFI ranking under arbitrarily small covariate shift (V1/T6). The matching certificate is classical TV and is order-sharp (T7). Moment constraints, moment-plus-TV, and likelihood-ratio-plus-moments reduce to classical approximation or to an implied TV ball (T8--T10). Geometry, support-certificate, threshold-inference, and risk-query branches were judged classical or incremental. Novelty not established; no conference readiness. See PAPER_SKETCH.
