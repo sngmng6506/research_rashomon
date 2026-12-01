@@ -53,4 +53,4 @@ satisfies |gamma(P)-gamma(Q)| <= max_f |Delta I_G(f)| + max_f |Delta I_H(f)|. Th
 None inside this program. A functional that is not a function of finitely many expectations of fixed data functions is not on record.
 
 ## Closed
-Risk coupling (T7), pure moments (T8), moment-plus-TV approximation (T9), likelihood-ratio-plus-moments (T10), expectation-type contrasts and the finite-class unanimity gap (T11). Do not reopen.
+Risk coupling (T7), pure moments (T8), moment-plus-TV approximation (T9), likelihood-ratio-plus-moments (T10), expectation-type contrasts and the finite-class unanimity gap (T11). Do not reopen. Attack recheck: no open conjecture; closure stands.
