@@ -230,3 +230,9 @@ Actual search excerpts, not full proof comparison. E5 and the locked simulation 
 - [xplainfi, R Journal 2026](https://journal.r-project.org/articles/RJ-2026-054/): lines 53–60 directly inspected; conditional PFI preserves predictor dependence structure. [CPI documentation](https://search.r-project.org/CRAN/refmans/cpi/html/cpi.html) search result explicitly supports log-loss.
 - [Hooker et al., Unrestricted Permutation forces Extrapolation](https://arxiv.org/abs/1905.03151): retrieved abstract concerns input extrapolation. F1/F2 have full input support and independent inputs in the example, but label-overlap can fail.
 No full proof-level novelty exclusion; unbounded loss/density-ratio arguments are classical. No priority or venue claim.
+
+## Log-loss stability audit — 2026-12-01
+- Reid and Williamson, [Information, Divergence and Risk for Binary Experiments](https://jmlr.org/beta/papers/v12/reid11a.html) and [Composite Binary Losses](https://www.jmlr.org/beta/papers/v11/reid10a.html): retrieved publisher abstracts and indexed excerpts establish proper-loss regret, Bregman divergence and variational representation.
+- [Bregman Divergence Bounds and Universality Properties of the Logarithmic Loss](https://arxiv.org/abs/1810.07014): retrieved abstract establishes related regret comparisons.
+- [Conditional permutation importance revisited](https://pmc.ncbi.nlm.nih.gov/articles/PMC7362659/) and [Conditional variable importance for random forests](https://pmc.ncbi.nlm.nih.gov/articles/PMC2491635/): established conditional permutation methods.
+No full proof-level comparison this turn. F3–F5 specialize classical convex duality, recession and local curvature to PFI; fixed-law counterexample is not proof of novelty.
