@@ -7,7 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Current research decision (2026-12-01)
 
-**SUSPENDED — no active manuscript.** The retained question is whether a predictively adequate class preserves the explanation claims of a declared richer reference class under a shared risk cap. B1–B25 are the primary theoretical baseline, not a novelty claim or a validated procedure. See [research selection](research/RESEARCH_SELECTION.md) and [class dependence](research/CLASS_DEPENDENCE.md).
+**EXPLORATORY — no active manuscript.** After the user's request to resume, [ensemble joint-law identification](research/SAMPLING_ADEQUACY.md) is a distinct candidate: four-atom parity ensembles match every three-point predictive law and explanation mean/variance at identical member risk, yet their strict rank consensus differs. Exact reversal probability is partially identified on [0,1/8]; 46 integer enumeration checks passed. Classical coupling obstruction; novelty and real information-interface requirement not established. Next assess a real limited-access ensemble interface against direct member-level or contrast access and dependence bounds. Previous branches and negative gates remain suspended. The retained earlier question is whether a predictively adequate class preserves the explanation claims of a declared richer reference class under a shared risk cap. B1–B25 are the primary theoretical baseline, not a novelty claim or a validated procedure. See [research selection](research/RESEARCH_SELECTION.md) and [class dependence](research/CLASS_DEPENDENCE.md).
 
 | Evidence | Disposition |
 |---|---|
