@@ -6,7 +6,8 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
 ## Living record
-- [THEORY](research/THEORY.md): definitions, baselines, and all retained negative results T1--T10.
+- [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [TRANSPORT_AUDIT](research/TRANSPORT_AUDIT.md): review of 39 commits, counterexamples, sharp quadratic transport and validation.
 - [NORTH_STAR](research/NORTH_STAR.md): question, successive conjectures, rejections, current replacement.
 - [PAPER_SKETCH](research/PAPER_SKETCH.md): honest one-page sketch; no main theorem yet.
 - [EXPLANATION_TRANSPORT](research/EXPLANATION_TRANSPORT.md): V1 separation construction and V2--V4.
@@ -25,4 +26,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-No main theorem. Strongest statement is a separation: exact Rashomon membership and identical joint loss laws can reverse a unanimous group-PFI ranking under arbitrarily small covariate shift (V1/T6). The matching certificate is classical TV and is order-sharp (T7). Moment constraints, moment-plus-TV, and likelihood-ratio-plus-moments reduce to classical approximation or to an implied TV ball (T8--T10). Geometry, support-certificate, threshold-inference, and risk-query branches were judged classical or incremental. Novelty not established; no conference readiness. See PAPER_SKETCH.
+Reviewed 39 commits from b854177 through 574afc1. Preserved V1 and scoped negative results; corrected overly broad T10/T11/T14/T15 closure claims and related scope. A1 establishes sharp quadratic unanimous-PFI margin variation under exact loss-law preservation versus linear variation under membership preservation alone. A2 gives a finite-support local derivative criterion. Deterministic JS checks: 304 loss-preserving and 32 membership-only cases passed (underlying test function executed, no full checkout/CI). Reopen only the constrained transport question; existing second-order sensitivity literature may subsume it. No established novelty, empirical benchmark or conference readiness. See TRANSPORT_AUDIT and NORTH_STAR.
