@@ -6,6 +6,7 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
 ## Living record
+- External problem screen v5.1–v5.4: [gap](research/GAP_SCREEN_V51.md), [sensor retirement](research/EXTERNAL_PROBLEM_V52.md), [multiplicity](research/MULTIPLICITY_SCREEN_V53.md), [interactive constraints](research/INTERACTIVE_CONSTRAINTS_V54.md). All candidates suspended; fixed linear explanation queries reduce to classical QP.
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
 - [CASHOMON_NORMALIZATION_AUDIT](research/CASHOMON_NORMALIZATION_AUDIT.md): public signed PFI scaling audit, actual empirical impact unknown.
 - [RESEARCH_AUDIT_V50](research/RESEARCH_AUDIT_V50.md): replay of fourteen experiments, scoped mathematical audit, and consolidated research decision.
