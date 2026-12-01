@@ -13,19 +13,20 @@ A strict improvement in order (o(δ) under coupling) would be a certificate unav
 If every covariate shift of TV ≤ δ that preserves the joint loss law of a finite class still changes a group-PFI contrast by Θ(δ) in the worst case, and this is matched by an explicit construction, then coupling does not improve the order and the quantitative claim reduces to classical TV.
 
 ## Status [REJECTED on the order-improvement half]
-V1 supplies the matching construction: identical joint loss laws, identical R_ε, TV = 2h, contrast change = 4h = 2·TV. Exact risk coupling does not force o(δ). The independent TV upper bound is order-sharp under the strongest finite-class risk constraint available. See THEORY T7.
+V1 supplies the matching construction: identical joint loss laws, identical R_ε, TV = 2h, contrast change = 4h = 2·TV. Exact risk coupling does not force o(δ). See THEORY T7.
 
 ## Revised conjecture [REJECTED]
-Under covariate shifts constrained to preserve a declared finite set of moments (not merely TV and not the full loss law), the sharp modulus of a group-PFI contrast can be strictly smaller than the unrestricted TV modulus, with an explicit moment-determined rate that is not a corollary of TV or of ellipsoid geometry on a fixed design.
-
-Killed by T8: for linear models and squared loss, marginal group-PFI is a polynomial in a finite cross-moment vector. Preserving those moments freezes the functional (modulus 0). Omitting any of them permits a Θ(δ) perturbation at the same TV scale (V1). No intermediate rate exists.
+Moment constraints yield a strictly smaller non-classical modulus. Killed by T8 (linear case: 0 or Θ(δ)) and T9 (general bounded case: classical approximation).
 
 ## Replacement conjecture [REJECTED]
-For an explanation functional that is not a polynomial in any fixed finite moment vector, moment constraints of fixed order force the contrast modulus to be o(δ) but not zero, at a rate determined by moment projection.
+Non-polynomial functionals under moment constraints have an intermediate rate from moment projection. Killed by T9.
 
-Killed by T9: for any bounded functional, moment agreement plus TV ≤ δ yields modulus ≤ 2δ times the best approximation error from the moment space. This is exactly the classical approximation-theoretic TV modulus. Discontinuous functionals retain Θ(δ). The kill criterion applies.
+## Second replacement conjecture [REJECTED]
+Moment agreement plus a uniform likelihood-ratio bound Γ produces a modulus strictly smaller than either constraint alone.
 
-## Second replacement conjecture
-Under the joint constraint of moment agreement up to order k and a uniform likelihood-ratio bound Γ (not implied by TV alone), the modulus of a conditional group-PFI contrast is o(δ) with a rate that depends on both k and Γ and is strictly smaller than the modulus available from either constraint alone.
+Killed by T10: a uniform likelihood-ratio bound already implies a TV bound delta_Gamma. Moment agreement at that TV reproduces the T9 approximation modulus. The joint rate is not strictly better than the better of the two pure constraints.
 
-Kill criterion: if the joint constraint is equivalent to a smaller TV ball, or if the rate is the minimum of the pure-TV rate and the pure-moment rate, reject.
+## Third replacement conjecture
+There exists a constraint on covariate shifts that is not equivalent to a total-variation ball, not equivalent to agreement on any fixed finite-dimensional function space, and not equivalent to a uniform likelihood-ratio bound, under which the modulus of some natural explanation contrast (group-PFI or conditional group-PFI) is o(delta) while the unconstrained TV modulus is Theta(delta), and the improvement is not a corollary of approximation theory in a TV ball.
+
+Kill criterion: if every concrete constraint that produces o(delta) can be shown equivalent to one of the rejected classes (TV, finite moments, uniform LR, or their combination), reject and stop the transport-modulus program.
