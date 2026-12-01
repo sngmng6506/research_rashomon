@@ -99,3 +99,10 @@ Decision: restricted risk-query branch remains rejected. V1 is a worst-case line
 - [The Explainability–Reliability Gap in Fraud Detection](https://www.mdpi.com/2674-1032/5/3/77): empirical SHAP/PFI stability under distribution shifts, not evidence of novelty for our mathematical target.
 
 A3–A5 rely on standard LP duality and quadratic expansions; no new general DRO theorem claimed. A4 supplies a sharp-rate concrete PFI example. The statistical gate is whether unknown cancellation can be certified with honest and informative error bounds, beyond standard U-statistic/influence-function results. No comprehensive literature exclusion or conference readiness.
+
+## Statistical transport screen — 2026-12-01
+- [Fisher et al., JMLR 2019](https://www.jmlr.org/papers/v20/18-760.html), [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8323609/): U-statistic model reliance and finite-sample MCR inference. A8 builds on the same concentration ingredients; its target is simultaneous transported signed margins, not an MCR range at a single distribution. Relevant abstract/full-text excerpts checked.
+- [Duchi, Glynn and Namkoong, Statistics of Robust Optimization](https://doi.org/10.1287/moor.2020.1085): inference and asymptotic coverage for robust stochastic optimization with variance expansions; abstract screened. A8 is finite-sample but uses simple union bounds, not a competing asymptotically exact method.
+- [Bartl et al., sensitivity analysis of Wasserstein DRO](https://pmc.ncbi.nlm.nih.gov/articles/PMC8670962/): first-order sensitivity and constrained corrections; TV and quadratic PFI are different settings, but derivative-based robustness is not new. Abstract screened.
+- [Cai, Low and Xia, adaptive confidence intervals under shape constraints](https://arxiv.org/abs/1305.5673): local modulus and honest adaptation are established statistical concepts. A7 is a direct two-point lower bound for an explicit mean family, not new adaptation theory.
+No proof-level comprehensive novelty audit. Treat A6–A8 as baseline/obstruction results; do not claim the delta/sqrt(n) term or delta^-2 sample count alone is novel.
