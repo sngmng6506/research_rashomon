@@ -18,7 +18,7 @@ Met. Every such functional has worst-case modulus Theta(delta) under membership-
 Closed. No open conjecture. No replacement is proposed: finite-class expectation contrasts, ratios, conditional expectations, the unanimity gap, moment constraints, and the infinite linear class are all reduced to classical facts or to the incremental separation V1/T13. A new program would need a question outside smooth functions of finitely many expectations on a finite class. None is stated.
 
 ## Attack recheck
-A further attack found no open conjecture to prove or kill. The obstruction is precise: any functional of the form g(E[f_1],...,E[f_k]) has modulus controlled by the free directions left by the membership constraint, and V1 shows those directions can move at Theta(delta). No escape inside the program. Closure stands.
+Two consecutive attacks found no open conjecture to prove or kill. The obstruction is precise: any functional of the form g(E[f_1],...,E[f_k]) has modulus controlled by the free directions left by the membership constraint, and V1 shows those directions can move at Theta(delta). No escape inside the program. Closure stands. No replacement is proposed.
 
 ## Closed
 Separation novelty (T13). Order improvement (T7). Moments (T8, T9). Likelihood ratio (T10). IPM reduction (T11). Infinite linear class (T12). Ratios and conditionals (T14).
