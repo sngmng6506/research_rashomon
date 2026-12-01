@@ -113,3 +113,13 @@ No proof-level comprehensive novelty audit. Treat A6–A8 as baseline/obstructio
 - [Robust outlier bound condition to phase retrieval with adversarial sparse outliers](https://www.sciencedirect.com/science/article/pii/S1063520325000739): rank-one lifting and global sign/phase ambiguity are classical; search excerpt checked. A9 is elementary exact interpolation, not a novel phase-retrieval result.
 - [Partial Order in Chaos, JMLR 2023](https://www.jmlr.org/papers/v24/23-0149.html): consensus across a declared Rashomon class; nearest prior art for the next class-expansion question. Re-audit the full text before asserting novelty.
 Decision: generic transport track suspended as primary novelty. No proof-level comprehensive exclusion of prior art.
+
+## Model-class dependence screen — 2026-12-01
+- [Fisher et al., MCR, JMLR 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC8323609/): variable importance ranges over a declared model class and conditional model reliance. B2 uses the existing conditional-switching semantics and squared-risk cancellation.
+- [D'Amour et al., JMLR 2022](https://jmlr.org/beta/papers/v23/20-1335.html): underspecification and differing model behavior despite similar validation. Broad multiplicity motivation is established.
+- [Laberge et al., JMLR 2023](https://www.jmlr.org/papers/v24/23-0149.html): universal local/global attribution consensus over fixed Rashomon classes. B3 concerns class expansion at equal optimum rather than a new consensus definition.
+- [Hooker et al., Statistics and Computing 2021](https://link.springer.com/article/10.1007/s11222-021-10057-z): extrapolation problem for unconditional permutation and conditional importance alternatives. B2/B3 use on-distribution conditional switching, not a new importance measure.
+- [CASHomon Sets, 2026](https://arxiv.org/abs/2603.15321): Rashomon sets across model classes and hyperparameters. Generic multi-class exploration is not novel.
+- [Model Class Selection, Cecil project](https://sites.pitt.edu/~rmc144/projects/model-class-selection/): compares model classes by optimal predictive performance. Investigate underlying paper and inference assumptions before proposing class-completeness tests.
+
+Publisher pages, abstracts and search excerpts screened; no full theorem-level exclusion of prior art. B1/B4 are classical Hilbert-space projections. Next gate: conditional residual tests and class-completeness guarantees, not additional geometric identities alone.
