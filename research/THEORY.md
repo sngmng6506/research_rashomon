@@ -32,10 +32,15 @@ Let F be the three-model class of V1. For every h in (0,1/8], the covariate shif
 ## T8 [DERIVED negative] Moment constraints yield no intermediate modulus for linear group-PFI
 For linear predictors and squared loss, difference-based marginal PFI is a polynomial in the cross-moment vector (b, Sigma); see M2. In the V1 family, I_G = 2p with p = E[C^2]. Preserving this single moment freezes p and therefore freezes the contrast (modulus 0). Not preserving it permits the V1 shifts of TV = 2h with contrast change 4h. There is no constraint on a proper subset of these moments that produces a rate strictly between 0 and Theta(delta): either the moments that enter the polynomial are preserved, in which case the functional is invariant, or they are not, in which case a Theta(delta) perturbation remains feasible at the same TV scale. The revised north-star conjecture therefore fails for this functional class. Any moment constraint that "controls the switched expectations" is equivalent to preserving the finite moment vector that defines them, which is a stronger and discrete condition, not a classical TV or Wasserstein modulus with an improved rate.
 
+## T9 [DERIVED negative] Moment-constrained modulus is classical approximation
+Let phi be any bounded measurable functional of the law, |phi|<=M. Let P,Q satisfy TV(P,Q)<=delta and agree on all moments (or all functions in a linear space V_k of dimension finite). Then for every v in V_k,
+|phi(P)-phi(Q)| <= 2 delta * inf_{v in V_k} ||phi - v||_infty,
+because <P-Q, v>=0 and |<P-Q, phi-v>| <= 2 delta ||phi-v||_infty. The right-hand side is exactly the total-variation modulus of the best approximation of phi from V_k. For conditional expectations or switched risks of non-linear models the same bound applies whenever the functional is bounded. If phi is discontinuous the approximation error stays positive and the modulus remains Theta(delta) by placing the delta-mass at a jump. In all cases the rate is the classical approximation rate under TV; it is not an explanation-specific improvement. This meets the kill criterion of the replacement conjecture.
+
 ## Candidate [HYPOTHESIS, not accepted]
 Investigate the cost of certifying *joint explanation claims* from admissible data/evidence when competing near-optimal models disagree: distinguish irreducible ambiguity, insufficient information, and uncertainty due to model/target shift. A meaningful contribution must go beyond standard constrained risk gaps, confidence sets, partial orders, c-optimal design and active learning. A possible target is non-linear/nonconvex or model-class-robust claims with an explicit evidence model and matching impossibility/achievability; no theorem yet.
 
 ## Next gate
-1. The linear/squared/marginal-PFI setting is closed for both risk-coupling (T7) and moment-constraint (T8) improvements.
-2. A non-classical modulus requires an explanation that is not a finite-moment polynomial: conditional PFI, kernel or local explanations, or a non-linear model class whose switched risk is not determined by a fixed finite moment vector.
-3. Do not reopen T7 or T8.
+1. T7, T8, T9 close risk-coupling, finite-moment, and moment-constrained-approximation routes for marginal and conditional PFI under TV.
+2. A remaining non-classical target requires a constraint strictly stronger than moments-plus-TV (for example a uniform bound on the likelihood ratio together with moment matching) that is not equivalent to a smaller TV ball.
+3. Do not reopen T7--T9.
