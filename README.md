@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [CLIPPING_CALIBRATION](research/CLIPPING_CALIBRATION.md): matched tail-dependent clipping rates; exact vs approximate calibration.
 - [LOG_LOSS_STABILITY](research/LOG_LOSS_STABILITY.md): directional overlap criterion, exact dual modulus and fixed-law finite-Fisher counterexample.
 - [CONSOLIDATION](research/CONSOLIDATION.md): question-based research audit and classification loss counterexamples.
 - [SYMMETRY_AUDIT_PROTOCOL](research/SYMMETRY_AUDIT_PROTOCOL.md) / [SYMMETRY_AUDIT_RESULTS](research/SYMMETRY_AUDIT_RESULTS.md): locked sparse-selector diagnostic; standalone gate failed.
@@ -47,4 +48,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v3.0: F3–F5 characterize unrestricted conditional log-loss PFI contrast boundedness and continuity via directional essential-ratio bounds, give exact convex dual and local Fisher scale, and show a fixed strictly stochastic independent-input law with finite Fisher quantity but infinite two-sided contrast range. Executed 60 finite-law dual checks, 10 local checks and 48 integrated spike checks; first numerical bracket failed for extreme large budgets, revised grid explicitly limited. No full CI, model fitting or proof-level novelty audit. Classical mechanisms, no submission candidate; earlier negative gates unchanged. See LOG_LOSS_STABILITY and NORTH_STAR.
+v3.1: F6–F8 quantify the Bayes-relative clipping cost, matched clipped explanation-width rates across three power-tail regimes, and exact population calibration continuity versus failure of positive L1 calibration-error tolerances. Executed 60 quadrature budget/bound checks and 300 finite-population Jensen/tail checks. Numerical extrema approximate quadrature laws, not exact continuous-law widths; no model fitting, empirical calibration, full CI or theorem-level novelty audit. Classical mechanisms; suspend standalone loss-semantics flagship, preserve F1–F8 and prior negative gates. See CLIPPING_CALIBRATION and NORTH_STAR. No venue readiness.
