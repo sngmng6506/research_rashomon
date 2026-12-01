@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [RANKING_REPRESENTATION](research/RANKING_REPRESENTATION.md): sharp obstruction size, explicit forbidden-pattern limits and simultaneous confidence regions.
 - [JOINT_RANKING](research/JOINT_RANKING.md): exact joint order feasibility, pairwise noncomposition and aggregate certificates.
 - [THRESHOLD_IDENTIFIABILITY](research/THRESHOLD_IDENTIFIABILITY.md): oracle-summary separation, weak-direction lower bound and direct norm certificate.
 - [FULL_REFERENCE_MARGIN](research/FULL_REFERENCE_MARGIN.md): exact full-L2 ranking margin, misspecification and one-sided score inference.
@@ -39,4 +40,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v2.2: B32–B35 derive adjacent-comparison consensus threshold, exact joint weak-ranking risk cost via reduced-regression Gram QP, a three-feature counterexample to pairwise composition (all pair reversals feasible at eps=2, full reversal costs 44/19), and linear-in-d joint/pair cost gap in a specified family. Aggregate nonnegative contrast provides population impossibility witness and sample-split conditional confidence bound. Executed JS checks: 870 independent order projections, 180 dependent joint QPs/direct switching cases, 36 adjacent-threshold identities, 21 explicit/scaling witnesses. No independent full checkout/CI, empirical or coverage experiment. Retrieved prior-art excerpts; no full theorem-level audit, novelty unverified. Next: joint rank feasibility prior art and useful representation/statistical inference without exhaustive enumeration. See JOINT_RANKING and NORTH_STAR.
+v2.3: B36–B38 give sharp d-1 comparison obstruction size, exponential explicit forbidden-conjunction count in a 2m-feature block family, and one simultaneous score-ellipsoid confidence region for all rank queries with certified nuisance errors. Executed JS checks: 779 deletion cases, 2,044 block orders, 2,420 minimal-pattern deletions, 3,000 support inequalities. No independent full checkout/CI, empirical benchmark or coverage simulation. Direct EXAGREE and robust ordinal regression HTML sections confirm generic ranking feasibility overlap; OpenReview PDF blocked and no full Appendix D audit. Classical mechanisms; novelty unverified. Next: concrete statistical improvement over B38 for weak directions/low effective rank, or consolidate. See RANKING_REPRESENTATION and NORTH_STAR.
