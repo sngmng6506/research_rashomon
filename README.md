@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [SAMPLING_ADEQUACY](research/SAMPLING_ADEQUACY.md): uniform sampling dimension penalty and marginal coverage versus ranking consensus.
 - [METRIC_INVERSION](research/METRIC_INVERSION.md): efficiency-preserving metric inversion control and matched-target check.
 - [EXPLANATION_EVALUATION](research/EXPLANATION_EVALUATION.md): standardized exact-SHAP sensitivity mismatch and semantics-aware regression checks.
 - [ALLOCATION_TOLERANCE](research/ALLOCATION_TOLERANCE.md): complete top-k allocation recovery and sharp utility-distortion example.
@@ -51,4 +52,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v3.4: H4–H5 give an efficiency-preserving deliberately inaccurate SHAP control with perfect MR1 FS/FS_rank, and monotonic two-feature FS improvement while squared SHAP error increases. Executed 75 analytic population configurations, 375 vector checks and 154 general-d arithmetic cases; exact formula outputs retained. No original-dataset replication, trained model or library benchmark, full CI or theorem-level novelty audit. Close as diagnostic; earlier negative gates remain. No conference readiness.
+v3.5: I1–I3 audit sampling adequacy with exact population linear PFI: fixed contrast range despite exponential uniform-volume sampling cost as irrelevant dimensions increase; exact marginal ranges can miss a joint ranking reversal. Executed 27 two-resolution quadrature configurations, 5,049 marginal-range checks, 99 joint witness cases. No Monte Carlo draws, model fitting, independent CI or published-sampler replication. AISTATS 2026 publisher abstract retrieved, linked PDF failed; no claim against exact FER or targeted samplers. Classical cap and joint-range geometry; retain diagnostic, no new submission candidate. Earlier negative gates unchanged. No conference readiness.
