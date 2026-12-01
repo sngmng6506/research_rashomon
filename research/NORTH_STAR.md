@@ -1,26 +1,13 @@
 # North Star — 2026-12-01
 
-## (a) Main research question
-When does exact Rashomon membership transfer under a pure covariate shift imply transfer of unanimous explanation claims, and can any explanation functional have a non-classical transport modulus under that constraint?
+## Main question
+When does preserving predictive risk or Rashomon membership under pure covariate shift preserve unanimous population-dependent explanation claims?
 
-## (b) Main conjecture [REJECTED]
-There exists an explanation functional that is not an expectation of any fixed bounded data function, together with a constraint on pure covariate shifts that preserves Rashomon membership of a finite class, such that the modulus of a unanimous claim is o(delta) while the TV modulus of each component expectation is Theta(delta), and the improvement is a cancellation forced by the constraint rather than a classical IPM bound.
+## Status
+The broad search was closed in 574afc1 after several classical reductions. The review in TRANSPORT_AUDIT found unsupported generalizations T8--T11, T14--T15. A1 is an explicit counterexample to universal linear-order transport: exact loss-law preservation forces sharp quadratic variation at a source where membership preservation alone permits linear variation. T7 worst-case linear behavior remains valid; no contradiction. No novelty or venue readiness established.
 
-Killed by T14.
+## Bounded active question [HYPOTHESIS]
+Can explanation-specific structure yield useful, sharp and estimable certificates under approximate risk preservation when first-order transport sensitivity vanishes? A2 is a finite-support local baseline, not a novel main theorem. Need identify a meaningful gap versus constrained influence-function, second-order von Mises/U-statistic and distributionally robust sensitivity theory, then derive matching results with appropriate quantifiers.
 
-## (c) Why a positive resolution would have been a contribution
-A forced o(delta) cancellation under membership preservation would be a certificate unavailable from independent IPM bounds. None exists.
-
-## (d) Kill criterion
-Met.
-
-## Replacement [REJECTED]
-Nonconvex branch entry. Killed by T15.
-
-## Program status
-Closed. No open conjecture. Third consecutive attack without progress on any open conjecture. No replacement is proposed inside this program: every natural extension (ratios, conditionals, infinite linear class, nonconvex branch entry) reduced to classical IPM, boundary crossing, or the incremental separation V1/T13.
-
-A new program would need a question outside finite-class smooth functions of expectations and their boundary crossings. None is stated here.
-
-## Closed
-T7--T15.
+## Kill criteria
+If the proposed certificate is only a standard Taylor expansion/optimization under linear moment constraints, or depends on unrealistic information restrictions, reject it as a primary contribution. Do not infer that all Rashomon research is impossible. Keep earlier negative results and avoid no-progress commits. Next update requires a concrete theorem, counterexample, verified test or specific prior-art comparison.
