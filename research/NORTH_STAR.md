@@ -25,12 +25,12 @@ Non-polynomial functionals under moments have a projection rate. Killed by T9.
 Moments plus uniform likelihood ratio beat either alone. Killed by T10.
 
 ## Third replacement conjecture [REJECTED]
-Some constraint inequivalent to TV, finite-dimensional agreement, and uniform LR produces a non-classical o(delta) modulus.
+Some constraint inequivalent to TV, finite-dimensional agreement, and uniform LR produces a non-classical o(delta) modulus. Killed by T11, including the unanimity gap.
 
-Killed by T11. Extended: the unanimity gap on a finite class is the minimum of finitely many expectation contrasts when membership is held fixed, hence the same IPM. When membership moves, the jump is a risk-boundary crossing controlled by the loss IPM (T4). No escape.
+## Fourth replacement [REJECTED]
+Infinite linear class: some shift preserves the joint loss law of every finite subclass but reverses a unanimous ranking over the full class.
+
+Killed by T12: identical risks for all beta recover (b, Sigma), which determine every linear marginal PFI. V1 cannot be enlarged to the full linear class without losing loss-law invariance.
 
 ## Program status
-Closed. No open conjecture. No replacement is proposed: every formulation of claim transport for group-PFI on a finite class reduced to a classical IPM, and the only retained non-classical statement is the separation V1/T6.
-
-## Attack recheck
-A further attack found no open conjecture to prove or kill. Reopening would require a question outside moduli of finitely many expectations of fixed data functions. None is stated. Closure stands. No replacement inside this program.
+Closed. No open conjecture. No further replacement: finite and full linear classes, expectation contrasts, the unanimity gap, moment constraints, and likelihood-ratio constraints are all reduced to classical facts. The only retained non-classical statement is the finite-class separation V1/T6.
