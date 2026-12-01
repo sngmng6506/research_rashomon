@@ -7,6 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## Living record
 - [THEORY](research/THEORY.md): definitions, baselines, and retained and corrected results T1--T15.
+- [DIRECT_LEAKAGE](research/DIRECT_LEAKAGE.md): common-risk missing-width witness and exact fixed-design directional test.
 - [ADEQUACY_POWER](research/ADEQUACY_POWER.md): prospective Gaussian fixed-design power for predictive adequacy alone.
 - [REAL_COVARIATE_NOISE_AUDIT](research/REAL_COVARIATE_NOISE_AUDIT.md): classical fixed-design noise bias and post-hoc diagnosis of v4.2.
 - [REAL_COVARIATE_PROTOCOL](research/REAL_COVARIATE_PROTOCOL.md) / [REAL_COVARIATE_RESULTS](research/REAL_COVARIATE_RESULTS.md): locked real-data descriptive pilot, gate failed.
@@ -61,4 +62,4 @@ Retained for the negative results and counterexamples they contain. Not duplicat
 - [RISK_REPORTS](research/RISK_REPORTS.md)
 
 ## Status (2026-12-01)
-v4.4: prospective predictive-adequacy power calculation under fixed replicated design and independent Gaussian equal-variance errors; 110 grid points and 600,000 pivot draws. At assumed variance .6, d=4, alpha=.05, unknown variance, first tested doubling-grid n for 80% power is 512/2048/16384 at true G=0/.025/.04. Not exact minimum sample sizes, full PFI study power or real-data results. Script SHA verified; full numerical JSON reproducible, not uploaded. Classical inference; all previous failed gates remain binding. No external use case, independent data, full CI or conference readiness. See ADEQUACY_POWER.
+v4.5: direct directional leakage diagnostic, common cap L_V*+e. A nonzero orthogonal contrast witness implies positive halfwidth deficit without a small-G certificate. Classical t inference under known fixed Gaussian design; 16 population cases, 64 power cells, 1,280,000 simulated pivots. Oracle parity witness power .9285 at d=4,n=32; wrong direction misses positive deficit. Different target from v4.4; no claim of matched efficiency, rank reversal, predictive adequacy, learned witness, real-data trial, full CI or novelty. Local code SHA verified; output JSON reproducible. All previous failed gates retained. See DIRECT_LEAKAGE. No conference readiness.
