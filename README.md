@@ -18,6 +18,8 @@ Theory first; predictive performance is a control or validation, not the primary
 | External application and utility screens | No documented unmet requirement with matched data and strong comparator failure. |
 | Quantus / CASHomon | Scoped implementation diagnostics; original published-result impact unverified. |
 
+[Typed verdicts diagnostic (TV1–TV4)](research/CLASS_DEPENDENCE.md): upstream function-level rare-event failure reproduced (37/100 errors in fixed rare-event exclusion fixture); classical finite-sample alternatives trade power for coverage, and a two-point information bound limits safe structural certification. [Executable replay](experiments/typedvi_replay.py) verifies pinned source sections and all twelve reported count triples. Full upstream package integration and real-world prevalence unverified; diagnostic only, not an active manuscript.
+
 **Resume gate:** a new research increment requires (1) an independently specified decision or substantive open claim, (2) accessible evidence with a declared loss, explanation target and common risk budget, (3) a documented limitation of the nearest strong existing method, and (4) a falsifiable test with independent evaluation. A concrete verified defect may be investigated separately without treating it as a paper candidate. The absence of a new input is a stop condition, not a reason for another routine literature sweep, synthetic variant, retuning or status-only commit. Do not promote mathematical possibility to empirical prevalence or venue readiness.
 
 The detailed historical records below remain intact. This section supersedes historical uses of “Current” and “Active” elsewhere; [NORTH_STAR](research/NORTH_STAR.md) is the enduring question, not a second live status.
