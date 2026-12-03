@@ -1,0 +1,23 @@
+{
+  "data_sha256": "16607046cd2550dbcdb33c24c58e5b8852c5558f7b52a437e0ae20b0137ef881",
+  "split_sha256": "9b4988ded01c285e12ff2f666688804cd66e7ad4eb862ee8105211c2b6c9d88a",
+  "replay_max_delta": 0.0,
+  "dev_cells": 324,
+  "dev_clones": 237,
+  "diagnostics": {
+    "reference_risk": 0.48178087182828944,
+    "other_risk": 0.48982764881315904,
+    "mean_risk": 0.4726036175470816,
+    "oracle_selector_risk": 0.4137770516648499,
+    "oracle_segment_risk": 0.4130540888035123,
+    "other_strictly_better_mass": 0.530661040787623,
+    "reference_strictly_better_mass": 0.4693389592123769,
+    "mean_beats_both_mass": 0.056540084388185655,
+    "oracle_interior_mass": 0.1529535864978903,
+    "mean_abs_loss_contrast": 0.14405441731174864,
+    "mean_disagreement": 0.0528025710945709,
+    "mean_contrast_interval_width": 0.5216865761719429,
+    "sign_unidentified_mass": 1.0
+  },
+  "test_scored": false
+}
