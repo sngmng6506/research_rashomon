@@ -1,0 +1,104 @@
+{
+  "data_sha256": "16607046cd2550dbcdb33c24c58e5b8852c5558f7b52a437e0ae20b0137ef881",
+  "split_sha256": "9b4988ded01c285e12ff2f666688804cd66e7ad4eb862ee8105211c2b6c9d88a",
+  "cf6_retention_max_delta": 0.0,
+  "dev_cells": 324,
+  "dev_clones": 237,
+  "full_risk": {
+    "composition": 0.48178087182828944,
+    "observation_brier": 0.6382087635565302,
+    "observed_call_error": 0.5002130557035425,
+    "diversity": 0.1564278917282408
+  },
+  "retention": {
+    "composition": {
+      "confidence": {
+        "risk50": 0.413567318828889,
+        "risk80": 0.4501290603959277
+      },
+      "entropy": {
+        "risk50": 0.42724256745036876,
+        "risk80": 0.4653877169560169
+      },
+      "disagreement": {
+        "risk50": 0.46361304403899883,
+        "risk80": 0.479620458084952
+      },
+      "calibrated_confidence": {
+        "risk50": 0.43538556387166455,
+        "risk80": 0.4573429859324166
+      },
+      "calibrated_plus_disagreement": {
+        "risk50": 0.4406121456954065,
+        "risk80": 0.45771995031382473
+      }
+    },
+    "observation_brier": {
+      "confidence": {
+        "risk50": 0.5601119841458794,
+        "risk80": 0.6040332024747717
+      },
+      "entropy": {
+        "risk50": 0.5575619339101013,
+        "risk80": 0.6147441874853267
+      },
+      "disagreement": {
+        "risk50": 0.6337448849032431,
+        "risk80": 0.6354042147406109
+      },
+      "calibrated_confidence": {
+        "risk50": 0.5577717274750305,
+        "risk80": 0.6037025868548189
+      },
+      "calibrated_plus_disagreement": {
+        "risk50": 0.5582547556185099,
+        "risk80": 0.6040795512362271
+      }
+    },
+    "observed_call_error": {
+      "confidence": {
+        "risk50": 0.41802400895136177,
+        "risk80": 0.4599039288591272
+      },
+      "entropy": {
+        "risk50": 0.4316040099786202,
+        "risk80": 0.4796532316508336
+      },
+      "disagreement": {
+        "risk50": 0.503018658891512,
+        "risk80": 0.4988913416846184
+      },
+      "calibrated_confidence": {
+        "risk50": 0.430258132071561,
+        "risk80": 0.4575101673415331
+      },
+      "calibrated_plus_disagreement": {
+        "risk50": 0.42426657089012626,
+        "risk80": 0.4590045414624895
+      }
+    },
+    "diversity": {
+      "confidence": {
+        "risk50": 0.14654466531699045,
+        "risk80": 0.15390414207884404
+      },
+      "entropy": {
+        "risk50": 0.1303193664597326,
+        "risk80": 0.14935647052930975
+      },
+      "disagreement": {
+        "risk50": 0.17013184086424424,
+        "risk80": 0.15578375665565897
+      },
+      "calibrated_confidence": {
+        "risk50": 0.12238616360336595,
+        "risk80": 0.14635960092240244
+      },
+      "calibrated_plus_disagreement": {
+        "risk50": 0.11764260992310344,
+        "risk80": 0.1463596009224024
+      }
+    }
+  },
+  "test_scored": false
+}
