@@ -37,7 +37,7 @@ def risk(p, q, w):
     return float(np.average(np.sum((p-q)**2, axis=1), weights=w))
 
 
-def run(path):
+def run(path, observer=None):
     with open(path, 'rb') as f:
         sha = hashlib.file_digest(f, 'sha256').hexdigest()
     if sha != EXPECTED:
@@ -73,6 +73,7 @@ def run(path):
                 np.add.at(q[:,k],ids[j & (state == c)],1)
             q = q[ids[ix]]; q /= q.sum(1,keepdims=True)
             parts.append((mat,q,weights(ids[ix])))
+            dev_ids = ids[ix].copy()
     (xt,qt,wt),(xv,qv,wv) = parts
     mu = np.asarray(xt.T @ wt).ravel()/wt.sum()
     var = np.maximum(np.asarray(xt.power(2).T @ wt).ravel()/wt.sum()-mu**2,0)
@@ -88,7 +89,10 @@ def run(path):
             model = Ridge(alpha=lam*wt.sum(),solver='cholesky')
             model.fit(t,qt,sample_weight=wt)
             p = simplex(model.predict(v))
-            rows.append({'name':f'ridge_{width}_{lam}', 'dev_risk':risk(p,qv,wv)})
+            name = f'ridge_{width}_{lam}'
+            rows.append({'name':name, 'dev_risk':risk(p,qv,wv)})
+            if observer is not None:
+                observer(name, p.copy(), qv.copy(), wv.copy(), dev_ids.copy())
     best = min(r['dev_risk'] for r in rows)
     for r in rows:
         r['eligible_dev'] = r['dev_risk'] <= best+CAP

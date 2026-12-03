@@ -1,0 +1,37 @@
+{
+  "replay_max_delta": 0.0,
+  "data_sha256": "16607046cd2550dbcdb33c24c58e5b8852c5558f7b52a437e0ae20b0137ef881",
+  "split_sha256": "9b4988ded01c285e12ff2f666688804cd66e7ad4eb862ee8105211c2b6c9d88a",
+  "dev_cells": 324,
+  "dev_clones": 237,
+  "reference_risk": 0.48178087182828944,
+  "other_risk": 0.48982764881315904,
+  "mean_risk": 0.4726036175470816,
+  "mean_squared_disagreement": 0.0528025710945709,
+  "top_state_disagreement": 0.289873417721519,
+  "scores": {
+    "confidence": {
+      "risk50": 0.413567318828889,
+      "risk80": 0.4501290603959277
+    },
+    "entropy": {
+      "risk50": 0.42724256745036876,
+      "risk80": 0.4653877169560169
+    },
+    "disagreement": {
+      "risk50": 0.46361304403899883,
+      "risk80": 0.479620458084952
+    },
+    "calibrated_confidence": {
+      "risk50": 0.43538556387166455,
+      "risk80": 0.4573429859324166,
+      "error_prediction_mse": 0.0868077436288141
+    },
+    "calibrated_plus_disagreement": {
+      "risk50": 0.4406121456954065,
+      "risk80": 0.45771995031382473,
+      "error_prediction_mse": 0.08680459497098214
+    }
+  },
+  "test_scored": false
+}
