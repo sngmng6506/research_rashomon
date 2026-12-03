@@ -1,0 +1,80 @@
+{
+  "sha256": "16607046cd2550dbcdb33c24c58e5b8852c5558f7b52a437e0ae20b0137ef881",
+  "seed": 20261203,
+  "cap": 0.01,
+  "classes": [
+    "Baso",
+    "Ccr7_DC",
+    "Eos",
+    "Erythroid",
+    "Lymphoid",
+    "Mast",
+    "Meg",
+    "Monocyte",
+    "Neu_Mon",
+    "Neutrophil",
+    "pDC",
+    "undiff"
+  ],
+  "clone_counts": [
+    712,
+    237,
+    238
+  ],
+  "early_cell_counts": [
+    973,
+    324,
+    344
+  ],
+  "split_sha256": "9b4988ded01c285e12ff2f666688804cd66e7ad4eb862ee8105211c2b6c9d88a",
+  "train_dev_weight_sums": [
+    712.0,
+    237.0
+  ],
+  "models": [
+    {
+      "name": "constant",
+      "dev_risk": 0.6047102451042234,
+      "eligible_dev": false
+    },
+    {
+      "name": "ridge_256_0.01",
+      "dev_risk": 0.54373354555857,
+      "eligible_dev": false
+    },
+    {
+      "name": "ridge_256_0.1",
+      "dev_risk": 0.5186642321217996,
+      "eligible_dev": false
+    },
+    {
+      "name": "ridge_256_1.0",
+      "dev_risk": 0.48178087182828944,
+      "eligible_dev": true
+    },
+    {
+      "name": "ridge_1024_0.01",
+      "dev_risk": 0.8705609360951574,
+      "eligible_dev": false
+    },
+    {
+      "name": "ridge_1024_0.1",
+      "dev_risk": 0.6437595744642676,
+      "eligible_dev": false
+    },
+    {
+      "name": "ridge_1024_1.0",
+      "dev_risk": 0.48982764881315904,
+      "eligible_dev": true
+    }
+  ],
+  "best_dev": "ridge_256_1.0",
+  "test_scored": false,
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "h5py": "3.15.1"
+  }
+}
