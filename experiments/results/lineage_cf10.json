@@ -1,0 +1,44 @@
+{
+  "data_sha256": "16607046cd2550dbcdb33c24c58e5b8852c5558f7b52a437e0ae20b0137ef881",
+  "split_sha256": "9b4988ded01c285e12ff2f666688804cd66e7ad4eb862ee8105211c2b6c9d88a",
+  "dev_clones": 237,
+  "dev_cells": 324,
+  "bootstrap_draws": 2000,
+  "seed": 20261203,
+  "differences": {
+    "disagreement_minus_confidence_comp50": {
+      "point": 0.05004572521010986,
+      "percentile_2_5_97_5": [
+        -0.0023973229902578093,
+        0.08808064905380315
+      ],
+      "positive_fraction": 0.97
+    },
+    "disagreement_minus_confidence_comp80": {
+      "point": 0.029491397689024312,
+      "percentile_2_5_97_5": [
+        0.005837739923003014,
+        0.04848041129692777
+      ],
+      "positive_fraction": 0.992
+    },
+    "entropy_minus_confidence_comp50": {
+      "point": 0.013675248621479785,
+      "percentile_2_5_97_5": [
+        -0.0129384507474586,
+        0.04454666915577007
+      ],
+      "positive_fraction": 0.856
+    },
+    "entropy_minus_confidence_obs50": {
+      "point": -0.002550050235778034,
+      "percentile_2_5_97_5": [
+        -0.020976746165389512,
+        0.025674863096591703
+      ],
+      "positive_fraction": 0.6225
+    }
+  },
+  "test_scored": false,
+  "scope": "Exploratory fixed-score clone-resampling intervals, not post-selection or batch-aware confidence intervals."
+}
