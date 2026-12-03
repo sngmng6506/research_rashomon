@@ -335,3 +335,7 @@ Laberge et al., Partial Order in Chaos: Consensus on Feature Attributions in the
 
 ## All-budget spectral information — 2026-12-03
 Reopened Laberge et al., JMLR 2023, https://jmlr.org/papers/volume24/23-0149/23-0149.pdf, rendered printed pp.18 and 42 (Section 5.2.2 Eqs.28–29; Appendix B.1.2 Eqs.58–64). Their TRS reduction explicitly diagonalizes the contrast matrix and solves in eigencoordinates. M8 groups repeated weights in the product-law ANOVA setting and proves a full-curve information equivalence using rational poles; this is a scoped consequence of classical quadratic/spectral geometry, not a new TRS method. Focused search on spectral measures and trust-region secular equations; no exhaustive priority audit. Direct full-curve or threshold computation remains the obvious comparator.
+
+
+## Dependent-input spectral screen — 2026-12-03
+Directly inspected https://link.springer.com/article/10.1007/s44146-023-00059-w (Section 2, Eqs.2–4) for the classical Halmos two-projection block representation; https://francisbach.com/hermite-polynomials/ (Hermite orthogonality and Mehler identity) is already cited in the B8–B10 record. The Gaussian cross-moment formula in M9 follows directly from the generating function under standardized probabilists' normalization. Reopened https://www.jmlr.org/beta/papers/v24/23-0149.html (abstract); TRS proof-level comparison from M7–M8, not rechecked in full this turn. M9 specializes these established mechanisms to squared conditional SHAP margin information, not a novel spectral theory. No exhaustive priority audit.
