@@ -1,0 +1,108 @@
+{
+  "bridge_clones": 1786,
+  "bridge_day2_cells": 2575,
+  "cells": 49116,
+  "clone_columns": 5864,
+  "cohort_sensitivity": {
+    "all_to_all": {
+      "clones": 1216,
+      "early_cells": 1686,
+      "later_cells": 8961,
+      "mixed_state_clones": 446,
+      "single_later_cell_clones": 313,
+      "tied_mode_clones": 58
+    },
+    "all_to_named": {
+      "clones": 1004,
+      "early_cells": 1403,
+      "later_cells": 6555,
+      "mixed_state_clones": 236,
+      "single_later_cell_clones": 301,
+      "tied_mode_clones": 38
+    },
+    "undiff_to_all": {
+      "clones": 1187,
+      "early_cells": 1641,
+      "later_cells": 8870,
+      "mixed_state_clones": 444,
+      "single_later_cell_clones": 299,
+      "tied_mode_clones": 57
+    },
+    "undiff_to_named": {
+      "clones": 978,
+      "early_cells": 1362,
+      "later_cells": 6478,
+      "mixed_state_clones": 234,
+      "single_later_cell_clones": 288,
+      "tied_mode_clones": 37
+    }
+  },
+  "day_clone_counts": {
+    "2": 2643,
+    "4": 4098,
+    "6": 3949
+  },
+  "day_counts": {
+    "2": 4585,
+    "4": 14962,
+    "6": 29569
+  },
+  "duplicate_cell_ids": 0,
+  "duplicate_gene_names": 0,
+  "expression": {
+    "empty_rows": 0,
+    "explicit_zero": 0,
+    "negative": 0,
+    "nonfinite": 0,
+    "out_of_bounds_indices": 0,
+    "stored_entries": 71079357
+  },
+  "genes": 25289,
+  "note": "Named-state cohort is exploratory, not validated biological fate mapping.",
+  "observed_clones": 5857,
+  "sha256": "16607046cd2550dbcdb33c24c58e5b8852c5558f7b52a437e0ae20b0137ef881",
+  "state_counts_by_day": {
+    "2": {
+      "Baso": 68,
+      "Ccr7_DC": 7,
+      "Eos": 0,
+      "Erythroid": 12,
+      "Lymphoid": 14,
+      "Mast": 16,
+      "Meg": 10,
+      "Monocyte": 245,
+      "Neu_Mon": 0,
+      "Neutrophil": 163,
+      "pDC": 2,
+      "undiff": 4048
+    },
+    "4": {
+      "Baso": 1477,
+      "Ccr7_DC": 17,
+      "Eos": 36,
+      "Erythroid": 71,
+      "Lymphoid": 101,
+      "Mast": 267,
+      "Meg": 300,
+      "Monocyte": 2326,
+      "Neu_Mon": 0,
+      "Neutrophil": 2668,
+      "pDC": 30,
+      "undiff": 7669
+    },
+    "6": {
+      "Baso": 4453,
+      "Ccr7_DC": 40,
+      "Eos": 132,
+      "Erythroid": 282,
+      "Lymphoid": 88,
+      "Mast": 1262,
+      "Meg": 754,
+      "Monocyte": 6613,
+      "Neu_Mon": 92,
+      "Neutrophil": 6400,
+      "pDC": 17,
+      "undiff": 9436
+    }
+  }
+}
