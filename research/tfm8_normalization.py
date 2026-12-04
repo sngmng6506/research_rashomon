@@ -37,7 +37,20 @@ def boot(a):
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--checkpoint',type=Path,required=True);args=ap.parse_args()
-    torch.set_num_threads(2);p.SEED=SEED;q.self_test()
+    torch.set_num_threads(2);p.SEED=SEED
+    # TFM-7 self_test uses float32 dot products; test exact oracle in float64 instead.
+    x=np.ones((N,D));y=np.zeros(N)
+    a,b,r=q.posterior(x,y)
+    np.testing.assert_allclose(a,1.25/D,atol=1e-12,rtol=0)
+    np.testing.assert_allclose(b,0,atol=1e-12,rtol=0)
+    rr=np.random.default_rng(SEED+3)
+    for _ in range(12):
+        x,y,t=task(rr);perm=rr.permutation(D)
+        a,b,r=q.posterior(x,y);c,e,z=q.posterior(x[:,perm],y)
+        np.testing.assert_allclose(c[np.argsort(perm)],a,atol=1e-12,rtol=0)
+        np.testing.assert_allclose(e[np.argsort(perm)],b,atol=1e-12,rtol=0)
+        assert r>=0
+    print('FLOAT64_POSTERIOR_CHECKS PASS',flush=True)
     rng=np.random.default_rng(SEED);X,Y,T=map(np.stack,zip(*(task(rng) for _ in range(448))))
     tr=np.arange(256);va=np.arange(256,320);te=np.arange(320,448)
     B,P,R=map(np.stack,zip(*(q.posterior(x,y) for x,y in zip(X,Y))))
