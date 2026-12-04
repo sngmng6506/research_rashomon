@@ -4,6 +4,7 @@ import numpy as np
 import torch
 from torch import nn
 from scipy.stats import beta
+
 torch.set_num_threads(1)
 D=64; N=4096; NV=16384; Q=24; STEPS=300; B=256; H=16; SEED=1919
 rng=np.random.default_rng(SEED)
