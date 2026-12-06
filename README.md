@@ -5,7 +5,11 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
-## Current exploratory direction (2026-12-03)
+## Primary research direction (2026-12-06)
+
+**User-reaffirmed objective:** publish an international AI conference paper on the Rashomon effect itself. Study explanation ambiguity across near-optimal predictive models, what is identifiable, and what additional information resolves it. Generic intrinsic importance estimation is a supporting tool, not the manuscript objective. Return to Rashomon-specific problem and literature audit before further implementation: distinguish population/empirical Rashomon sets, sampled model pools, intrinsic oracle relevance and model-faithful consensus; test whether disagreement geometry adds information beyond risk constraints and independent calibration labels, accounting for prior RPRC counterexamples and negative gates. No novelty claim or automatic restart of failed methods. Standalone TFM/IMP expansion paused; IMP-2 code committed (f46f641), result record interrupted by user reorientation and requires execution audit before treating it as verified. Preserve prior results and use only relevant ones as controls.
+
+## Supporting exploratory directions (2026-12-03)
 
 **Current TFM importance direction (2026-12-06):** User-approved importance-specific pretraining necessity review; frozen Row2 head and unmodified JPI remain STOP. [IMP-1](research/TFM_ORDINAL_RANKING.md#imp-1--importance-specific-pretraining-necessity-and-exact-dual-gaussian-anova-control-2026-12-06): ExplainerPFN/causal PFN/FIRST overlap, exact raw posterior J under order-isotropic Gaussian Walsh prior via ANOVA kernels O(n³+kdn²), [code](research/imp1_kernel.py), 24/24 explicit checks max 5e-16; d1024/n64/k4 45.7B latent coefficients handled in .0915s CPU without enumeration. Not normalized posterior ratios or broad accuracy; no neural pretraining. Next sparse/heterogeneous unknown priors vs exact evidence mixtures, sparse ANOVA/FIRST and learned statistics; reject coefficient-count-only rationale, require actual advantage before architecture. Preserve TFM-8/JPI-2 failures, no main merge or novelty claim.
 
