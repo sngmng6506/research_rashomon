@@ -61,3 +61,6 @@ Claim tested: SM-H1. Among feature pairs that look incomparable on a small train
 - Predictors (from the 100% fraction only): SM-1 score = 1 if U1-hat <= eps, U2-hat <= eps and U12-hat > eps (either order), with a continuous version max(U1-hat, U2-hat) - eps for AUC; correlation rule |Spearman rho| > 0.5 with |rho| as the continuous version.
 - Gate: on datasets with >= 5 pairs incomparable at 25%, SM-1 AUC >= correlation AUC + .05 in >= 70% of them, and >= 6 such datasets. Otherwise SM-H1 fails on this data.
 - Known risks: persistence at 100% is a proxy for the population limit; U-hat reuses the audit split; packaged tables are small and mostly linear.
+
+### SM-3 pre-run amendment (compute only; committed before any SM-3 number was computed)
+The locked design needs about 80,000 boosting fits (6-7 hours on the 2-core environment). Changes, chosen without seeing any SM-3 output: 3 seeds instead of 5; 40 random subsets instead of 100; one boosting config (lr .1, 15 leaves, 150 iterations) instead of two; tables larger than 4,000 rows subsampled to 4,000 rows (seeded) before splitting. Labels, predictors, eps and the gate are unchanged. A dataset whose eligible pairs are all persistent or all vanishing has an undefined AUC and counts as ineligible (decided now, before results). Units for AUC are (pair, seed) cases.
