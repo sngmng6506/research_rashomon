@@ -1,0 +1,682 @@
+{
+ "F1_eps0.05_k5": {
+  "rows": {
+   "Computers": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 7.2,
+    "eligible": false
+   },
+   "Housing": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 27.0,
+    "eligible": true,
+    "top_fcr": 0.21665400202634247,
+    "rand_fcr": 0.10458337274922855,
+    "D": 0.11207062927711392,
+    "top_claims": 46.4,
+    "rand_claims": 40.540000000000006,
+    "top_div": 0.9289516328274308,
+    "rand_div": 0.8674283744651963
+   },
+   "Clothing": {
+    "eligible_splits": 4,
+    "splits_with_top_claims": 4,
+    "mean_R": 43.4,
+    "eligible": true,
+    "top_fcr": 0.37139795189330793,
+    "rand_fcr": 0.11815501161286932,
+    "D": 0.2532429402804386,
+    "top_claims": 28.25,
+    "rand_claims": 17.35125,
+    "top_div": 0.8521022030267452,
+    "rand_div": 0.5855235455455777
+   },
+   "Somerville": {
+    "eligible_splits": 4,
+    "splits_with_top_claims": 4,
+    "mean_R": 17.0,
+    "eligible": true,
+    "top_fcr": 0.3003246753246753,
+    "rand_fcr": 0.07761178884432562,
+    "D": 0.2227128864803497,
+    "top_claims": 13.5,
+    "rand_claims": 10.04625,
+    "top_div": 0.7477708113404288,
+    "rand_div": 0.6185988064041601
+   },
+   "Diamond": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 6.0,
+    "eligible": false
+   },
+   "Hdma": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 469.8,
+    "eligible": true,
+    "top_fcr": 0.7063825288267751,
+    "rand_fcr": 0.4590094064805081,
+    "D": 0.24737312234626702,
+    "top_claims": 56.8,
+    "rand_claims": 28.75,
+    "top_div": 0.9673868768789038,
+    "rand_div": 0.6553154768058225
+   },
+   "Pima.te": {
+    "eligible_splits": 4,
+    "splits_with_top_claims": 4,
+    "mean_R": 20.2,
+    "eligible": true,
+    "top_fcr": 0.33376623376623377,
+    "rand_fcr": 0.08870581848706847,
+    "D": 0.24506041527916528,
+    "top_claims": 12.0,
+    "rand_claims": 8.41375,
+    "top_div": 0.8018226652663742,
+    "rand_div": 0.5909694260691208
+   },
+   "biopsy": {
+    "eligible_splits": 2,
+    "splits_with_top_claims": 2,
+    "mean_R": 7.4,
+    "eligible": false
+   }
+  },
+  "n_eligible": 5,
+  "median_D": 0.24506041527916528,
+  "frac_D_positive": 1.0,
+  "verdict": "INCONCLUSIVE",
+  "primary": true
+ },
+ "F1_eps0.05_k10": {
+  "rows": {
+   "Computers": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 7.2,
+    "eligible": false
+   },
+   "Housing": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 27.0,
+    "eligible": true,
+    "top_fcr": 0.14613150383995535,
+    "rand_fcr": 0.04641613654316434,
+    "D": 0.09971536729679101,
+    "top_claims": 42.4,
+    "rand_claims": 37.958,
+    "top_div": 0.9095090059940631,
+    "rand_div": 0.8655191222985422
+   },
+   "Clothing": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 43.4,
+    "eligible": true,
+    "top_fcr": 0.16392938941958551,
+    "rand_fcr": 0.06105325606360934,
+    "D": 0.10287613335597617,
+    "top_claims": 24.666666666666668,
+    "rand_claims": 20.443333333333335,
+    "top_div": 0.7683955793086191,
+    "rand_div": 0.6973549982956769
+   },
+   "Somerville": {
+    "eligible_splits": 2,
+    "splits_with_top_claims": 2,
+    "mean_R": 17.0,
+    "eligible": false
+   },
+   "Diamond": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 6.0,
+    "eligible": false
+   },
+   "Hdma": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 469.8,
+    "eligible": true,
+    "top_fcr": 0.6769377006641157,
+    "rand_fcr": 0.3358082385475646,
+    "D": 0.34112946211655115,
+    "top_claims": 50.0,
+    "rand_claims": 22.621000000000002,
+    "top_div": 0.9234640560906444,
+    "rand_div": 0.6519486771473563
+   },
+   "Pima.te": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 20.2,
+    "eligible": true,
+    "top_fcr": 0.15151515151515152,
+    "rand_fcr": 0.02365963203463203,
+    "D": 0.12785551948051949,
+    "top_claims": 8.0,
+    "rand_claims": 6.285,
+    "top_div": 0.6691295409525851,
+    "rand_div": 0.5351542441650191
+   },
+   "biopsy": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 7.4,
+    "eligible": false
+   }
+  },
+  "n_eligible": 4,
+  "median_D": 0.11536582641824783,
+  "frac_D_positive": 1.0,
+  "verdict": "INCONCLUSIVE",
+  "primary": false
+ },
+ "F1_eps0.1_k5": {
+  "rows": {
+   "Computers": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 8.0,
+    "eligible": false
+   },
+   "Housing": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 81.0,
+    "eligible": true,
+    "top_fcr": 0.6377532928064843,
+    "rand_fcr": 0.4493085517944769,
+    "D": 0.18844474101200742,
+    "top_claims": 46.4,
+    "rand_claims": 30.76,
+    "top_div": 0.9289516328274308,
+    "rand_div": 0.731409292837581
+   },
+   "Clothing": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 149.4,
+    "eligible": true,
+    "top_fcr": 0.6123124553465111,
+    "rand_fcr": 0.4016646817652207,
+    "D": 0.21064777358129044,
+    "top_claims": 26.4,
+    "rand_claims": 14.690000000000001,
+    "top_div": 0.85044665977975,
+    "rand_div": 0.5230064255325522
+   },
+   "Somerville": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 42.0,
+    "eligible": true,
+    "top_fcr": 0.706993006993007,
+    "rand_fcr": 0.5786878731272944,
+    "D": 0.12830513386571263,
+    "top_claims": 13.4,
+    "rand_claims": 5.714,
+    "top_div": 0.7446808752157867,
+    "rand_div": 0.42635621617466557
+   },
+   "Diamond": {
+    "eligible_splits": 2,
+    "splits_with_top_claims": 2,
+    "mean_R": 14.2,
+    "eligible": false
+   },
+   "Hdma": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 1263.8,
+    "eligible": true,
+    "top_fcr": 0.7988736908183831,
+    "rand_fcr": 0.31823975541164556,
+    "D": 0.48063393540673754,
+    "top_claims": 56.8,
+    "rand_claims": 17.909,
+    "top_div": 0.9673868768789038,
+    "rand_div": 0.4916834105539274
+   },
+   "Pima.te": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 46.6,
+    "eligible": true,
+    "top_fcr": 0.46561438561438556,
+    "rand_fcr": 0.1151021870286576,
+    "D": 0.35051219858572796,
+    "top_claims": 11.8,
+    "rand_claims": 7.298,
+    "top_div": 0.7869031607383192,
+    "rand_div": 0.5417992075347287
+   },
+   "biopsy": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 22.2,
+    "eligible": true,
+    "top_fcr": 0.5541666666666667,
+    "rand_fcr": 0.4521215181901785,
+    "D": 0.10204514847648821,
+    "top_claims": 16.333333333333332,
+    "rand_claims": 11.015,
+    "top_div": 0.5944765226084092,
+    "rand_div": 0.47851487892607136
+   }
+  },
+  "n_eligible": 6,
+  "median_D": 0.19954625729664893,
+  "frac_D_positive": 1.0,
+  "verdict": "PASS",
+  "primary": false
+ },
+ "F1_eps0.1_k10": {
+  "rows": {
+   "Computers": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 8.0,
+    "eligible": false
+   },
+   "Housing": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 81.0,
+    "eligible": true,
+    "top_fcr": 0.6064554466142668,
+    "rand_fcr": 0.31899924358486953,
+    "D": 0.28745620302939723,
+    "top_claims": 42.4,
+    "rand_claims": 24.964999999999996,
+    "top_div": 0.9095090059940631,
+    "rand_div": 0.7312306291360894
+   },
+   "Clothing": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 4,
+    "mean_R": 149.4,
+    "eligible": true,
+    "top_fcr": 0.48605245517010226,
+    "rand_fcr": 0.3471512462583102,
+    "D": 0.13890120891179208,
+    "top_claims": 21.0,
+    "rand_claims": 13.96,
+    "top_div": 0.7624560832641727,
+    "rand_div": 0.5663924031418038
+   },
+   "Somerville": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 42.0,
+    "eligible": true,
+    "top_fcr": 0.6903263403263404,
+    "rand_fcr": 0.5289674585618462,
+    "D": 0.1613588817644942,
+    "top_claims": 11.2,
+    "rand_claims": 3.525,
+    "top_div": 0.7008903146074754,
+    "rand_div": 0.417347392651223
+   },
+   "Diamond": {
+    "eligible_splits": 2,
+    "splits_with_top_claims": 2,
+    "mean_R": 14.2,
+    "eligible": false
+   },
+   "Hdma": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 1263.8,
+    "eligible": true,
+    "top_fcr": 0.7674824075295773,
+    "rand_fcr": 0.07546470036671275,
+    "D": 0.6920177071628646,
+    "top_claims": 50.0,
+    "rand_claims": 12.242,
+    "top_div": 0.9234640560906444,
+    "rand_div": 0.48840394782495916
+   },
+   "Pima.te": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 46.6,
+    "eligible": true,
+    "top_fcr": 0.2548340548340548,
+    "rand_fcr": 0.026213383838383834,
+    "D": 0.22862067099567096,
+    "top_claims": 8.8,
+    "rand_claims": 6.3,
+    "top_div": 0.699201342928639,
+    "rand_div": 0.5421037336588675
+   },
+   "biopsy": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 22.2,
+    "eligible": true,
+    "top_fcr": 0.43623043623043617,
+    "rand_fcr": 0.3540621149414754,
+    "D": 0.08216832128896079,
+    "top_claims": 10.333333333333334,
+    "rand_claims": 8.321666666666667,
+    "top_div": 0.56950531844753,
+    "rand_div": 0.47820972422397245
+   }
+  },
+  "n_eligible": 6,
+  "median_D": 0.19498977638008258,
+  "frac_D_positive": 1.0,
+  "verdict": "PASS",
+  "primary": false
+ },
+ "F2_eps0.05_k5": {
+  "rows": {
+   "Computers": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 5.8,
+    "eligible": false
+   },
+   "Housing": {
+    "eligible_splits": 2,
+    "splits_with_top_claims": 2,
+    "mean_R": 9.2,
+    "eligible": false
+   },
+   "Clothing": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 3.8,
+    "eligible": false
+   },
+   "Somerville": {
+    "eligible_splits": 1,
+    "splits_with_top_claims": 1,
+    "mean_R": 6.6,
+    "eligible": false
+   },
+   "Diamond": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 2.2,
+    "eligible": false
+   },
+   "Hdma": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 20.2,
+    "eligible": true,
+    "top_fcr": 0.2416177409210108,
+    "rand_fcr": 0.12831972394340724,
+    "D": 0.11329801697760356,
+    "top_claims": 56.0,
+    "rand_claims": 48.763999999999996,
+    "top_div": 0.9362237762237763,
+    "rand_div": 0.8602657342657343
+   },
+   "Pima.te": {
+    "eligible_splits": 4,
+    "splits_with_top_claims": 4,
+    "mean_R": 10.8,
+    "eligible": true,
+    "top_fcr": 0.13082107843137256,
+    "rand_fcr": 0.10382498519819533,
+    "D": 0.026996093233177226,
+    "top_claims": 17.0,
+    "rand_claims": 16.56375,
+    "top_div": 0.9008928571428574,
+    "rand_div": 0.8670446428571431
+   },
+   "biopsy": {
+    "eligible_splits": 1,
+    "splits_with_top_claims": 1,
+    "mean_R": 5.0,
+    "eligible": false
+   }
+  },
+  "n_eligible": 2,
+  "median_D": 0.07014705510539039,
+  "frac_D_positive": 1.0,
+  "verdict": "INCONCLUSIVE",
+  "primary": true
+ },
+ "F2_eps0.05_k10": {
+  "rows": {
+   "Computers": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 5.8,
+    "eligible": false
+   },
+   "Housing": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 9.2,
+    "eligible": false
+   },
+   "Clothing": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 3.8,
+    "eligible": false
+   },
+   "Somerville": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 6.6,
+    "eligible": false
+   },
+   "Diamond": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 2.2,
+    "eligible": false
+   },
+   "Hdma": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 20.2,
+    "eligible": true,
+    "top_fcr": 0.11609795433324845,
+    "rand_fcr": 0.0717801310020345,
+    "D": 0.04431782333121395,
+    "top_claims": 45.666666666666664,
+    "rand_claims": 43.53,
+    "top_div": 0.874902874902875,
+    "rand_div": 0.8570916860916862
+   },
+   "Pima.te": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 10.8,
+    "eligible": false
+   },
+   "biopsy": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 5.0,
+    "eligible": false
+   }
+  },
+  "n_eligible": 1,
+  "median_D": 0.04431782333121395,
+  "frac_D_positive": 1.0,
+  "verdict": "INCONCLUSIVE",
+  "primary": false
+ },
+ "F2_eps0.1_k5": {
+  "rows": {
+   "Computers": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 9.6,
+    "eligible": true,
+    "top_fcr": 0.0,
+    "rand_fcr": 0.005462962962962964,
+    "D": -0.005462962962962964,
+    "top_claims": 35.333333333333336,
+    "rand_claims": 35.529999999999994,
+    "top_div": 0.9944444444444445,
+    "rand_div": 0.9962166666666666
+   },
+   "Housing": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 17.0,
+    "eligible": true,
+    "top_fcr": 0.24689497010925585,
+    "rand_fcr": 0.17220062129813776,
+    "D": 0.07469434881111808,
+    "top_claims": 47.0,
+    "rand_claims": 42.940000000000005,
+    "top_div": 0.930909090909091,
+    "rand_div": 0.8961954545454546
+   },
+   "Clothing": {
+    "eligible_splits": 2,
+    "splits_with_top_claims": 2,
+    "mean_R": 10.2,
+    "eligible": false
+   },
+   "Somerville": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 15.2,
+    "eligible": true,
+    "top_fcr": 0.3452380952380952,
+    "rand_fcr": 0.23356858453723775,
+    "D": 0.11166951070085743,
+    "top_claims": 16.333333333333332,
+    "rand_claims": 13.918333333333335,
+    "top_div": 0.8107142857142858,
+    "rand_div": 0.7764404761904763
+   },
+   "Diamond": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 3.8,
+    "eligible": false
+   },
+   "Hdma": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 37.8,
+    "eligible": true,
+    "top_fcr": 0.4153389519395856,
+    "rand_fcr": 0.26612048558416246,
+    "D": 0.14921846635542313,
+    "top_claims": 56.0,
+    "rand_claims": 44.681,
+    "top_div": 0.9362237762237763,
+    "rand_div": 0.811774125874126
+   },
+   "Pima.te": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 23.8,
+    "eligible": true,
+    "top_fcr": 0.31521008403361345,
+    "rand_fcr": 0.23234105590831594,
+    "D": 0.0828690281252975,
+    "top_claims": 16.4,
+    "rand_claims": 14.723000000000003,
+    "top_div": 0.8700000000000001,
+    "rand_div": 0.7984428571428573
+   },
+   "biopsy": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 10.6,
+    "eligible": true,
+    "top_fcr": 0.1822222222222222,
+    "rand_fcr": 0.2187548610607851,
+    "D": -0.03653263883856289,
+    "top_claims": 23.0,
+    "rand_claims": 24.544999999999998,
+    "top_div": 0.7966666666666665,
+    "rand_div": 0.8097694444444445
+   }
+  },
+  "n_eligible": 6,
+  "median_D": 0.0787816884682078,
+  "frac_D_positive": 0.6666666666666666,
+  "verdict": "FAIL",
+  "primary": false
+ },
+ "F2_eps0.1_k10": {
+  "rows": {
+   "Computers": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 9.6,
+    "eligible": false
+   },
+   "Housing": {
+    "eligible_splits": 2,
+    "splits_with_top_claims": 2,
+    "mean_R": 17.0,
+    "eligible": false
+   },
+   "Clothing": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 10.2,
+    "eligible": false
+   },
+   "Somerville": {
+    "eligible_splits": 1,
+    "splits_with_top_claims": 1,
+    "mean_R": 15.2,
+    "eligible": false
+   },
+   "Diamond": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 3.8,
+    "eligible": false
+   },
+   "Hdma": {
+    "eligible_splits": 5,
+    "splits_with_top_claims": 5,
+    "mean_R": 37.8,
+    "eligible": true,
+    "top_fcr": 0.32412274000509295,
+    "rand_fcr": 0.15786297217988815,
+    "D": 0.1662597678252048,
+    "top_claims": 48.2,
+    "rand_claims": 38.778,
+    "top_div": 0.8948562548562549,
+    "rand_div": 0.8106380730380731
+   },
+   "Pima.te": {
+    "eligible_splits": 3,
+    "splits_with_top_claims": 3,
+    "mean_R": 23.8,
+    "eligible": true,
+    "top_fcr": 0.28703703703703703,
+    "rand_fcr": 0.19730916870080958,
+    "D": 0.08972786833622745,
+    "top_claims": 15.333333333333334,
+    "rand_claims": 13.476666666666667,
+    "top_div": 0.8865079365079368,
+    "rand_div": 0.8445925925925928
+   },
+   "biopsy": {
+    "eligible_splits": 0,
+    "splits_with_top_claims": 0,
+    "mean_R": 10.6,
+    "eligible": false
+   }
+  },
+  "n_eligible": 2,
+  "median_D": 0.12799381808071614,
+  "frac_D_positive": 1.0,
+  "verdict": "INCONCLUSIVE",
+  "primary": false
+ }
+}

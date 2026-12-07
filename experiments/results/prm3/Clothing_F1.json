@@ -1,0 +1,398 @@
+{
+ "kind": "reg",
+ "n": 400,
+ "p": 11,
+ "columns": [
+  "margin",
+  "nown",
+  "nfull",
+  "npart",
+  "naux",
+  "hoursw",
+  "hourspw",
+  "inv1",
+  "inv2",
+  "ssize",
+  "start"
+ ],
+ "sha256": "89b8e0147e2dcd7071545099fb8d3a900b9e460979a5452ddec7a9ef4f206f71",
+ "splits": [
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 82,
+    "eligible": true,
+    "R_families": {
+     "glm": 82
+    },
+    "top": [
+     34,
+     5
+    ],
+    "top_div": 0.9390255430117905,
+    "top_families": {
+     "glm": 5
+    },
+    "rand_fcr": 0.06116362306554431,
+    "rand_claims": 28.905,
+    "rand_div": 0.8061608673338583
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 82,
+    "eligible": true,
+    "R_families": {
+     "glm": 82
+    },
+    "top": [
+     34,
+     5
+    ],
+    "top_div": 0.8867330295615721,
+    "top_families": {
+     "glm": 10
+    },
+    "rand_fcr": 0.03128437275293259,
+    "rand_claims": 27.07,
+    "rand_div": 0.8064046392006738
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 96,
+    "eligible": true,
+    "R_families": {
+     "glm": 96
+    },
+    "top": [
+     34,
+     5
+    ],
+    "top_div": 0.9390255430117905,
+    "top_families": {
+     "glm": 5
+    },
+    "rand_fcr": 0.037333264958316126,
+    "rand_claims": 27.925,
+    "rand_div": 0.7862339092280272
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 96,
+    "eligible": true,
+    "R_families": {
+     "glm": 96
+    },
+    "top": [
+     34,
+     5
+    ],
+    "top_div": 0.8867330295615721,
+    "top_families": {
+     "glm": 10
+    },
+    "rand_fcr": 0.008293981849321114,
+    "rand_claims": 26.395,
+    "rand_div": 0.7847210924829362
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 76,
+    "eligible": true,
+    "R_families": {
+     "glm": 76
+    },
+    "top": [
+     19,
+     10
+    ],
+    "top_div": 0.794355719052203,
+    "top_families": {
+     "glm": 5
+    },
+    "rand_fcr": 0.26149200239362946,
+    "rand_claims": 10.775,
+    "rand_div": 0.4736665750132377
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 76,
+    "eligible": true,
+    "R_families": {
+     "glm": 76
+    },
+    "top": [
+     13,
+     4
+    ],
+    "top_div": 0.5685359232250841,
+    "top_families": {
+     "glm": 10
+    },
+    "rand_fcr": 0.12314523670773671,
+    "rand_claims": 7.41,
+    "rand_div": 0.4843394929343465
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 364,
+    "eligible": true,
+    "R_families": {
+     "glm": 364
+    },
+    "top": [
+     19,
+     18
+    ],
+    "top_div": 0.794355719052203,
+    "top_families": {
+     "glm": 5
+    },
+    "rand_fcr": 0.9013857409369455,
+    "rand_claims": 7.685,
+    "rand_div": 0.4056977846730554
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 364,
+    "eligible": true,
+    "R_families": {
+     "glm": 364
+    },
+    "top": [
+     13,
+     12
+    ],
+    "top_div": 0.5685359232250841,
+    "top_families": {
+     "glm": 10
+    },
+    "rand_fcr": 0.7836806543010922,
+    "rand_claims": 2.085,
+    "rand_div": 0.3993564172818927
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 11,
+    "eligible": true,
+    "R_families": {
+     "glm": 11
+    },
+    "top": [
+     26,
+     15
+    ],
+    "top_div": 0.8229309829862295,
+    "top_families": {
+     "glm": 5
+    },
+    "rand_fcr": 0.0958223317491052,
+    "rand_claims": 1.705,
+    "rand_div": 0.25704291562108783
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 11,
+    "eligible": false,
+    "R_families": {
+     "glm": 11
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 60,
+    "eligible": true,
+    "R_families": {
+     "glm": 60
+    },
+    "top": [
+     26,
+     21
+    ],
+    "top_div": 0.8229309829862295,
+    "top_families": {
+     "glm": 5
+    },
+    "rand_fcr": 0.4015163019401447,
+    "rand_claims": 4.53,
+    "rand_div": 0.3344068583268246
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 60,
+    "eligible": true,
+    "R_families": {
+     "glm": 60
+    },
+    "top": [
+     0,
+     0
+    ],
+    "top_div": 0.26598942978569967,
+    "top_families": {
+     "glm": 10
+    },
+    "rand_fcr": 0.33472222222222225,
+    "rand_claims": 0.645,
+    "rand_div": 0.3170671183161784
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 40,
+    "eligible": true,
+    "R_families": {
+     "glm": 40
+    },
+    "top": [
+     34,
+     8
+    ],
+    "top_div": 0.8520965670567581,
+    "top_families": {
+     "glm": 5
+    },
+    "rand_fcr": 0.05414208924319832,
+    "rand_claims": 28.02,
+    "rand_div": 0.8052238242141272
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 40,
+    "eligible": true,
+    "R_families": {
+     "glm": 40
+    },
+    "top": [
+     27,
+     1
+    ],
+    "top_div": 0.8499177851392014,
+    "top_families": {
+     "glm": 10
+    },
+    "rand_fcr": 0.028730158730158727,
+    "rand_claims": 26.85,
+    "rand_div": 0.8013208627520102
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 159,
+    "eligible": true,
+    "R_families": {
+     "glm": 159
+    },
+    "top": [
+     34,
+     9
+    ],
+    "top_div": 0.8520965670567581,
+    "top_families": {
+     "glm": 5
+    },
+    "rand_fcr": 0.09472489725947,
+    "rand_claims": 27.985,
+    "rand_div": 0.7432678428610506
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 159,
+    "eligible": true,
+    "R_families": {
+     "glm": 159
+    },
+    "top": [
+     27,
+     2
+    ],
+    "top_div": 0.8499177851392014,
+    "top_families": {
+     "glm": 10
+    },
+    "rand_fcr": 0.05709733761068577,
+    "rand_claims": 26.59,
+    "rand_div": 0.7434521812819672
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 8,
+    "eligible": false,
+    "R_families": {
+     "glm": 8
+    }
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 8,
+    "eligible": false,
+    "R_families": {
+     "glm": 8
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 68,
+    "eligible": true,
+    "R_families": {
+     "glm": 68
+    },
+    "top": [
+     19,
+     17
+    ],
+    "top_div": 0.8438244867917687,
+    "top_families": {
+     "glm": 5
+    },
+    "rand_fcr": 0.573363203731227,
+    "rand_claims": 5.325,
+    "rand_div": 0.3454257325738024
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 68,
+    "eligible": true,
+    "R_families": {
+     "glm": 68
+    },
+    "top": [
+     10,
+     8
+    ],
+    "top_div": 0.7446375951308333,
+    "top_families": {
+     "glm": 10
+    },
+    "rand_fcr": 0.5395330112721417,
+    "rand_claims": 0.77,
+    "rand_div": 0.33803992152041945
+   }
+  ]
+ ]
+}

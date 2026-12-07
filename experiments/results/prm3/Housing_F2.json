@@ -1,0 +1,369 @@
+{
+ "kind": "reg",
+ "n": 546,
+ "p": 11,
+ "columns": [
+  "lotsize",
+  "bedrooms",
+  "bathrms",
+  "stories",
+  "garagepl",
+  "driveway_yes",
+  "recroom_yes",
+  "fullbase_yes",
+  "gashw_yes",
+  "airco_yes",
+  "prefarea_yes"
+ ],
+ "sha256": "1e7a5a52f6414f37dc30560b3b19b1129259435bfb57fdba1fdd49dfd67d47d0",
+ "splits": [
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 8,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 0,
+     "rf": 3
+    }
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 8,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 0,
+     "rf": 3
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 17,
+    "eligible": true,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 4,
+     "rf": 8
+    },
+    "top": [
+     49,
+     13
+    ],
+    "top_div": 0.9627272727272729,
+    "top_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 0,
+     "rf": 0
+    },
+    "rand_fcr": 0.12365187857441783,
+    "rand_claims": 41.21,
+    "rand_div": 0.8798636363636365
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 17,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 4,
+     "rf": 8
+    }
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 4,
+    "eligible": false,
+    "R_families": {
+     "lin": 4,
+     "et": 0,
+     "hgb": 0,
+     "rf": 0
+    }
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 4,
+    "eligible": false,
+    "R_families": {
+     "lin": 4,
+     "et": 0,
+     "hgb": 0,
+     "rf": 0
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 6,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 0,
+     "rf": 1
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 6,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 0,
+     "rf": 1
+    }
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 5,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 0,
+     "rf": 0
+    }
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 5,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 0,
+     "rf": 0
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 6,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 0,
+     "rf": 1
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 6,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 0,
+     "rf": 1
+    }
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 15,
+    "eligible": true,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 10,
+     "rf": 0
+    },
+    "top": [
+     48,
+     2
+    ],
+    "top_div": 0.940909090909091,
+    "top_families": {
+     "lin": 4,
+     "et": 0,
+     "hgb": 1,
+     "rf": 0
+    },
+    "rand_fcr": 0.01880799075767787,
+    "rand_claims": 46.915,
+    "rand_div": 0.9242500000000001
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 15,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 10,
+     "rf": 0
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 31,
+    "eligible": true,
+    "R_families": {
+     "lin": 5,
+     "et": 1,
+     "hgb": 18,
+     "rf": 7
+    },
+    "top": [
+     48,
+     13
+    ],
+    "top_div": 0.940909090909091,
+    "top_families": {
+     "lin": 4,
+     "et": 0,
+     "hgb": 1,
+     "rf": 0
+    },
+    "rand_fcr": 0.20101963038103288,
+    "rand_claims": 44.09,
+    "rand_div": 0.8988045454545456
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 31,
+    "eligible": true,
+    "R_families": {
+     "lin": 5,
+     "et": 1,
+     "hgb": 18,
+     "rf": 7
+    },
+    "top": [
+     47,
+     12
+    ],
+    "top_div": 0.9240404040404041,
+    "top_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 5,
+     "rf": 0
+    },
+    "rand_fcr": 0.12898852419357837,
+    "rand_claims": 40.415,
+    "rand_div": 0.8999050505050507
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 14,
+    "eligible": true,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 6,
+     "rf": 3
+    },
+    "top": [
+     44,
+     3
+    ],
+    "top_div": 0.889090909090909,
+    "top_families": {
+     "lin": 3,
+     "et": 0,
+     "hgb": 0,
+     "rf": 2
+    },
+    "rand_fcr": 0.052580829948550616,
+    "rand_claims": 43.39,
+    "rand_div": 0.9015409090909091
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 14,
+    "eligible": false,
+    "R_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 6,
+     "rf": 3
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 25,
+    "eligible": true,
+    "R_families": {
+     "lin": 5,
+     "et": 3,
+     "hgb": 11,
+     "rf": 6
+    },
+    "top": [
+     44,
+     9
+    ],
+    "top_div": 0.889090909090909,
+    "top_families": {
+     "lin": 3,
+     "et": 0,
+     "hgb": 0,
+     "rf": 2
+    },
+    "rand_fcr": 0.19193035493896257,
+    "rand_claims": 43.52,
+    "rand_div": 0.9099181818181818
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 25,
+    "eligible": true,
+    "R_families": {
+     "lin": 5,
+     "et": 3,
+     "hgb": 11,
+     "rf": 6
+    },
+    "top": [
+     41,
+     6
+    ],
+    "top_div": 0.8933333333333331,
+    "top_families": {
+     "lin": 5,
+     "et": 0,
+     "hgb": 3,
+     "rf": 2
+    },
+    "rand_fcr": 0.11482005095191379,
+    "rand_claims": 39.63,
+    "rand_div": 0.9081171717171719
+   }
+  ]
+ ]
+}

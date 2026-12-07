@@ -1,0 +1,299 @@
+{
+ "kind": "reg",
+ "n": 400,
+ "p": 11,
+ "columns": [
+  "margin",
+  "nown",
+  "nfull",
+  "npart",
+  "naux",
+  "hoursw",
+  "hourspw",
+  "inv1",
+  "inv2",
+  "ssize",
+  "start"
+ ],
+ "sha256": "89b8e0147e2dcd7071545099fb8d3a900b9e460979a5452ddec7a9ef4f206f71",
+ "splits": [
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 5,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 4,
+     "rf": 0,
+     "lin": 1
+    }
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 5,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 4,
+     "rf": 0,
+     "lin": 1
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 9,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 5,
+     "rf": 3,
+     "lin": 1
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 9,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 5,
+     "rf": 3,
+     "lin": 1
+    }
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 5,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 5,
+     "rf": 0,
+     "lin": 0
+    }
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 5,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 5,
+     "rf": 0,
+     "lin": 0
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 8,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 6,
+     "rf": 2,
+     "lin": 0
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 8,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 6,
+     "rf": 2,
+     "lin": 0
+    }
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 3,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 3,
+     "rf": 0,
+     "lin": 0
+    }
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 3,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 3,
+     "rf": 0,
+     "lin": 0
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 15,
+    "eligible": true,
+    "R_families": {
+     "hgb": 0,
+     "et": 10,
+     "rf": 5,
+     "lin": 0
+    },
+    "top": [
+     41,
+     6
+    ],
+    "top_div": 0.8736363636363638,
+    "top_families": {
+     "hgb": 0,
+     "et": 5,
+     "rf": 0,
+     "lin": 0
+    },
+    "rand_fcr": 0.16004618200566156,
+    "rand_claims": 41.795,
+    "rand_div": 0.8807045454545457
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 15,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 10,
+     "rf": 5,
+     "lin": 0
+    }
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 4,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 0,
+     "rf": 0,
+     "lin": 4
+    }
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 4,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 0,
+     "rf": 0,
+     "lin": 4
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 4,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 0,
+     "rf": 0,
+     "lin": 4
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 4,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 0,
+     "rf": 0,
+     "lin": 4
+    }
+   }
+  ],
+  [
+   {
+    "eps": 0.05,
+    "k": 5,
+    "R": 2,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 1,
+     "rf": 1,
+     "lin": 0
+    }
+   },
+   {
+    "eps": 0.05,
+    "k": 10,
+    "R": 2,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 1,
+     "rf": 1,
+     "lin": 0
+    }
+   },
+   {
+    "eps": 0.1,
+    "k": 5,
+    "R": 15,
+    "eligible": true,
+    "R_families": {
+     "hgb": 0,
+     "et": 9,
+     "rf": 6,
+     "lin": 0
+    },
+    "top": [
+     42,
+     5
+    ],
+    "top_div": 0.8690909090909091,
+    "top_families": {
+     "hgb": 0,
+     "et": 3,
+     "rf": 2,
+     "lin": 0
+    },
+    "rand_fcr": 0.08067403976087655,
+    "rand_claims": 40.315,
+    "rand_div": 0.854809090909091
+   },
+   {
+    "eps": 0.1,
+    "k": 10,
+    "R": 15,
+    "eligible": false,
+    "R_families": {
+     "hgb": 0,
+     "et": 9,
+     "rf": 6,
+     "lin": 0
+    }
+   }
+  ]
+ ]
+}
