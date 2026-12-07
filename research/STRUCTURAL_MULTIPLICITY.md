@@ -89,3 +89,11 @@ EXPLORATORY reading after the gate (experiments/sm3b_noise_check.py, results/sm3
 - Rashomon sets are small (2-119 models at the small stage; median about 7) and change size between stages, so the persistence labels are noisy.
 Same lesson as RC and PRM-3: the diagnostic needs estimation error well below eps and Rashomon sets large enough for stable labels. Packaged textbook tables provide neither.
 Next: no further SM variant on these tables. Resume only with data where redundant sensor groups are known to exist (for example manufacturing data with duplicated physical measurements) and samples are large enough that U-hat error << eps.
+
+## SM-4 — locked protocol: is the SM-3b failure label noise or a real miss? (2026-12-08, before running)
+SM-3b cannot tell whether its labels are reproducible. SM-4 measures that ceiling and re-tests SM-1 where estimation error is smaller, without circularity.
+- Same 15 tables, cap 4,000 rows, 3 seeds, model set as SM-3b (full, every single and pair drop, 40 random subsets; one boosting config), eps = 2% of constant-model audit loss.
+- Per seed: split the rows into two disjoint halves A and B; inside each half, 50% train / 50% audit. Run the SM-3b stage on A and on B independently (same subsets, independent data).
+- Q1 reliability: Cohen's kappa between A and B on "pair incomparable" over all pairs, pooled across seeds per dataset. Reading fixed now: median kappa < .4 means labels are dominated by sampling noise (the SM-3b failure says little about SM-1); > .6 means labels are reproducible (the SM-3b failure is substantive); in between is ambiguous.
+- Q2 cross-half test: predict "incomparable in B" for every pair with scores from A only. SM-1 score -max(U_i, U_j) from A; baselines |Spearman rho| on A's training rows and A's minority share (which encodes A's own incomparability, i.e. plain test-retest). Gate: SM-1 AUC >= max(baselines) + .05 in >= 70% of datasets with both classes and >= 5 pairs, with >= 6 such datasets.
+- Decision: Q1 low and Q2 fails, no conclusion about SM-1 is possible on these tables (data too small). Q1 high and Q2 fails, SM-1 does not explain real-data incomparability: close SM. Q2 passes, SM-1 adds information beyond test-retest: write up as the main SM result.
