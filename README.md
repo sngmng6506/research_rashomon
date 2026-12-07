@@ -5,6 +5,10 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
+## CRM exploratory screen (2026-12-07)
+
+CRM-1: exact observationally compatible causal coefficient ellipsoid for Gaussian root treatments and a structural-error explained-variance cap r; equivalent geometry to population linear Rashomon ball at epsilon=sigma² r/(1-r), with exact absolute-effect rank reversal threshold. Classical sensitivity and projection algebra; UNIVERSE and multi-treatment partial identification are strong prior art. No experiment or novelty claim. Next gate: decision-targeted intervention design with restricted menu and strong existing optimal-design baselines. Prior negative gates preserved.
+
 ## PRM exploratory screen (2026-12-07)
 
 [PRM-1](research/THEORY.md#prm-1--derived--verified-pareto-induced-false-consensus-screen-2026-12-07): Pareto filtering can create strict feature-rank consensus contradicted within the declared Rashomon set; elementary orthogonal ridge counterexample and exhaustive 1024 subset-OLS candidates per Diabetes split. Macro reversed fraction among strict Pareto claims about 41/67/83% at 1/5/10% training risk caps. Three overlapping splits, no heldout audit. Existing 2026 regional Rashomon-Pareto framework and epsilon-efficient archives preclude generic combination novelty. Next screen practical audit and approximate-efficient baseline; no manuscript activation. RIB negative gates retained.
