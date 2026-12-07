@@ -5,6 +5,10 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
+## RFL exploratory screen (2026-12-07)
+
+RFL-1: user-directed theory-to-nonlinear-learning pivot. Conditional prediction-change contrast is difference of conditional projections; lambda>1 produces coercive function-space loss and residual certificate for full-L2 Rashomon minimum contrast. 400 finite weighted-space checks executed. Independent-input direct resolvent baseline, unknown conditional distribution and Bayes mean, incomplete multiplier coverage, no neural training or novelty verified. Classical scalarization/TRS overlap. Prior negative gates retained.
+
 ## CRM exploratory screen (2026-12-07)
 
 CRM-1: exact observationally compatible causal coefficient ellipsoid for Gaussian root treatments and a structural-error explained-variance cap r; equivalent geometry to population linear Rashomon ball at epsilon=sigma² r/(1-r), with exact absolute-effect rank reversal threshold. Classical sensitivity and projection algebra; UNIVERSE and multi-treatment partial identification are strong prior art. No experiment or novelty claim. Next gate: decision-targeted intervention design with restricted menu and strong existing optimal-design baselines. Prior negative gates preserved.
