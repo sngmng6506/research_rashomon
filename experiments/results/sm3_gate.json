@@ -1,0 +1,155 @@
+{
+ "diabetes": {
+  "pairs_incomparable_at_25": 64,
+  "persistent": 37,
+  "eligible": true,
+  "auc_sm1": 0.7607607607607607,
+  "auc_corr": 0.4884884884884885,
+  "diff": 0.2722722722722722,
+  "binary_sm1_accuracy": 0.484375,
+  "binary_corr_accuracy": 0.453125
+ },
+ "boston": {
+  "pairs_incomparable_at_25": 116,
+  "persistent": 105,
+  "eligible": true,
+  "auc_sm1": 1.0,
+  "auc_corr": 0.4147186147186147,
+  "diff": 0.5852813852813853,
+  "binary_sm1_accuracy": 0.19827586206896552,
+  "binary_corr_accuracy": 0.5086206896551724
+ },
+ "auto": {
+  "pairs_incomparable_at_25": 51,
+  "persistent": 48,
+  "eligible": true,
+  "auc_sm1": 0.888888888888889,
+  "auc_corr": 0.7916666666666667,
+  "diff": 0.09722222222222221,
+  "binary_sm1_accuracy": 0.17647058823529413,
+  "binary_corr_accuracy": 0.43137254901960786
+ },
+ "carseats": {
+  "pairs_incomparable_at_25": 80,
+  "persistent": 24,
+  "eligible": true,
+  "auc_sm1": 0.9769345238095238,
+  "auc_corr": 0.5691964285714286,
+  "diff": 0.40773809523809523,
+  "binary_sm1_accuracy": 0.75,
+  "binary_corr_accuracy": 0.675
+ },
+ "credit": {
+  "pairs_incomparable_at_25": 155,
+  "persistent": 117,
+  "eligible": true,
+  "auc_sm1": 0.9668241115609536,
+  "auc_corr": 0.393387314439946,
+  "diff": 0.5734367971210076,
+  "binary_sm1_accuracy": 0.2709677419354839,
+  "binary_corr_accuracy": 0.3096774193548387
+ },
+ "fair": {
+  "pairs_incomparable_at_25": 77,
+  "persistent": 64,
+  "eligible": true,
+  "auc_sm1": 1.0,
+  "auc_corr": 0.498798076923077,
+  "diff": 0.501201923076923,
+  "binary_sm1_accuracy": 0.18181818181818182,
+  "binary_corr_accuracy": 0.23376623376623376
+ },
+ "randhie": {
+  "pairs_incomparable_at_25": 108,
+  "persistent": 108,
+  "eligible": false
+ },
+ "Computers": {
+  "pairs_incomparable_at_25": 10,
+  "persistent": 9,
+  "eligible": true,
+  "auc_sm1": 1.0,
+  "auc_corr": 0.0,
+  "diff": 1.0,
+  "binary_sm1_accuracy": 0.1,
+  "binary_corr_accuracy": 0.0
+ },
+ "Housing": {
+  "pairs_incomparable_at_25": 56,
+  "persistent": 41,
+  "eligible": true,
+  "auc_sm1": 0.9138211382113821,
+  "auc_corr": 0.46178861788617886,
+  "diff": 0.45203252032520325,
+  "binary_sm1_accuracy": 0.4107142857142857,
+  "binary_corr_accuracy": 0.26785714285714285
+ },
+ "Clothing": {
+  "pairs_incomparable_at_25": 109,
+  "persistent": 68,
+  "eligible": true,
+  "auc_sm1": 0.9384863701578193,
+  "auc_corr": 0.4418938307030129,
+  "diff": 0.4965925394548064,
+  "binary_sm1_accuracy": 0.5412844036697247,
+  "binary_corr_accuracy": 0.3669724770642202
+ },
+ "Somerville": {
+  "pairs_incomparable_at_25": 48,
+  "persistent": 21,
+  "eligible": true,
+  "auc_sm1": 1.0,
+  "auc_corr": 0.42680776014109345,
+  "diff": 0.5731922398589065,
+  "binary_sm1_accuracy": 0.6458333333333334,
+  "binary_corr_accuracy": 0.4166666666666667
+ },
+ "Diamond": {
+  "pairs_incomparable_at_25": 198,
+  "persistent": 138,
+  "eligible": true,
+  "auc_sm1": 0.9980072463768117,
+  "auc_corr": 0.5181763285024155,
+  "diff": 0.47983091787439625,
+  "binary_sm1_accuracy": 0.398989898989899,
+  "binary_corr_accuracy": 0.2878787878787879
+ },
+ "Hdma": {
+  "pairs_incomparable_at_25": 138,
+  "persistent": 65,
+  "eligible": true,
+  "auc_sm1": 0.9321390937829294,
+  "auc_corr": 0.5637513171759747,
+  "diff": 0.36838777660695465,
+  "binary_sm1_accuracy": 0.6594202898550725,
+  "binary_corr_accuracy": 0.5144927536231884
+ },
+ "Pima.te": {
+  "pairs_incomparable_at_25": 39,
+  "persistent": 20,
+  "eligible": true,
+  "auc_sm1": 0.9960526315789473,
+  "auc_corr": 0.4263157894736842,
+  "diff": 0.5697368421052631,
+  "binary_sm1_accuracy": 0.5641025641025641,
+  "binary_corr_accuracy": 0.4358974358974359
+ },
+ "biopsy": {
+  "pairs_incomparable_at_25": 80,
+  "persistent": 35,
+  "eligible": true,
+  "auc_sm1": 0.9698412698412698,
+  "auc_corr": 0.46412698412698417,
+  "diff": 0.5057142857142857,
+  "binary_sm1_accuracy": 0.75,
+  "binary_corr_accuracy": 0.475
+ },
+ "gate": {
+  "eligible": 14,
+  "wins": 14,
+  "frac_wins": 1.0,
+  "passed": true,
+  "median_auc_sm1": 0.9733878968253968,
+  "median_auc_corr": 0.4629578010065815
+ }
+}

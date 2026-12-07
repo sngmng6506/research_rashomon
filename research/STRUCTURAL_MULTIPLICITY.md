@@ -64,3 +64,16 @@ Claim tested: SM-H1. Among feature pairs that look incomparable on a small train
 
 ### SM-3 pre-run amendment (compute only; committed before any SM-3 number was computed)
 The locked design needs about 80,000 boosting fits (6-7 hours on the 2-core environment). Changes, chosen without seeing any SM-3 output: 3 seeds instead of 5; 40 random subsets instead of 100; one boosting config (lr .1, 15 leaves, 150 iterations) instead of two; tables larger than 4,000 rows subsampled to 4,000 rows (seeded) before splitting. Labels, predictors, eps and the gate are unchanged. A dataset whose eligible pairs are all persistent or all vanishing has an undefined AUC and counts as ineligible (decided now, before results). Units for AUC are (pair, seed) cases.
+
+## SM-3 results — gate nominally PASSED, test INVALID (circular design)
+Raw experiments/results/sm3/*.json, gate experiments/results/sm3_gate.json. The run took about 13 minutes, so the compute amendment was unnecessary. Nominal outcome: 14 eligible datasets (randhie ineligible: all 108 cases persistent), SM-1 AUC beats the correlation AUC by >= .05 in 14/14, median AUC .973 vs .463.
+On inspection this is a tautology, not evidence. The SM-1 score (U-hat) and the "persistent" label both come from the same 100% model set and the same audit split. If U_i-hat <= eps, the model without feature i is in that empirical Rashomon set, so the label is mechanically incomparable (Proposition 1 applied to the empirical set). The correlation baseline (median AUC .46, near chance) was also too weak to be informative. SM-3 is recorded as INVALID; it supports nothing about SM-H1.
+
+## SM-3b — corrected protocol (written after SM-3 was seen; same datasets, so not independent of that exposure)
+Fixes the circularity by computing every predictor at the small-sample stage, which is also what a practitioner would have, and the label on separate data.
+- Same 15 tables, cap 4,000 rows, 3 seeds, one boosting config, 40 random subsets, eps = 2% of constant-model audit loss.
+- Split: 50% train pool; the other 50% split into audit A1 and audit A2 (equal halves).
+- Small stage: train on 25% of the pool; Rashomon set, importances, U-hat and the incomparable-at-25% set all use A1.
+- Large stage (label only): train on 100% of the pool; Rashomon set and importances on A2. A case is persistent if the pair is incomparable here.
+- Predictors, all from the small stage: SM-1 score -max(U_i-hat, U_j-hat) (higher means more structural); correlation |Spearman rho| on the 25% training subset; a stronger baseline, the minority share = fraction of Rashomon-set models (small stage) whose sign of I_i - I_j disagrees with the majority (higher means the disagreement is broad, not a few stragglers).
+- Gate: on datasets with >= 5 cases and both label classes, SM-1 AUC >= max(correlation AUC, minority-share AUC) + .05 in >= 70% of eligible datasets, with >= 6 eligible. Otherwise SM-H1 fails.
