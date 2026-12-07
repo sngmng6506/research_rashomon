@@ -37,3 +37,27 @@ Features X1..X4, X3 ~ N(0,1) useful, X4 ~ N(0,1) noise, Y noise N(0, 0.5^2), eps
 - C2 noisy proxy: as C1 with X2 = X1 + N(0, 0.5^2). U_1 = 0.25/1.25 = 0.2. SM-1: not structural. Correlation rule: grouped (rho 0.89).
 Model class: HistGradientBoostingRegressor on every feature subset (16) x 2 configs (lr .1 / 15 leaves; lr .05 / 31 leaves; 150 iterations, no early stopping) = 32 models, trained on n rows; Rashomon set from held-out MSE on an independent audit sample of n rows. Importance: permutation loss increase on audit, 3 permutations shared by all models; unused features get exactly 0. Pair (1,2) incomparable when neither strict order holds for all models in the set. n in {250, 1000, 4000, 16000}, 10 independent replicates (seeds 0..9 per case). Data-driven U estimate: min audit MSE over models not using S minus overall min.
 Gate (n = 16000): incomparability rate >= .8 in A and C1, <= .2 in B and C2. Failure means SM-1's structural prediction does not describe what a practical empirical Rashomon set shows; stop SM-H1 until the mismatch is understood. No change to cases, eps or model grid after results.
+
+## SM-2 results — VERIFIED synthetic, gate PASSED (2026-12-07)
+Code experiments/sm2_synthetic.py; raw experiments/results/sm2/{A,B,C1,C2}.json; summary experiments/results/sm2_summary.json. OMP/OpenBLAS single thread, scikit-learn 1.9.1.
+
+| case | corr(X1,X2) | true U1 / U2 / U12 | U-hat at n=16000 | incomparable rate n=250 / 1000 / 4000 / 16000 | SM-1 | correlation rule |
+|---|---|---|---|---|---|---|
+| A nonlinear redundancy | 0.00 | .0004 / 0 / .356 | .0001 / .0005 / .356 | .9 / 1 / 1 / 1 | structural (correct) | not grouped (wrong) |
+| B correlated, both needed | 0.90 | .4275 / .19 / - | .424 / .185 / .544 | 0 / 0 / 0 / 0 | not structural (correct) | grouped (wrong) |
+| C1 near-duplicate | 0.99 | .0099 / 0 / 1 | .0102 / 0 / 1.010 | .9 / 1 / 1 / 1 | structural (correct) | grouped (correct) |
+| C2 noisy proxy | 0.89 | .2 / 0 / 1 | .201 / 0 / 1.003 | 0 / 0 / 0 / 0 | not structural (correct) | grouped (wrong) |
+
+Data-driven U estimates (min audit MSE without S minus overall min) approach the analytic values as n grows. The correlation rule misclassifies three of four cases; SM-1 classifies all four.
+Limitation: B and C2 were already comparable at n = 250 (U = .19 and .2 are far above eps = .05), so the statistical side (incomparability that disappears with more data) was not exercised. Real data must include pairs near eps. The A and C1 rates at n = 250 (.9) show that small samples can also break apparent incomparability in a replicate. Constructed cases chosen to separate the rules: this demonstrates the mechanism, not prevalence.
+
+## SM-3 — locked real-data protocol (written before running; not yet run)
+Claim tested: SM-H1. Among feature pairs that look incomparable on a small training sample, the SM-1 redundancy condition predicts which stay incomparable at the full sample better than the correlation rule |rho| > 0.5.
+- Data: the 15 packaged tables of PRM-2 and PRM-3 (sklearn/ISLP/statsmodels/pydataset); same targets and encodings. They were used for a different question (PRM); listed here before any SM computation on them.
+- Split: 50% train pool, 50% audit; 5 seeds. Training fractions 25%, 50%, 100% of the pool (nested).
+- Model set per fraction: HistGradientBoosting (2 configs as SM-2) on the full feature set, every single-feature drop, every pair drop, and 100 random subsets (seeded); squared loss (standardised target) or Brier for binary. Rashomon set: audit loss <= min + eps with eps = 2% of the audit loss of the constant model.
+- Importance: permutation loss increase on audit, 3 shared permutations.
+- Labels: a pair incomparable at 25% is "persistent" if also incomparable at 100%, "vanishing" otherwise.
+- Predictors (from the 100% fraction only): SM-1 score = 1 if U1-hat <= eps, U2-hat <= eps and U12-hat > eps (either order), with a continuous version max(U1-hat, U2-hat) - eps for AUC; correlation rule |Spearman rho| > 0.5 with |rho| as the continuous version.
+- Gate: on datasets with >= 5 pairs incomparable at 25%, SM-1 AUC >= correlation AUC + .05 in >= 70% of them, and >= 6 such datasets. Otherwise SM-H1 fails on this data.
+- Known risks: persistence at 100% is a proxy for the population limit; U-hat reuses the audit split; packaged tables are small and mostly linear.
