@@ -44,7 +44,7 @@ The detailed historical records below remain intact. This section supersedes his
 
 ## Exploratory rank-collapse archive (2026-12-07)
 
-[RC1–RC26](research/RANK_CONSENSUS_RC.md) preserves squared-SHAP threshold, query-design, kernel and posterior-learning experiments, including negative comparisons, exact code/results and certification caveats. RC26 is preliminary; no manuscript activation. Earlier resume gate and suspended status remain binding.
+[RC1–RC26](research/RANK_CONSENSUS_RC.md) preserves squared-SHAP threshold, query-design, kernel and posterior-learning experiments, including negative comparisons, exact code/results and certification caveats. RC26 is preliminary; RC27 corrects RC13's simultaneous tail budget and replays the original fixture (issued counts unchanged). No manuscript activation. Earlier resume gate and suspended status remain binding.
 
 ## Living record
 - [QUANTUS_BATCH_AUDIT](research/QUANTUS_BATCH_AUDIT.md): pinned-function component test demonstrates first-batch truncation; benchmark impact and novelty unverified.

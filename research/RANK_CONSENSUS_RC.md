@@ -45,6 +45,20 @@ Original code and raw results RC5–RC25 plus RC26 source in ../experiments/rank
 
 **RC13 correction required:** ci() may use both MoM upper/lower residual bounds and a Chernoff upper bound plus two mean tails (up to five one-sided events per direction); the recorded delta = alpha/(8*K*len(budgets)) accounts for four per direction. Do not claim nominal simultaneous coverage until the union allocation is corrected (e.g. denominator 10*K*len(budgets)) and replayed. Preserve raw results rather than silently change them. Audit other certification assumptions separately.
 
+## RC27 — RC13 multiplicity correction (VERIFIED replay, 2026-12-07)
+
+The RC13 caveat above is addressed by a separate corrected script, preserving the original evidence. For independent Rademacher contexts and degree <= 2 exclusive derivative D, centered hypercontractivity gives E[(D-ED)^4] <= 81 Var(D)^2. For independent copies W=(D-D')^2/2, E W=R=Var(D), E W^2 <=42R^2, Var(W)<=41R^2. At most five one-sided events per direction are used: two MoM bounds on R, one nonnegative Chernoff upper bound on R, and two MoM bounds on ED. With K=8 pairs and B=3 predetermined budgets, delta=.05/(10*K*B)=.00020833333333333335 gives a union-bound failure probability <=.05 per fixed function, not across the entire experiment or arbitrary future looks. Independence between bound events is not required. Same data are reused for pilot orientation, which is covered by both directions being bounded. Other certification assumptions are not independently audited here.
+
+Replayed the same seed 1313 and original 16-function fixture; 1536 rows across four methods. All 128/128 intervals contained the truth at each budget and no incorrect issued labels observed, not a confirmatory coverage study. Corrected results (issued counts and mean widths):
+
+| Queries per pair | Global EB | MoM | Local range oracle | Partial energy oracle |
+|---:|---:|---:|---:|---:|
+| 8192 | 0 / .156945248 | 3 / .134038727 | 27 / .021821409 | 53 / .010298598 |
+| 32768 | 1 / .050952076 | 17 / .031646636 | 41 / .014802788 | 53 / .010298598 |
+| 131072 | 14 / .023641897 | 29 / .019468835 | 45 / .012277090 | 53 / .010298598 |
+
+Run `OPENBLAS_NUM_THREADS=1 python experiments/rank_consensus_rc/rc13_corrected.py`. Full regenerated JSON is local (Git blob SHA aa98ff3190218bf304bd705c4212444d6fb1bd2c), not transferred here. Corrected script is committed; original counts unchanged, widths increase. This is a correction of a concrete defect, not a new manuscript candidate; prior gates remain binding. RC26 local JSON hash rechecked (4b90044bb558b65e3324c537e1695a3721a48998) but raw transfer remains outstanding.
+
 ## Next decision gate
 
 Stop routine synthetic retuning. Before any manuscript activation, identify independently specified decision need or substantive open claim, nearest strong prior method and its demonstrated failure, matched real evidence, and a locked independent test. If a justified repeated-query use case emerges, compare calibrated amortized consensus with optimized posterior sampling, analytic/moment approximations and empirical Bayes under end-to-end costs, including amortization and prior shift. No novelty or venue-readiness claim.
