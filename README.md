@@ -5,6 +5,10 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
+## RIB exploratory screen (2026-12-07)
+
+User-directed Information Bottleneck × Rashomon pivot. [RIB-1](research/THEORY.md#rib-1--derived--verified-predictive-vs-explanation-sufficiency-2026-12-07): common population squared-risk ball and original-space linear explanations; exact preservation iff all explanation directions are measurable in compressed representation. Finite discrete exact rate is entropy of joint predictive statistic and explanation directions; 225 deterministic partitions confirm distinct coordinate/joint retention costs. Classical sufficiency geometry, no novelty or practical preservation need established. Next screen nonlinear explanations and restricted classes against direct sufficient-summary and multivariate IB baselines; no manuscript activation. Prior negative gates preserved.
+
 ## JRR exploratory screen (2026-12-07)
 
 AI training is optional per user. [JRR-1](research/THEORY.md#jrr-1--derived-joint-affine-explanation-risk-2026-12-07) gives two SPD affine-constraint systems with identical singleton and pair minimum excess risks but triple costs 167/71 vs 2. Classical QP geometry; no verified novelty, practical summary restriction or manuscript activation. Direct QP is mandatory baseline. RFIC transfer work remains suspended.
