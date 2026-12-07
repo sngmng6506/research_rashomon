@@ -1,0 +1,326 @@
+{
+ "0.01": {
+  "rows": {
+   "diabetes": {
+    "p": 10,
+    "mean_R": 11.6,
+    "mean_k": 2.3,
+    "splits_with_claims": 10,
+    "mean_claims": 32.0,
+    "pareto_fcr": 0.2174484509522873,
+    "topk_fcr": 0.23374640301469568,
+    "random_fcr": 0.1571891019630535,
+    "splits_with_false": 9,
+    "topk_equals_pareto": 2
+   },
+   "boston": {
+    "p": 12,
+    "mean_R": 4.7,
+    "mean_k": 1.7,
+    "splits_with_claims": 10,
+    "mean_claims": 61.5,
+    "pareto_fcr": 0.024484545472448698,
+    "topk_fcr": 0.0431353021978022,
+    "random_fcr": 0.03010468761669155,
+    "splits_with_false": 6,
+    "topk_equals_pareto": 7
+   },
+   "auto": {
+    "p": 8,
+    "mean_R": 4.5,
+    "mean_k": 1.7,
+    "splits_with_claims": 10,
+    "mean_claims": 23.8,
+    "pareto_fcr": 0.09643874643874642,
+    "topk_fcr": 0.08518518518518517,
+    "random_fcr": 0.09922112637362637,
+    "splits_with_false": 6,
+    "topk_equals_pareto": 6
+   },
+   "carseats": {
+    "p": 11,
+    "mean_R": 9.0,
+    "mean_k": 2.5,
+    "splits_with_claims": 10,
+    "mean_claims": 49.3,
+    "pareto_fcr": 0.00396078431372549,
+    "topk_fcr": 0.023015585721468078,
+    "random_fcr": 0.014159503453959613,
+    "splits_with_false": 2,
+    "topk_equals_pareto": 1
+   },
+   "credit": {
+    "p": 11,
+    "mean_R": 21.3,
+    "mean_k": 4.0,
+    "splits_with_claims": 10,
+    "mean_claims": 41.2,
+    "pareto_fcr": 0.015808080808080806,
+    "topk_fcr": 0.06568624221757215,
+    "random_fcr": 0.025871259605312013,
+    "splits_with_false": 2,
+    "topk_equals_pareto": 0
+   },
+   "fair": {
+    "p": 8,
+    "mean_R": 75.7,
+    "mean_k": 3.4,
+    "splits_with_claims": 10,
+    "mean_claims": 13.1,
+    "pareto_fcr": 0.30653166278166283,
+    "topk_fcr": 0.5119923069706351,
+    "random_fcr": 0.24572490381550516,
+    "splits_with_false": 9,
+    "topk_equals_pareto": 0
+   },
+   "randhie": {
+    "p": 9,
+    "mean_R": 115.2,
+    "mean_k": 6.0,
+    "splits_with_claims": 10,
+    "mean_claims": 15.1,
+    "pareto_fcr": 0.43765843719404096,
+    "topk_fcr": 0.7199944382647387,
+    "random_fcr": 0.21431360724917314,
+    "splits_with_false": 9,
+    "topk_equals_pareto": 0
+   }
+  },
+  "median_pareto_fcr": 0.06046164595559756,
+  "pareto_minus_random": {
+   "boston": -0.005620142144242852,
+   "auto": -0.0027823799348799527,
+   "carseats": -0.010198719140234123,
+   "credit": -0.010063178797231207,
+   "fair": 0.06080675896615767,
+   "randhie": 0.22334482994486782
+  },
+  "pareto_minus_topk": {
+   "boston": -0.0186507567253535,
+   "auto": 0.01125356125356125,
+   "carseats": -0.019054801407742586,
+   "credit": -0.04987816140949134,
+   "fair": -0.2054606441889723,
+   "randhie": -0.2823360010706978
+  },
+  "G1": false,
+  "G2": false,
+  "primary": false
+ },
+ "0.05": {
+  "rows": {
+   "diabetes": {
+    "p": 10,
+    "mean_R": 78.2,
+    "mean_k": 3.8,
+    "splits_with_claims": 10,
+    "mean_claims": 21.4,
+    "pareto_fcr": 0.30453074220465526,
+    "topk_fcr": 0.48758154699331174,
+    "random_fcr": 0.2981652964368047,
+    "splits_with_false": 9,
+    "topk_equals_pareto": 0
+   },
+   "boston": {
+    "p": 12,
+    "mean_R": 61.1,
+    "mean_k": 4.2,
+    "splits_with_claims": 10,
+    "mean_claims": 45.4,
+    "pareto_fcr": 0.307209656742099,
+    "topk_fcr": 0.43159775569655795,
+    "random_fcr": 0.2546498886684575,
+    "splits_with_false": 10,
+    "topk_equals_pareto": 0
+   },
+   "auto": {
+    "p": 8,
+    "mean_R": 20.0,
+    "mean_k": 3.5,
+    "splits_with_claims": 10,
+    "mean_claims": 17.7,
+    "pareto_fcr": 0.08902809608691961,
+    "topk_fcr": 0.24615471485036702,
+    "random_fcr": 0.09749860430845708,
+    "splits_with_false": 7,
+    "topk_equals_pareto": 0
+   },
+   "carseats": {
+    "p": 11,
+    "mean_R": 15.2,
+    "mean_k": 2.7,
+    "splits_with_claims": 10,
+    "mean_claims": 49.0,
+    "pareto_fcr": 0.006122448979591836,
+    "topk_fcr": 0.025424015760150208,
+    "random_fcr": 0.021947878497384204,
+    "splits_with_false": 2,
+    "topk_equals_pareto": 1
+   },
+   "credit": {
+    "p": 11,
+    "mean_R": 150.7,
+    "mean_k": 5.7,
+    "splits_with_claims": 10,
+    "mean_claims": 28.7,
+    "pareto_fcr": 0.10852272727272727,
+    "topk_fcr": 0.33877013377013376,
+    "random_fcr": 0.0740866721851961,
+    "splits_with_false": 4,
+    "topk_equals_pareto": 0
+   },
+   "fair": {
+    "p": 8,
+    "mean_R": 232.7,
+    "mean_k": 5.0,
+    "splits_with_claims": 7,
+    "mean_claims": 4.9,
+    "pareto_fcr": 0.9183673469387754,
+    "topk_fcr": 0.916591478696742,
+    "random_fcr": 0.7873298264772741,
+    "splits_with_false": 7,
+    "topk_equals_pareto": 0
+   },
+   "randhie": {
+    "p": 9,
+    "mean_R": 382.3,
+    "mean_k": 8.0,
+    "splits_with_claims": 10,
+    "mean_claims": 8.0,
+    "pareto_fcr": 0.9875,
+    "topk_fcr": 0.9800000000000001,
+    "random_fcr": 0.9329504832085476,
+    "splits_with_false": 10,
+    "topk_equals_pareto": 0
+   }
+  },
+  "median_pareto_fcr": 0.20786619200741313,
+  "pareto_minus_random": {
+   "boston": 0.05255976807364149,
+   "auto": -0.00847050822153747,
+   "carseats": -0.015825429517792367,
+   "credit": 0.03443605508753117,
+   "fair": 0.1310375204615013,
+   "randhie": 0.05454951679145248
+  },
+  "pareto_minus_topk": {
+   "boston": -0.12438809895445896,
+   "auto": -0.1571266187634474,
+   "carseats": -0.01930156678055837,
+   "credit": -0.2302474064974065,
+   "fair": 0.0017758682420334626,
+   "randhie": 0.007499999999999951
+  },
+  "G1": false,
+  "G2": false,
+  "primary": true
+ },
+ "0.1": {
+  "rows": {
+   "diabetes": {
+    "p": 10,
+    "mean_R": 233.7,
+    "mean_k": 5.0,
+    "splits_with_claims": 10,
+    "mean_claims": 16.6,
+    "pareto_fcr": 0.706951626804568,
+    "topk_fcr": 0.7841516629751923,
+    "random_fcr": 0.6476774513846284,
+    "splits_with_false": 10,
+    "topk_equals_pareto": 0
+   },
+   "boston": {
+    "p": 12,
+    "mean_R": 217.7,
+    "mean_k": 5.9,
+    "splits_with_claims": 10,
+    "mean_claims": 38.1,
+    "pareto_fcr": 0.4112882834435704,
+    "topk_fcr": 0.5783435608981239,
+    "random_fcr": 0.28286315774587234,
+    "splits_with_false": 10,
+    "topk_equals_pareto": 0
+   },
+   "auto": {
+    "p": 8,
+    "mean_R": 50.8,
+    "mean_k": 4.7,
+    "splits_with_claims": 10,
+    "mean_claims": 13.0,
+    "pareto_fcr": 0.007692307692307693,
+    "topk_fcr": 0.34486697999357846,
+    "random_fcr": 0.07872447163003363,
+    "splits_with_false": 1,
+    "topk_equals_pareto": 0
+   },
+   "carseats": {
+    "p": 11,
+    "mean_R": 16.0,
+    "mean_k": 2.7,
+    "splits_with_claims": 10,
+    "mean_claims": 49.0,
+    "pareto_fcr": 0.008163265306122448,
+    "topk_fcr": 0.027464832086680824,
+    "random_fcr": 0.023006040465320433,
+    "splits_with_false": 3,
+    "topk_equals_pareto": 1
+   },
+   "credit": {
+    "p": 11,
+    "mean_R": 255.4,
+    "mean_k": 6.1,
+    "splits_with_claims": 10,
+    "mean_claims": 22.9,
+    "pareto_fcr": 0.17451923076923076,
+    "topk_fcr": 0.5102641277641278,
+    "random_fcr": 0.13229355824163475,
+    "splits_with_false": 5,
+    "topk_equals_pareto": 0
+   },
+   "fair": {
+    "p": 8,
+    "mean_R": 256.0,
+    "mean_k": 5.7,
+    "splits_with_claims": 0,
+    "mean_claims": 0.0,
+    "pareto_fcr": null,
+    "topk_fcr": null,
+    "random_fcr": null,
+    "splits_with_false": 0,
+    "topk_equals_pareto": 0
+   },
+   "randhie": {
+    "p": 9,
+    "mean_R": 512.0,
+    "mean_k": 9.0,
+    "splits_with_claims": 0,
+    "mean_claims": 0.0,
+    "pareto_fcr": null,
+    "topk_fcr": null,
+    "random_fcr": null,
+    "splits_with_false": 0,
+    "topk_equals_pareto": 0
+   }
+  },
+  "median_pareto_fcr": 0.007927786499215071,
+  "pareto_minus_random": {
+   "boston": 0.12842512569769804,
+   "auto": -0.07103216393772593,
+   "carseats": -0.014842775159197985,
+   "credit": 0.042225672527596014,
+   "fair": 0.0,
+   "randhie": 0.0
+  },
+  "pareto_minus_topk": {
+   "boston": -0.1670552774545535,
+   "auto": -0.33717467230127074,
+   "carseats": -0.019301566780558374,
+   "credit": -0.335744896994897,
+   "fair": 0.0,
+   "randhie": 0.0
+  },
+  "G1": false,
+  "G2": false,
+  "primary": false
+ }
+}
