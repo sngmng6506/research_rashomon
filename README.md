@@ -7,7 +7,7 @@ Theory first; predictive performance is a control or validation, not the primary
 
 ## RFIC candidate (2026-12-07; exploratory, user-authorized reorientation)
 
-[RFIC protocol](research/RFIC.md): estimate pairwise importance probabilities under an explicitly declared Rashomon model law using limited model access and data. Calibration alone is insufficient; proper-score resolution and matched computational cost are required. Initial squared-loss linear oracle and direct sampling controls specified; no experiment executed, no novelty or manuscript activation. Historical rejection gates below remain intact.
+[RFIC protocol](research/RFIC.md): estimate pairwise importance probabilities under an explicitly declared Rashomon model law using limited model access and data. Calibration alone is insufficient; proper-score resolution and matched computational cost are required. RFIC-4–9 derive scoped classical oracles and test energy estimation, pooling and fixed temperature under synthetic shifts. RFIC-9 finds fixed calibration can worsen large-sample performance; simple uniform pooling remains competitive. No demonstrated neural necessity, real-data access constraint, novelty or manuscript activation. Next requires a concrete application and declared model law before further architecture work. Historical rejection gates below remain intact.
 
 ## Current research decision (2026-12-02)
 
