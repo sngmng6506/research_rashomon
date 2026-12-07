@@ -77,3 +77,15 @@ Fixes the circularity by computing every predictor at the small-sample stage, wh
 - Large stage (label only): train on 100% of the pool; Rashomon set and importances on A2. A case is persistent if the pair is incomparable here.
 - Predictors, all from the small stage: SM-1 score -max(U_i-hat, U_j-hat) (higher means more structural); correlation |Spearman rho| on the 25% training subset; a stronger baseline, the minority share = fraction of Rashomon-set models (small stage) whose sign of I_i - I_j disagrees with the majority (higher means the disagreement is broad, not a few stragglers).
 - Gate: on datasets with >= 5 cases and both label classes, SM-1 AUC >= max(correlation AUC, minority-share AUC) + .05 in >= 70% of eligible datasets, with >= 6 eligible. Otherwise SM-H1 fails.
+
+## SM-3b results — VERIFIED, gate FAILED (2026-12-07)
+Code experiments/sm3b_realdata.py; raw experiments/results/sm3b/*.json; gate experiments/results/sm3b_gate.json (about 5 minutes on 2 cores).
+15 eligible datasets. SM-1 beats the best baseline by >= .05 in 6/15 (needed >= 70%). Median AUC: SM-1 .515, correlation .499, minority share .500. Every predictor is near chance; SM-1 ranges from .125 (diabetes) to 1.0 (Computers, 10 cases).
+Decision: SM-H1 FAILS as a practical diagnostic on these tables. A small-sample estimate of dispensability does not predict which incomparable pairs stay incomparable at four times the data. SM-1 (the population statement) and SM-2 (the constructed mechanism) stand; the claim that they yield a useful real-data diagnostic is rejected here.
+
+EXPLORATORY reading after the gate (experiments/sm3b_noise_check.py, results/sm3b_noise_check.json):
+- Most features are individually dispensable at this eps: 57-100% of features have small-stage U-hat <= eps (median about 0.67). The SM-1 score saturates and ties, so it cannot rank cases. On these tables, incomparability mostly comes from many weak features, not from redundant pairs.
+- Small-stage U-hat error is comparable to eps: median |U(25%) - U(100%)| / eps is 0.15-2.12 (median about 0.64).
+- Rashomon sets are small (2-119 models at the small stage; median about 7) and change size between stages, so the persistence labels are noisy.
+Same lesson as RC and PRM-3: the diagnostic needs estimation error well below eps and Rashomon sets large enough for stable labels. Packaged textbook tables provide neither.
+Next: no further SM variant on these tables. Resume only with data where redundant sensor groups are known to exist (for example manufacturing data with duplicated physical measurements) and samples are large enough that U-hat error << eps.

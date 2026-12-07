@@ -1,0 +1,145 @@
+{
+ "diabetes": {
+  "cases": 64,
+  "persistent": 28,
+  "eligible": true,
+  "auc_sm1": 0.125,
+  "auc_corr": 0.5535714285714286,
+  "auc_minority": 0.75,
+  "diff_vs_best_baseline": -0.625
+ },
+ "boston": {
+  "cases": 104,
+  "persistent": 101,
+  "eligible": true,
+  "auc_sm1": 0.5148514851485149,
+  "auc_corr": 0.22442244224422442,
+  "auc_minority": 0.23432343234323433,
+  "diff_vs_best_baseline": 0.28052805280528054
+ },
+ "auto": {
+  "cases": 48,
+  "persistent": 46,
+  "eligible": true,
+  "auc_sm1": 0.7608695652173914,
+  "auc_corr": 0.3695652173913043,
+  "auc_minority": 0.4565217391304348,
+  "diff_vs_best_baseline": 0.30434782608695654
+ },
+ "carseats": {
+  "cases": 71,
+  "persistent": 25,
+  "eligible": true,
+  "auc_sm1": 0.43826086956521737,
+  "auc_corr": 0.5591304347826087,
+  "auc_minority": 0.6113043478260869,
+  "diff_vs_best_baseline": -0.17304347826086952
+ },
+ "credit": {
+  "cases": 165,
+  "persistent": 114,
+  "eligible": true,
+  "auc_sm1": 0.47402820777433774,
+  "auc_corr": 0.5488476092191263,
+  "auc_minority": 0.4964740282077743,
+  "diff_vs_best_baseline": -0.0748194014447886
+ },
+ "fair": {
+  "cases": 70,
+  "persistent": 34,
+  "eligible": true,
+  "auc_sm1": 0.8263888888888888,
+  "auc_corr": 0.6209150326797386,
+  "auc_minority": 0.45751633986928103,
+  "diff_vs_best_baseline": 0.20547385620915026
+ },
+ "randhie": {
+  "cases": 100,
+  "persistent": 82,
+  "eligible": true,
+  "auc_sm1": 0.7862466124661247,
+  "auc_corr": 0.573170731707317,
+  "auc_minority": 0.4955962059620596,
+  "diff_vs_best_baseline": 0.21307588075880768
+ },
+ "Computers": {
+  "cases": 10,
+  "persistent": 9,
+  "eligible": true,
+  "auc_sm1": 1.0,
+  "auc_corr": 0.3333333333333333,
+  "auc_minority": 0.5,
+  "diff_vs_best_baseline": 0.5
+ },
+ "Housing": {
+  "cases": 65,
+  "persistent": 37,
+  "eligible": true,
+  "auc_sm1": 0.41023166023166024,
+  "auc_corr": 0.4034749034749035,
+  "auc_minority": 0.49613899613899615,
+  "diff_vs_best_baseline": -0.0859073359073359
+ },
+ "Clothing": {
+  "cases": 136,
+  "persistent": 68,
+  "eligible": true,
+  "auc_sm1": 0.5386029411764706,
+  "auc_corr": 0.40506055363321797,
+  "auc_minority": 0.3133650519031142,
+  "diff_vs_best_baseline": 0.1335423875432526
+ },
+ "Somerville": {
+  "cases": 31,
+  "persistent": 12,
+  "eligible": true,
+  "auc_sm1": 0.35307017543859653,
+  "auc_corr": 0.3442982456140351,
+  "auc_minority": 0.5197368421052632,
+  "diff_vs_best_baseline": -0.16666666666666663
+ },
+ "Diamond": {
+  "cases": 198,
+  "persistent": 147,
+  "eligible": true,
+  "auc_sm1": 0.5,
+  "auc_corr": 0.5491529945311459,
+  "auc_minority": 0.5,
+  "diff_vs_best_baseline": -0.049152994531145855
+ },
+ "Hdma": {
+  "cases": 101,
+  "persistent": 47,
+  "eligible": true,
+  "auc_sm1": 0.6199763593380615,
+  "auc_corr": 0.602836879432624,
+  "auc_minority": 0.5583136327817179,
+  "diff_vs_best_baseline": 0.017139479905437516
+ },
+ "Pima.te": {
+  "cases": 19,
+  "persistent": 9,
+  "eligible": true,
+  "auc_sm1": 0.38888888888888895,
+  "auc_corr": 0.34444444444444444,
+  "auc_minority": 0.6111111111111112,
+  "diff_vs_best_baseline": -0.2222222222222222
+ },
+ "biopsy": {
+  "cases": 81,
+  "persistent": 56,
+  "eligible": true,
+  "auc_sm1": 0.6203571428571429,
+  "auc_corr": 0.49857142857142855,
+  "auc_minority": 0.615,
+  "diff_vs_best_baseline": 0.005357142857142949
+ },
+ "gate": {
+  "eligible": 15,
+  "wins": 6,
+  "passed": false,
+  "median_auc_sm1": 0.5148514851485149,
+  "median_auc_corr": 0.49857142857142855,
+  "median_auc_minority": 0.5
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "diabetes": {
+  "median_abs_err_over_eps": 2.115315770954772,
+  "frac_U_small_below_eps": 0.6333333333333333,
+  "R_small": 2.0,
+  "R_large": 3.6666666666666665
+ },
+ "boston": {
+  "median_abs_err_over_eps": 0.4025442956018694,
+  "frac_U_small_below_eps": 0.6388888888888888,
+  "R_small": 22.333333333333332,
+  "R_large": 43.333333333333336
+ },
+ "auto": {
+  "median_abs_err_over_eps": 0.3535886548917876,
+  "frac_U_small_below_eps": 0.7083333333333334,
+  "R_small": 22.0,
+  "R_large": 24.666666666666668
+ },
+ "carseats": {
+  "median_abs_err_over_eps": 1.6884119246868534,
+  "frac_U_small_below_eps": 0.6060606060606061,
+  "R_small": 6.666666666666667,
+  "R_large": 10.0
+ },
+ "credit": {
+  "median_abs_err_over_eps": 0.28608507080413936,
+  "frac_U_small_below_eps": 1.0,
+  "R_small": 43.333333333333336,
+  "R_large": 29.0
+ },
+ "fair": {
+  "median_abs_err_over_eps": 0.6668904786413788,
+  "frac_U_small_below_eps": 0.9166666666666666,
+  "R_small": 3.3333333333333335,
+  "R_large": 11.666666666666666
+ },
+ "randhie": {
+  "median_abs_err_over_eps": 0.26096002008279406,
+  "frac_U_small_below_eps": 0.9629629629629629,
+  "R_small": 6.0,
+  "R_large": 28.666666666666668
+ },
+ "Computers": {
+  "median_abs_err_over_eps": 0.2843640717924485,
+  "frac_U_small_below_eps": 0.3333333333333333,
+  "R_small": 6.333333333333333,
+  "R_large": 7.0
+ },
+ "Housing": {
+  "median_abs_err_over_eps": 0.7725180890439783,
+  "frac_U_small_below_eps": 0.6363636363636364,
+  "R_small": 29.666666666666668,
+  "R_large": 8.0
+ },
+ "Clothing": {
+  "median_abs_err_over_eps": 0.8836680732926103,
+  "frac_U_small_below_eps": 0.8484848484848485,
+  "R_small": 6.0,
+  "R_large": 3.0
+ },
+ "Somerville": {
+  "median_abs_err_over_eps": 0.507550928929696,
+  "frac_U_small_below_eps": 0.6666666666666666,
+  "R_small": 11.0,
+  "R_large": 2.3333333333333335
+ },
+ "Diamond": {
+  "median_abs_err_over_eps": 0.15275942312570467,
+  "frac_U_small_below_eps": 1.0,
+  "R_small": 119.0,
+  "R_large": 51.333333333333336
+ },
+ "Hdma": {
+  "median_abs_err_over_eps": 0.9511189413781811,
+  "frac_U_small_below_eps": 0.6388888888888888,
+  "R_small": 7.0,
+  "R_large": 8.666666666666666
+ },
+ "Pima.te": {
+  "median_abs_err_over_eps": 1.9184741933795042,
+  "frac_U_small_below_eps": 0.5714285714285714,
+  "R_small": 4.0,
+  "R_large": 3.6666666666666665
+ },
+ "biopsy": {
+  "median_abs_err_over_eps": 0.64041964356567,
+  "frac_U_small_below_eps": 0.8148148148148148,
+  "R_small": 12.666666666666666,
+  "R_large": 9.666666666666666
+ }
+}
