@@ -1,0 +1,3372 @@
+{
+  "summary": [
+    {
+      "p": 20,
+      "budget": 2048,
+      "method": "direct",
+      "accuracy": 0.5221052631578947,
+      "mae": 0.0940473312442939
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "method": "flip",
+      "accuracy": 0.65,
+      "mae": 0.016661101028771434
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "method": "total_rank",
+      "accuracy": 0.8618421052631579,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "method": "direct",
+      "accuracy": 0.55,
+      "mae": 0.04388669242574812
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "method": "flip",
+      "accuracy": 0.7657894736842105,
+      "mae": 0.00798333013179444
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "method": "total_rank",
+      "accuracy": 0.8794736842105262,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "method": "direct",
+      "accuracy": 0.520934607176204,
+      "mae": 0.08708817637887104
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "method": "flip",
+      "accuracy": 0.6308714485794318,
+      "mae": 0.010110585975421155
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "method": "total_rank",
+      "accuracy": 0.8967236894757903,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "method": "direct",
+      "accuracy": 0.5396046922315026,
+      "mae": 0.045427968460617744
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "method": "flip",
+      "accuracy": 0.7348295693072646,
+      "mae": 0.005030951147933418
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "method": "total_rank",
+      "accuracy": 0.9115293617174093,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "method": "direct",
+      "accuracy": 0.5091856056411529,
+      "mae": 0.08527741662262413
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "method": "flip",
+      "accuracy": 0.6432931713660703,
+      "mae": 0.007325117345821692
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "method": "total_rank",
+      "accuracy": 0.9374527561999599,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "method": "direct",
+      "accuracy": 0.5214987684702969,
+      "mae": 0.045258484742614874
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "method": "flip",
+      "accuracy": 0.7302729887075478,
+      "mae": 0.003376121810279647
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "method": "total_rank",
+      "accuracy": 0.9487622262223823,
+      "mae": null
+    }
+  ],
+  "rows": [
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 0,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.3631578947368421,
+      "mae": 0.1056178397333408
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 0,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6736842105263158,
+      "mae": 0.019516908773130566
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 0,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.7526315789473684,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 1,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.49473684210526314,
+      "mae": 0.10585933695741753
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 1,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6421052631578947,
+      "mae": 0.019448132103231142
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 1,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.9105263157894737,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 2,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5684210526315789,
+      "mae": 0.1028336830095862
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 2,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.7368421052631579,
+      "mae": 0.01544307082628758
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 2,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8894736842105263,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 3,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.6052631578947368,
+      "mae": 0.07151244656972569
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 3,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.7105263157894737,
+      "mae": 0.01874147239262516
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 3,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.9263157894736842,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 4,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5263157894736842,
+      "mae": 0.10616889495951438
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 4,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6052631578947368,
+      "mae": 0.012936089185233157
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 4,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8263157894736842,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 5,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5684210526315789,
+      "mae": 0.1159789276417211
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 5,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6210526315789474,
+      "mae": 0.021722790801979842
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 5,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.9052631578947369,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 6,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.6842105263157895,
+      "mae": 0.09488600005998753
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 6,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.5947368421052631,
+      "mae": 0.01509426360552544
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 6,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8263157894736842,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 7,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.49473684210526314,
+      "mae": 0.07704431992612894
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 7,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6894736842105263,
+      "mae": 0.015052796827198855
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 7,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 8,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.45789473684210524,
+      "mae": 0.08277617693407356
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 8,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6210526315789474,
+      "mae": 0.017166222850017683
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 8,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8157894736842105,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 9,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.45789473684210524,
+      "mae": 0.0953882002558484
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 9,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6421052631578947,
+      "mae": 0.014877685349721437
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 9,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.7526315789473684,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 10,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.6105263157894737,
+      "mae": 0.057423408670202035
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 10,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6157894736842106,
+      "mae": 0.018517839644525542
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 10,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8789473684210526,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 11,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5684210526315789,
+      "mae": 0.09974022212519257
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 11,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6421052631578947,
+      "mae": 0.017695365646584894
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 11,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8368421052631579,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 12,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4473684210526316,
+      "mae": 0.10354133673327881
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 12,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6157894736842106,
+      "mae": 0.013079745916697328
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 12,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8315789473684211,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 13,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4,
+      "mae": 0.0906447543186614
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 13,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.7368421052631579,
+      "mae": 0.019178492985383558
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 13,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.868421052631579,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 14,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.6,
+      "mae": 0.08477733830655079
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 14,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6736842105263158,
+      "mae": 0.015345287478520712
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 14,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8894736842105263,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 15,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5210526315789473,
+      "mae": 0.08609459452789295
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 15,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.7052631578947368,
+      "mae": 0.009082935886059258
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 15,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8842105263157894,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 16,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.6421052631578947,
+      "mae": 0.11025531257292624
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 16,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6157894736842106,
+      "mae": 0.01764567128742934
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 16,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.8631578947368421,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 17,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.35789473684210527,
+      "mae": 0.06944769676365299
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 17,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.49473684210526314,
+      "mae": 0.013382955821495901
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 17,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.9157894736842105,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 18,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5842105263157895,
+      "mae": 0.12290304772188738
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 18,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.7578947368421053,
+      "mae": 0.022406484463951028
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 18,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.9421052631578948,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 19,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.48947368421052634,
+      "mae": 0.09805308709828889
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 19,
+      "method": "flip",
+      "queries": 2016,
+      "accuracy": 0.6052631578947368,
+      "mae": 0.016887808729830235
+    },
+    {
+      "p": 20,
+      "budget": 2048,
+      "rep": 19,
+      "method": "total_rank",
+      "queries": 2037,
+      "accuracy": 0.9210526315789473,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 0,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4421052631578947,
+      "mae": 0.04550323490314976
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 0,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.5736842105263158,
+      "mae": 0.010302613401237743
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 0,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 1,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.6,
+      "mae": 0.03798754253857555
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 1,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7,
+      "mae": 0.008338541517048655
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 1,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9421052631578948,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 2,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4263157894736842,
+      "mae": 0.042746471239187595
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 2,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.8526315789473684,
+      "mae": 0.005229651001532863
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 2,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9315789473684211,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 3,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5684210526315789,
+      "mae": 0.040804870602406194
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 3,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7,
+      "mae": 0.0056705864540866876
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 3,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8157894736842105,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 4,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5789473684210527,
+      "mae": 0.057085687737909764
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 4,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7052631578947368,
+      "mae": 0.00921080069210183
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 4,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9105263157894737,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 5,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.7631578947368421,
+      "mae": 0.03762580584542115
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 5,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.8789473684210526,
+      "mae": 0.007551584115025221
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 5,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8526315789473684,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 6,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.6684210526315789,
+      "mae": 0.042104879723171645
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 6,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.8894736842105263,
+      "mae": 0.0065018110487962315
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 6,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9315789473684211,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 7,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5631578947368421,
+      "mae": 0.03365917816385623
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 7,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7736842105263158,
+      "mae": 0.007332606983343976
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 7,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9210526315789473,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 8,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5894736842105263,
+      "mae": 0.05275773676190253
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 8,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.8263157894736842,
+      "mae": 0.007481737348720402
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 8,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8421052631578947,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 9,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.531578947368421,
+      "mae": 0.028853306393098587
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 9,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7894736842105263,
+      "mae": 0.00841620433574874
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 9,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9157894736842105,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 10,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.6210526315789474,
+      "mae": 0.05529071181873348
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 10,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.8105263157894737,
+      "mae": 0.006788857245253058
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 10,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8421052631578947,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 11,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.45789473684210524,
+      "mae": 0.05491827280979801
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 11,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.8315789473684211,
+      "mae": 0.00705437332136174
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 11,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8526315789473684,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 12,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.6,
+      "mae": 0.04367881809284705
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 12,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7842105263157895,
+      "mae": 0.007983800007473327
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 12,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8315789473684211,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 13,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5157894736842106,
+      "mae": 0.05318488045910584
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 13,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7789473684210526,
+      "mae": 0.008758453134060649
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 13,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8105263157894737,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 14,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.7,
+      "mae": 0.028942835167067787
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 14,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7842105263157895,
+      "mae": 0.007958531805252335
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 14,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8368421052631579,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 15,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5473684210526316,
+      "mae": 0.03310432359614852
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 15,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7947368421052632,
+      "mae": 0.007506293084309698
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 15,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8736842105263158,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 16,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.46842105263157896,
+      "mae": 0.04146752657979612
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 16,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7842105263157895,
+      "mae": 0.009728799397453858
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 16,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9263157894736842,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 17,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5052631578947369,
+      "mae": 0.046383953883529686
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 17,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.6473684210526316,
+      "mae": 0.00991560610208654
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 17,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9105263157894737,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 18,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4473684210526316,
+      "mae": 0.05347915670317075
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 18,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.7578947368421053,
+      "mae": 0.007985016891286601
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 18,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.9368421052631579,
+      "mae": null
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 19,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4052631578947368,
+      "mae": 0.048154655496086184
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 19,
+      "method": "flip",
+      "queries": 8190,
+      "accuracy": 0.6526315789473685,
+      "mae": 0.00995073474970864
+    },
+    {
+      "p": 20,
+      "budget": 8192,
+      "rep": 19,
+      "method": "total_rank",
+      "queries": 8190,
+      "accuracy": 0.8052631578947368,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 0,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4685714285714286,
+      "mae": 0.08059783212793993
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 0,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6163265306122448,
+      "mae": 0.010796462711968862
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 0,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8946938775510204,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 1,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5444897959183673,
+      "mae": 0.09799474337136603
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 1,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.4710204081632653,
+      "mae": 0.010314946808032658
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 1,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8955102040816326,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 2,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5053061224489795,
+      "mae": 0.0762027028832959
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 2,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6669387755102041,
+      "mae": 0.010479796819743576
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 2,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.9273469387755102,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 3,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5289795918367347,
+      "mae": 0.08645294935237934
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 3,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.7020408163265306,
+      "mae": 0.009596969541718825
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 3,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.889795918367347,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 4,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5959183673469388,
+      "mae": 0.07810887727856741
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 4,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6465306122448979,
+      "mae": 0.01197982378311268
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 4,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.9085714285714286,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 5,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.46405228758169936,
+      "mae": 0.08586876693195117
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 5,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6258169934640523,
+      "mae": 0.009998173558101182
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 5,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8660130718954249,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 6,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5730612244897959,
+      "mae": 0.10089375296384423
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 6,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6024489795918367,
+      "mae": 0.010447567256208759
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 6,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8628571428571429,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 7,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5877551020408164,
+      "mae": 0.06874637176193864
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 7,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6040816326530613,
+      "mae": 0.00995127397140406
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 7,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.9004081632653061,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 8,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5118367346938776,
+      "mae": 0.0847335142055043
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 8,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6906122448979591,
+      "mae": 0.007925319431415568
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 8,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.9061224489795918,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 9,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4995918367346939,
+      "mae": 0.07813356553354066
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 9,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6122448979591837,
+      "mae": 0.013200110325262738
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 9,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8906122448979592,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 10,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5967346938775511,
+      "mae": 0.08869956224788535
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 10,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6636734693877551,
+      "mae": 0.011215791799845545
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 10,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.9061224489795918,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 11,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4338235294117647,
+      "mae": 0.09517976534811934
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 11,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.7246732026143791,
+      "mae": 0.007680711773945671
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 11,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8643790849673203,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 12,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4546938775510204,
+      "mae": 0.09031109079657858
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 12,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6114285714285714,
+      "mae": 0.009981145819229788
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 12,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.9036734693877551,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 13,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5208163265306123,
+      "mae": 0.10277211216262538
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 13,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6342857142857142,
+      "mae": 0.007781181752246292
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 13,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8881632653061224,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 14,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4775510204081633,
+      "mae": 0.0749590261249967
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 14,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.529795918367347,
+      "mae": 0.013924585162088212
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 14,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.9118367346938776,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 15,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5232653061224489,
+      "mae": 0.10792127768613755
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 15,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6775510204081633,
+      "mae": 0.010169352810979672
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 15,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.9289795918367347,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 16,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5346938775510204,
+      "mae": 0.08227251115269314
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 16,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.7036734693877551,
+      "mae": 0.00894010859251535
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 16,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.9061224489795918,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 17,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4963265306122449,
+      "mae": 0.08969569251939573
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 17,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6930612244897959,
+      "mae": 0.008286563510191927
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 17,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8995918367346939,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 18,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5787755102040816,
+      "mae": 0.07884502103745547
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 18,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.6530612244897959,
+      "mae": 0.00827904972353346
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 18,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8963265306122449,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 19,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5224489795918368,
+      "mae": 0.09337439209120625
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 19,
+      "method": "flip",
+      "queries": 2040,
+      "accuracy": 0.4881632653061225,
+      "mae": 0.011262784356878233
+    },
+    {
+      "p": 50,
+      "budget": 2048,
+      "rep": 19,
+      "method": "total_rank",
+      "queries": 2040,
+      "accuracy": 0.8873469387755102,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 0,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5289795918367347,
+      "mae": 0.06563349250885762
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 0,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7526530612244898,
+      "mae": 0.004390083153745315
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 0,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.8881632653061224,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 1,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4636734693877551,
+      "mae": 0.04065970325457404
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 1,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7306122448979592,
+      "mae": 0.0045804882676314
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 1,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9028571428571428,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 2,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.6065306122448979,
+      "mae": 0.05323372421287333
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 2,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7330612244897959,
+      "mae": 0.004368380995174181
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 2,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.8873469387755102,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 3,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.47875816993464054,
+      "mae": 0.042595298410331085
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 3,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.8202614379084967,
+      "mae": 0.004556241150786844
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 3,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.8929738562091504,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 4,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5502040816326531,
+      "mae": 0.04641494207783911
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 4,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7028571428571428,
+      "mae": 0.004860810228934993
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 4,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9175510204081633,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 5,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5697959183673469,
+      "mae": 0.038466377414675866
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 5,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.8106122448979591,
+      "mae": 0.006115043379968568
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 5,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9289795918367347,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 6,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5228758169934641,
+      "mae": 0.041998766008770415
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 6,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7287581699346405,
+      "mae": 0.00529189826928081
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 6,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.886437908496732,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 7,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5485714285714286,
+      "mae": 0.048285929406192245
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 7,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7420408163265306,
+      "mae": 0.00444444387676359
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 7,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9175510204081633,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 8,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5053061224489795,
+      "mae": 0.046181474312175244
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 8,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.6,
+      "mae": 0.0061331149405734475
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 8,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9306122448979591,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 9,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5583673469387755,
+      "mae": 0.050111330234512745
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 9,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7159183673469388,
+      "mae": 0.004886604369260957
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 9,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9371428571428572,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 10,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5134693877551021,
+      "mae": 0.04361974408644428
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 10,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7787755102040816,
+      "mae": 0.004273212727466597
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 10,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9069387755102041,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 11,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5779591836734694,
+      "mae": 0.041545138018778044
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 11,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.6824489795918367,
+      "mae": 0.0058784709449293746
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 11,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.8734693877551021,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 12,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4661224489795918,
+      "mae": 0.053072751137535346
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 12,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7028571428571428,
+      "mae": 0.005390180890706889
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 12,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9151020408163265,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 13,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.6130612244897959,
+      "mae": 0.04495028612355708
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 13,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.8571428571428571,
+      "mae": 0.00467165967976866
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 13,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9330612244897959,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 14,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4963265306122449,
+      "mae": 0.03808386613406501
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 14,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.746938775510204,
+      "mae": 0.006062170112499792
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 14,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.8889795918367347,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 15,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5583673469387755,
+      "mae": 0.04033149048210365
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 15,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7069387755102041,
+      "mae": 0.006022314993684325
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 15,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.926530612244898,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 16,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.6097959183673469,
+      "mae": 0.0459815591515238
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 16,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7330612244897959,
+      "mae": 0.00547152440258921
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 16,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9224489795918367,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 17,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5580065359477124,
+      "mae": 0.03686934390165344
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 17,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7132352941176471,
+      "mae": 0.0041044358072492865
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 17,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.940359477124183,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 18,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5851063829787234,
+      "mae": 0.0421179977385313
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 18,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.6873977086743044,
+      "mae": 0.004567317725294344
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 18,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9165302782324058,
+      "mae": null
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 19,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.48081632653061224,
+      "mae": 0.04840615459736128
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 19,
+      "method": "flip",
+      "queries": 8160,
+      "accuracy": 0.7510204081632653,
+      "mae": 0.004550627042359771
+    },
+    {
+      "p": 50,
+      "budget": 8192,
+      "rep": 19,
+      "method": "total_rank",
+      "queries": 8160,
+      "accuracy": 0.9175510204081633,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 0,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.45248313917841815,
+      "mae": 0.086479020887814
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 0,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6936439811976293,
+      "mae": 0.00771240779127053
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 0,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9505415900265686,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 1,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.6020803589638997,
+      "mae": 0.09788455749090055
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 1,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6114623699775648,
+      "mae": 0.006542189333140358
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 1,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9359575769936773,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 2,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5047344586249486,
+      "mae": 0.08265527708603417
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 2,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6093042404281598,
+      "mae": 0.006965482713955373
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 2,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9415397282832442,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 3,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.47826974086921037,
+      "mae": 0.08438785668137155
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 3,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.7139359314425627,
+      "mae": 0.008501822668295557
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 3,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9424607223015711,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 4,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5217124129455142,
+      "mae": 0.07490288161748507
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 4,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.5314420319541172,
+      "mae": 0.007547115758971891
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 4,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9565751741089717,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 5,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5161224489795918,
+      "mae": 0.07677383846757262
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 5,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6142857142857143,
+      "mae": 0.005304305519734948
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 5,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9463265306122449,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 6,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.536160622823192,
+      "mae": 0.0781076121258274
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 6,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6459741856177013,
+      "mae": 0.006596452567234048
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 6,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9301372669534932,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 7,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5108894768980257,
+      "mae": 0.09003596239002494
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 7,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6342357012008956,
+      "mae": 0.008421241474493014
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 7,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9446366782006921,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 8,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.49908219457475017,
+      "mae": 0.08127943308568045
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 8,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6867224148480522,
+      "mae": 0.006270106313150233
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 8,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9284111768305119,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 9,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4807653165072257,
+      "mae": 0.0803371990592441
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 9,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6566252798697334,
+      "mae": 0.00816762850598251
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 9,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9279462650111948,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 10,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.48441295546558705,
+      "mae": 0.08719149593943211
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 10,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.7214574898785425,
+      "mae": 0.008731865627450784
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 10,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9441295546558705,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 11,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5009238349414905,
+      "mae": 0.09374169797060242
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 11,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6056251283104085,
+      "mae": 0.00782784264953515
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 11,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9380004105933073,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 12,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.505812767693249,
+      "mae": 0.08702051890261783
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 12,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6589842953293902,
+      "mae": 0.007296473610603656
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 12,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9392208851723435,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 13,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.49533089727974017,
+      "mae": 0.07697420676838568
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 13,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6814859926918392,
+      "mae": 0.007173411761965207
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 13,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9212342671538774,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 14,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.49310273831583284,
+      "mae": 0.09487890859570174
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 14,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6555486926086062,
+      "mae": 0.004827105564927605
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 14,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.950792670372658,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 15,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5229471084585305,
+      "mae": 0.08217309834179119
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 15,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6100020580366331,
+      "mae": 0.007532362337954589
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 15,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9436097962543734,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 16,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.4848976282181228,
+      "mae": 0.08932133653339164
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 16,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.5418609365497669,
+      "mae": 0.007951723614517021
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 16,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.924994932090006,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 17,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5516537362188648,
+      "mae": 0.08562057852228593
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 17,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.740506329113924,
+      "mae": 0.007051854262816195
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 17,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.93527970600245,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 18,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.49817073170731707,
+      "mae": 0.08883594142164897
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 18,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.6556910569105691,
+      "mae": 0.008403545458293978
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 18,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.9272357723577236,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 19,
+      "method": "direct",
+      "queries": 2048,
+      "accuracy": 0.5441595441595442,
+      "mae": 0.08694691056467026
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 19,
+      "method": "flip",
+      "queries": 2020,
+      "accuracy": 0.5970695970695971,
+      "mae": 0.007677409382141238
+    },
+    {
+      "p": 100,
+      "budget": 2048,
+      "rep": 19,
+      "method": "total_rank",
+      "queries": 2020,
+      "accuracy": 0.92002442002442,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 0,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5189641109298532,
+      "mae": 0.05226197030448542
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 0,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.8152528548123981,
+      "mae": 0.004034711998859439
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 0,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9420880913539967,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 1,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5482367247669234,
+      "mae": 0.05100512129423062
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 1,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7541548439400081,
+      "mae": 0.0037017751304022723
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 1,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.938386704499392,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 2,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5562215791649442,
+      "mae": 0.0440639640466842
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 2,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7097974369574204,
+      "mae": 0.0032384500905748765
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 2,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.947912360479537,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 3,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4863821138211382,
+      "mae": 0.044733758897675543
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 3,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.6628048780487805,
+      "mae": 0.0040908561088273095
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 3,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9636178861788618,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 4,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5574407195421096,
+      "mae": 0.03827621902540215
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 4,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.6976696647587899,
+      "mae": 0.003980921228117915
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 4,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9488961569910057,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 5,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5221745350500715,
+      "mae": 0.0488571632769121
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 5,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7569997956264051,
+      "mae": 0.003234030623549568
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 5,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9444103821786225,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 6,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5158794788273615,
+      "mae": 0.045313869784648644
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 6,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7117263843648208,
+      "mae": 0.0028389950531736152
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 6,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9529723127035831,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 7,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5391411547154304,
+      "mae": 0.049114171252969546
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 7,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7707006369426752,
+      "mae": 0.0030649549226013395
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 7,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9192521060201356,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 8,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5200892857142857,
+      "mae": 0.04852825933029523
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 8,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.6670048701298701,
+      "mae": 0.003162147501762455
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 8,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9326298701298701,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 9,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5475362911470048,
+      "mae": 0.04386115520293745
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 9,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7973829482723369,
+      "mae": 0.0038080550159728175
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 9,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9276221631568187,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 10,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5502138928498675,
+      "mae": 0.043539492148038546
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 10,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.731920961499287,
+      "mae": 0.0033630978397616775
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 10,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9637400692605419,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 11,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5378013894564774,
+      "mae": 0.04477074321898555
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 11,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7633837351859419,
+      "mae": 0.0034582449578238863
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 11,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9619942787086228,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 12,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5399713759967287,
+      "mae": 0.039871728863581764
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 12,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7667143733387856,
+      "mae": 0.003363806082980585
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 12,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9609486812512779,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 13,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5660261651676206,
+      "mae": 0.04598020725923179
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 13,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.6721177432542927,
+      "mae": 0.0029507516260051498
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 13,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9587080948487327,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 14,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4950718685831622,
+      "mae": 0.04380465945965272
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 14,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7431211498973306,
+      "mae": 0.0027716181829079865
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 14,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9657084188911704,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 15,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.48268179056106947,
+      "mae": 0.04224513378479628
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 15,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.6410775774762001,
+      "mae": 0.004041702875307819
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 15,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9548308689487544,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 16,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4602365415986949,
+      "mae": 0.047482931458484125
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 16,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7701876019575856,
+      "mae": 0.0034129722972296972
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 16,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9571778140293637,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 17,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5029525554876807,
+      "mae": 0.041486419729502615
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 17,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.7798818977804928,
+      "mae": 0.0026272279281160044
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 17,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9358582773365913,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 18,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.4562830418869459,
+      "mae": 0.04610961131925399
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 18,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.692354615697438,
+      "mae": 0.0026698377137470363
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 18,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9475396502643351,
+      "mae": null
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 19,
+      "method": "direct",
+      "queries": 8192,
+      "accuracy": 0.5266707541385653,
+      "mae": 0.04386311519452919
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 19,
+      "method": "flip",
+      "queries": 8080,
+      "accuracy": 0.701205804210096,
+      "mae": 0.0037082790278714873
+    },
+    {
+      "p": 100,
+      "budget": 8192,
+      "rep": 19,
+      "method": "total_rank",
+      "queries": 8181,
+      "accuracy": 0.9509503372164316,
+      "mae": null
+    }
+  ]
+}

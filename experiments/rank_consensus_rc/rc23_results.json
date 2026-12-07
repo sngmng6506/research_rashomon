@@ -1,0 +1,73 @@
+{
+  "p": 12,
+  "budget": 96,
+  "train_tasks": 32,
+  "selected": {
+    "prediction": [
+      1.0,
+      0.3,
+      0.1
+    ],
+    "radius": [
+      1.0,
+      0.3,
+      0.3
+    ]
+  },
+  "results": {
+    "IID": {
+      "uniform_coefficient": {
+        "prediction_mse": 0.7102524789616911,
+        "radius_mae": 0.002053912193248236,
+        "rank_accuracy": 0.7083333333333333
+      },
+      "equal_order": {
+        "prediction_mse": 0.6399913577423597,
+        "radius_mae": 0.0024733039333136283,
+        "rank_accuracy": 0.7708333333333334
+      },
+      "meta_prediction": {
+        "prediction_mse": 0.6296631342155223,
+        "radius_mae": 0.0021815204910512914,
+        "rank_accuracy": 0.7541666666666667
+      },
+      "meta_radius": {
+        "prediction_mse": 0.6508764245166798,
+        "radius_mae": 0.0019458934883901443,
+        "rank_accuracy": 0.7541666666666667
+      },
+      "paired_radius_gain": [
+        0.00023562700266114694,
+        2.3509820717794413e-05,
+        0.000467389524323265
+      ]
+    },
+    "OOD": {
+      "uniform_coefficient": {
+        "prediction_mse": 0.6866891146877994,
+        "radius_mae": 0.0006384388874839317,
+        "rank_accuracy": 0.55
+      },
+      "equal_order": {
+        "prediction_mse": 0.8998843607296557,
+        "radius_mae": 0.001168181651331925,
+        "rank_accuracy": 0.5041666666666667
+      },
+      "meta_prediction": {
+        "prediction_mse": 0.8583135282183477,
+        "radius_mae": 0.0009763852725213154,
+        "rank_accuracy": 0.5041666666666667
+      },
+      "meta_radius": {
+        "prediction_mse": 0.7093079797849885,
+        "radius_mae": 0.0007016400712750981,
+        "rank_accuracy": 0.5291666666666666
+      },
+      "paired_radius_gain": [
+        0.0002747452012462172,
+        0.0001686786951195004,
+        0.0003935582623124177
+      ]
+    }
+  }
+}

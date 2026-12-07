@@ -1,0 +1,146 @@
+[
+  {
+    "p": 3,
+    "q": 1,
+    "global_dimension": 3,
+    "relevant_dimension": 2,
+    "queries": 1,
+    "nullspace_exposure": 1.1547005383792515
+  },
+  {
+    "p": 3,
+    "q": 2,
+    "global_dimension": 6,
+    "relevant_dimension": 4,
+    "queries": 3,
+    "nullspace_exposure": 0.9868932735272511
+  },
+  {
+    "p": 3,
+    "q": 3,
+    "global_dimension": 7,
+    "relevant_dimension": 4,
+    "queries": 3,
+    "nullspace_exposure": 1.1236102527122114
+  },
+  {
+    "p": 4,
+    "q": 1,
+    "global_dimension": 4,
+    "relevant_dimension": 2,
+    "queries": 1,
+    "nullspace_exposure": 1.224744871391589
+  },
+  {
+    "p": 4,
+    "q": 2,
+    "global_dimension": 10,
+    "relevant_dimension": 6,
+    "queries": 5,
+    "nullspace_exposure": 1.06367770325896
+  },
+  {
+    "p": 4,
+    "q": 3,
+    "global_dimension": 14,
+    "relevant_dimension": 8,
+    "queries": 7,
+    "nullspace_exposure": 1.112915202031844
+  },
+  {
+    "p": 5,
+    "q": 1,
+    "global_dimension": 5,
+    "relevant_dimension": 2,
+    "queries": 1,
+    "nullspace_exposure": 1.2649110640673515
+  },
+  {
+    "p": 5,
+    "q": 2,
+    "global_dimension": 15,
+    "relevant_dimension": 8,
+    "queries": 7,
+    "nullspace_exposure": 1.1764839919579582
+  },
+  {
+    "p": 5,
+    "q": 3,
+    "global_dimension": 25,
+    "relevant_dimension": 14,
+    "queries": 13,
+    "nullspace_exposure": 1.0574998012191335
+  },
+  {
+    "p": 6,
+    "q": 1,
+    "global_dimension": 6,
+    "relevant_dimension": 2,
+    "queries": 1,
+    "nullspace_exposure": 1.2909944487358058
+  },
+  {
+    "p": 6,
+    "q": 2,
+    "global_dimension": 21,
+    "relevant_dimension": 10,
+    "queries": 9,
+    "nullspace_exposure": 1.1388978970212862
+  },
+  {
+    "p": 6,
+    "q": 3,
+    "global_dimension": 41,
+    "relevant_dimension": 22,
+    "queries": 21,
+    "nullspace_exposure": 1.1643730466978732
+  },
+  {
+    "p": 7,
+    "q": 1,
+    "global_dimension": 7,
+    "relevant_dimension": 2,
+    "queries": 1,
+    "nullspace_exposure": 1.3093073414159544
+  },
+  {
+    "p": 7,
+    "q": 2,
+    "global_dimension": 28,
+    "relevant_dimension": 12,
+    "queries": 11,
+    "nullspace_exposure": 1.2145685970713371
+  },
+  {
+    "p": 7,
+    "q": 3,
+    "global_dimension": 63,
+    "relevant_dimension": 32,
+    "queries": 31,
+    "nullspace_exposure": 1.2146889384882804
+  },
+  {
+    "p": 8,
+    "q": 1,
+    "global_dimension": 8,
+    "relevant_dimension": 2,
+    "queries": 1,
+    "nullspace_exposure": 1.3228756555322951
+  },
+  {
+    "p": 8,
+    "q": 2,
+    "global_dimension": 36,
+    "relevant_dimension": 14,
+    "queries": 13,
+    "nullspace_exposure": 1.293288240374402
+  },
+  {
+    "p": 8,
+    "q": 3,
+    "global_dimension": 92,
+    "relevant_dimension": 44,
+    "queries": 43,
+    "nullspace_exposure": 1.3001720396854937
+  }
+]

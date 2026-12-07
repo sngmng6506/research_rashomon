@@ -1,0 +1,94 @@
+{
+  "128_iid": {
+    "nnls": {
+      "rank_accuracy": 0.521875,
+      "contrast_mae": 0.1496750800995398,
+      "consensus_accuracy": 0.4,
+      "false_consensus_among_issued": 0.7777031564808596,
+      "coverage": 0.6647321428571429
+    },
+    "ridge": {
+      "rank_accuracy": 0.5696428571428571,
+      "contrast_mae": 0.07158178194280874,
+      "consensus_accuracy": 0.7008928571428571,
+      "false_consensus_among_issued": 0.5918367346938775,
+      "coverage": 0.065625
+    },
+    "mlp": {
+      "rank_accuracy": 0.53125,
+      "contrast_mae": 0.07774640375992035,
+      "consensus_accuracy": 0.6522321428571428,
+      "false_consensus_among_issued": 0.7697594501718213,
+      "coverage": 0.1299107142857143
+    }
+  },
+  "128_high_order_shift": {
+    "nnls": {
+      "rank_accuracy": 0.45,
+      "contrast_mae": 0.11363004820899121,
+      "consensus_accuracy": 0.3625,
+      "false_consensus_among_issued": 0.9872881355932204,
+      "coverage": 0.6321428571428571
+    },
+    "ridge": {
+      "rank_accuracy": 0.5044642857142857,
+      "contrast_mae": 0.027434031561896464,
+      "consensus_accuracy": 0.9125,
+      "false_consensus_among_issued": 1.0,
+      "coverage": 0.05267857142857143
+    },
+    "mlp": {
+      "rank_accuracy": 0.4705357142857143,
+      "contrast_mae": 0.03431522945264223,
+      "consensus_accuracy": 0.8348214285714286,
+      "false_consensus_among_issued": 0.9869281045751634,
+      "coverage": 0.13660714285714284
+    }
+  },
+  "512_iid": {
+    "nnls": {
+      "rank_accuracy": 0.5955357142857143,
+      "contrast_mae": 0.08777390444426993,
+      "consensus_accuracy": 0.48035714285714287,
+      "false_consensus_among_issued": 0.7056574923547401,
+      "coverage": 0.5839285714285715
+    },
+    "ridge": {
+      "rank_accuracy": 0.6165178571428571,
+      "contrast_mae": 0.062113741518691715,
+      "consensus_accuracy": 0.6607142857142857,
+      "false_consensus_among_issued": 0.6259351620947631,
+      "coverage": 0.17901785714285715
+    },
+    "mlp": {
+      "rank_accuracy": 0.6,
+      "contrast_mae": 0.06039856276402886,
+      "consensus_accuracy": 0.6758928571428572,
+      "false_consensus_among_issued": 0.6,
+      "coverage": 0.16071428571428573
+    }
+  },
+  "512_high_order_shift": {
+    "nnls": {
+      "rank_accuracy": 0.5053571428571428,
+      "contrast_mae": 0.06291601111754001,
+      "consensus_accuracy": 0.4160714285714286,
+      "false_consensus_among_issued": 0.9846625766871165,
+      "coverage": 0.5821428571428572
+    },
+    "ridge": {
+      "rank_accuracy": 0.5357142857142857,
+      "contrast_mae": 0.026443249091623145,
+      "consensus_accuracy": 0.8821428571428571,
+      "false_consensus_among_issued": 0.9908256880733946,
+      "coverage": 0.09732142857142857
+    },
+    "mlp": {
+      "rank_accuracy": 0.50625,
+      "contrast_mae": 0.02493595540000276,
+      "consensus_accuracy": 0.8982142857142857,
+      "false_consensus_among_issued": 0.9887640449438202,
+      "coverage": 0.07946428571428571
+    }
+  }
+}
