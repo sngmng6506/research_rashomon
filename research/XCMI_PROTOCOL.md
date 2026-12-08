@@ -34,7 +34,7 @@ Before investing in theory we check whether the bound is numerically useful.
 | S2 | y = sin(2x1) + x2·x3 + N(0,1); x4–x6 noise | 500 | 6 |
 | S3 | y ⟂ X (pure noise), p = 6 | 500 | 6 |
 | R1 | sklearn diabetes, rows drawn with replacement (empirical population) | 200 | 10 |
-| R2 | California housing, 2000-row fixed subsample, with replacement | 500 | 8 |
+| R2 | ISLP Bikeshare (California housing needs a blocked download; swapped before any run): fixed 2000-row subsample, y = log1p(bikers), features hr, mnth (codes), weekday, workingday, temp, atemp, hum, windspeed; with replacement | 500 | 8 |
 40 supersample draws per dataset, one mask each.
 
 ## Model families (all HistGradientBoosting, max_iter 200, 15 leaves, lr .1, no early stop, max_features .7)
