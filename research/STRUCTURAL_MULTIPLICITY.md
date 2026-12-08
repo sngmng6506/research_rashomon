@@ -158,3 +158,25 @@ No false incomparable in any cell; the largest false-consensus rate is .035 (D4,
 Weakness found on review (recorded, not hidden): the component confidence bounds are invalid at a true importance of 0. Two-sided coverage, nominal .975: .59-.73 for I1, I2, a^2 in D4 and .645 for I2 in D2 at every n (D2's I1 = .0099 moves from .605 at n = 250 to .98 at n = 16000). This is the known non-regularity of importance inference at the null. Decisions stayed valid here because the errors at 0 only make "I <= eps" easier to certify, which is true when I = 0. D coverage in D4 is .86-.89, and false consensus there stays below .04 only because of the eps margin.
 Untested and needed before any claim beyond this simulation: (1) boundary-stress designs (truth consensus with margin near 0, truth incomparable decided only by the sandwich or the 2-eps band); (2) misspecified or machine-learning nuisance (boosting), where cross-fitting rate conditions matter; (3) more features and pairs (multiplicity across pairs: Bonferroni over pairs not yet applied); (4) a real dataset with large n and known redundant measurements.
 Status: SM-5 theory plus SM-6 procedure is the first SM result that passes a locked test. Novelty still unverified; correctly specified nuisance only.
+
+## SM-7 — locked stress protocol for the SM-6 procedure (2026-12-08, before running)
+Purpose: the three SM-6 gaps that block any claim: (1) boundary designs, (2) machine-learning nuisance, (3) many pairs. Procedure and estimators exactly as SM-6 unless stated.
+
+Exact truth for independent features (DERIVED). If X_1..X_p are independent, L2(P_X) splits into Hoeffding subspaces H_S; P_k projects onto the sum of H_S with k in S, so A = P_i - P_j is +1 on S containing i but not j, -1 on S containing j but not i, 0 elsewhere. For m = sum_k b_k X_k (b_k >= 0), the best perturbation shrinks b_i X_i and grows b_j X_j along themselves (Cauchy-Schwarz), so
+v*(i over j) = min over s_i^2 + s_j^2 = eps of (b_i - s_i)^2 - (b_j + s_j)^2, computed on a 2x10^5 grid. Truth: consensus iff v* > 0. (I_k = b_k^2, D = b_i^2 - b_j^2, a^2 = b_i^2 + b_j^2.)
+
+Designs (eps = .04, X ~ N(0, I_p), noise N(0,1), Y = sum b_k X_k + e, pair (1,2), p = 5):
+- B1 consensus inside the 2-eps band: b = (1.2959, 1), v* = +.030, D = .679 < hold threshold .695. Correct population answer is consensus, but the sandwich cannot certify it: "undetermined" is the expected output; any "incomparable" is a false incomparable.
+- B2 no-consensus inside the band: b = (1.2696, 1), v* = -.030, D = .612 (band .6065-.6865). Any consensus is false.
+- B4 hardest false-consensus case: b = (1.2807, 1), v* = -.005, D = .640, hold threshold .690.
+- B3 incomparable only through the sandwich (D > 0, both I > eps): b = (1, .98), v*(1>2) = -.525, v*(2>1) = -.606.
+- M1 many pairs: p = 6, b = (1.6, 1.4, 1, 1, .5, 0), all 15 pairs. Truths from v*: (1,2) and (3,4) incomparable, all other pairs consensus for the larger coefficient; (5,6) margin v* = .09 with D = .25 vs hold threshold .24. Simultaneous bounds over K = 36 quantities (6 I_k, 15 D, 15 a^2): z = Phi^{-1}(1 - alpha / (2K)) = 3.197.
+Nuisance arms:
+- POLY: degree-2 polynomial least squares (correct for every design), for B1-B4 and M1.
+- HGB: sklearn HistGradientBoostingRegressor (max_iter 300, early stopping on, default otherwise) for m, m_{-k} and the r regressions, 2-fold cross-fitting, for D1-D4 (SM-6 designs) and B1-B4. Not correctly specified; tests the cross-fitting rate conditions in practice.
+n in {250, 1000, 4000, 16000}; 200 replicates per cell.
+Gate:
+- G1 validity: in every cell of every arm, false consensus <= .08 and false incomparable <= .08 (single pair); in M1, the family-wise rate of any false consensus or false incomparable over the 15 pairs <= .08.
+- G2 power with ML nuisance: HGB arm, correct decision rate >= .8 at n = 16000 for D1-D4.
+- Reported, not gated: undetermined rates in B1-B4; M1 share of correct pair decisions; two-sided coverage of each component.
+Reading: G1 fails only in the HGB arm -> the procedure is valid only with well-specified or fast nuisance; recorded as a limitation, not patched after the fact. G1 fails in the POLY arm -> the SM-6 procedure is invalid near the boundary, and SM-6's VERIFIED status is restricted to its four designs.
