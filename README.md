@@ -5,6 +5,9 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
+## XCMI-1 locked pilot (2026-12-08) — KILL; xCMI line closed
+Prior-art check: supersample CMI family (Steinke–Zakynthinou; f-/e-/ld-CMI) bounds losses/predictions, never feature importance; RashomonGB (Hsu et al. 2024) uses I(S;H) only for the Rashomon radius; RAMPART (TMLR 2025) already gives top-k ranking sample complexity, so a Fano lower bound was dropped. Pilot: ld-CMI bound on the LOCO-importance train/test gap, 5 datasets × 3 GBM families, 40 supersamples. Evaluator checks passed; median bound/gap = 42.6 (kill threshold 10). Exploratory: bagging lowered the MI estimate in 92% of pairs, seed averaging raised it. Details: `research/XCMI_RESULTS.md`.
+
 ## RFP exploratory screen (2026-12-07)
 
 RFP-1–3 two-projection symmetry gives shared auxiliary field and exact mean bidirectional energy gap; classical algebra. RFP-4 Feshbach-Schur reduction requires both self-energy and source correction, unified PSD matrix spectral response. 200 synthetic Schur/bracket checks passed; short Neumann truncations poor near lambda=1. Positive rational and variational response learning candidates; strong block Krylov comparison, data-access benefit and novelty unresolved. No manuscript activation.
