@@ -1,0 +1,4 @@
+HGB B4 250 {'fwer': 0.015, 'correct_share': 0.0, '1>2': 0.015, '2>1': 0.0, 'incomparable': 0.0, 'undetermined': 0.985, 'false_consensus': 0.015, 'false_incomparable': 0.0}
+HGB B4 1000 {'fwer': 0.02, 'correct_share': 0.0, '1>2': 0.02, '2>1': 0.0, 'incomparable': 0.0, 'undetermined': 0.98, 'false_consensus': 0.02, 'false_incomparable': 0.0}
+HGB B4 4000 {'fwer': 0.005, 'correct_share': 0.0, '1>2': 0.005, '2>1': 0.0, 'incomparable': 0.0, 'undetermined': 0.995, 'false_consensus': 0.005, 'false_incomparable': 0.0}
+HGB B4 16000 {'fwer': 0.0, 'correct_share': 0.0, '1>2': 0.0, '2>1': 0.0, 'incomparable': 0.0, 'undetermined': 1.0, 'false_consensus': 0.0, 'false_incomparable': 0.0}

@@ -180,3 +180,26 @@ Gate:
 - G2 power with ML nuisance: HGB arm, correct decision rate >= .8 at n = 16000 for D1-D4.
 - Reported, not gated: undetermined rates in B1-B4; M1 share of correct pair decisions; two-sided coverage of each component.
 Reading: G1 fails only in the HGB arm -> the procedure is valid only with well-specified or fast nuisance; recorded as a limitation, not patched after the fact. G1 fails in the POLY arm -> the SM-6 procedure is invalid near the boundary, and SM-6's VERIFIED status is restricted to its four designs.
+
+## SM-7 results — VERIFIED simulation; G1 and G2 PASSED (2026-12-08)
+Code experiments/sm7_stress_sim.py; per-job output experiments/results/sm7/; merged experiments/results/sm7_sim.json (about 45 minutes on 2 cores).
+
+No false consensus or false incomparable above .045 in any cell of either arm (limit .08); M1 family-wise error 0 in every n.
+
+| design (truth) | arm | n=250 | n=1000 | n=4000 | n=16000 |
+|---|---|---|---|---|---|
+| B1 consensus inside band | POLY / HGB | undetermined .98 / .97 | .99 / .96 | 1.0 / .98 | 1.0 / 1.0 |
+| B2 no-consensus inside band | POLY / HGB | false consensus .010 / .010 | 0 / 0 | 0 / 0 | 0 / 0 |
+| B4 v* = -.005 | POLY / HGB | false consensus .005 / .015 | 0 / .020 | 0 / .005 | 0 / 0 |
+| B3 incomparable via sandwich | POLY / HGB | correct 0 / 0 | .90 / .69 | 1.0 / 1.0 | 1.0 / 1.0 |
+| D1 | HGB | .96 | 1.0 | 1.0 | 1.0 |
+| D2 | HGB | .04 | .26 | .93 | 1.0 |
+| D3 | HGB | .04 | .56 | 1.0 | 1.0 |
+| D4 | HGB | 0 (false consensus .045) | 0 (.015) | 0 (.020) | .87 |
+| M1, 15 pairs, share of pairs correct | POLY | .37 | .60 | .78 | .92 |
+
+Reading:
+- Validity held at the band edges and with boosted nuisance. Inside the 2-eps band the procedure says "undetermined" at every n, as SM-5 predicts; B1 shows the price: a true consensus inside the band is never certified, even at n = 16000. This is a property of the sandwich, not of the data: closing it needs the TRS itself, not bounds.
+- Boosting costs power, most for nonlinear exact redundancy (D4: correct only at n = 16000, .87, versus 1.0 at n = 1000 with polynomial nuisance in SM-6) and for near-duplicates (D2).
+- M1: Bonferroni over 36 quantities keeps family-wise error at 0 but is conservative; correct share grows from .37 to .92.
+Limits: B and M1 designs are independent Gaussian linear models (needed for exact truth); correlated boundary designs and real data remain untested. HGB passes here with smooth low-dimensional signals; no claim for high-dimensional or rough m.

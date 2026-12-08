@@ -1,0 +1,4 @@
+HGB D4 250 {'fwer': 0.045, 'correct_share': 0.0, '1>2': 0.0, '2>1': 0.045, 'incomparable': 0.0, 'undetermined': 0.955, 'false_consensus': 0.045, 'false_incomparable': 0.0}
+HGB D4 1000 {'fwer': 0.015, 'correct_share': 0.0, '1>2': 0.0, '2>1': 0.015, 'incomparable': 0.0, 'undetermined': 0.985, 'false_consensus': 0.015, 'false_incomparable': 0.0}
+HGB D4 4000 {'fwer': 0.02, 'correct_share': 0.0, '1>2': 0.0, '2>1': 0.02, 'incomparable': 0.0, 'undetermined': 0.98, 'false_consensus': 0.02, 'false_incomparable': 0.0}
+HGB D4 16000 {'fwer': 0.0, 'correct_share': 0.87, '1>2': 0.0, '2>1': 0.0, 'incomparable': 0.87, 'undetermined': 0.13, 'false_consensus': 0.0, 'false_incomparable': 0.0}

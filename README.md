@@ -5,6 +5,9 @@ Understand what can and cannot be inferred about explanations from near-optimal 
 
 Theory first; predictive performance is a control or validation, not the primary contribution. Start with linear models, then additive models and broader hypothesis classes only when justified. Prior work on stable sparse GAM feature selection motivates, but does not restrict, the question.
 
+## SM-5–SM-7 three-way consensus procedure (2026-12-08) — current main line
+Population theory (SM-5, DERIVED, exact check): with conditional importance and the L2 Rashomon ball, pairwise consensus is a trust-region problem with sandwich bounds; exact duplicates tie. Procedure (consensus / incomparable / undetermined) passed locked simulations SM-6 (four designs) and SM-7 (band-edge designs, boosted nuisance, 15 pairs with family-wise control): no error rate above .045 in any cell. Limits: true consensus inside the 2-eps band is never certified; boosting costs power on redundancy designs; no real-data test yet. Details: `research/STRUCTURAL_MULTIPLICITY.md`.
+
 ## RFP exploratory screen (2026-12-07)
 
 RFP-1–3 two-projection symmetry gives shared auxiliary field and exact mean bidirectional energy gap; classical algebra. RFP-4 Feshbach-Schur reduction requires both self-energy and source correction, unified PSD matrix spectral response. 200 synthetic Schur/bracket checks passed; short Neumann truncations poor near lambda=1. Positive rational and variational response learning candidates; strong block Krylov comparison, data-access benefit and novelty unresolved. No manuscript activation.

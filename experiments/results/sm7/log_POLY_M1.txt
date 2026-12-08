@@ -1,0 +1,4 @@
+POLY M1 250 {'fwer': 0.0, 'correct_share': 0.37066666666666664}
+POLY M1 1000 {'fwer': 0.0, 'correct_share': 0.5953333333333333}
+POLY M1 4000 {'fwer': 0.0, 'correct_share': 0.7763333333333332}
+POLY M1 16000 {'fwer': 0.0, 'correct_share': 0.9160000000000003}

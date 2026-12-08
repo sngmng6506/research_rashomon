@@ -1,0 +1,602 @@
+{
+ "HGB_B1": {
+  "truths": {
+   "(0, 1)": "1>2"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.0,
+   "correct_share": 0.025,
+   "1>2": 0.025,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.975,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.04,
+   "1>2": 0.04,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.96,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 0.015,
+   "1>2": 0.015,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.985,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "HGB_B2": {
+  "truths": {
+   "(0, 1)": "incomparable"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.01,
+   "correct_share": 0.0,
+   "1>2": 0.01,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.99,
+   "false_consensus": 0.01,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "HGB_B3": {
+  "truths": {
+   "(0, 1)": "incomparable"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.685,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.685,
+   "undetermined": 0.315,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 1.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 1.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "HGB_B4": {
+  "truths": {
+   "(0, 1)": "incomparable"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.015,
+   "correct_share": 0.0,
+   "1>2": 0.015,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.985,
+   "false_consensus": 0.015,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.02,
+   "correct_share": 0.0,
+   "1>2": 0.02,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.98,
+   "false_consensus": 0.02,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.005,
+   "correct_share": 0.0,
+   "1>2": 0.005,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.995,
+   "false_consensus": 0.005,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "HGB_D1": {
+  "truths": {
+   "(0, 1)": "1>2"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.0,
+   "correct_share": 0.96,
+   "1>2": 0.96,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.04,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 1.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 1.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 1.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "HGB_D2": {
+  "truths": {
+   "(0, 1)": "incomparable"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.005,
+   "correct_share": 0.035,
+   "1>2": 0.005,
+   "2>1": 0.0,
+   "incomparable": 0.035,
+   "undetermined": 0.96,
+   "false_consensus": 0.005,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.255,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.255,
+   "undetermined": 0.745,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 0.93,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.93,
+   "undetermined": 0.07,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 1.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "HGB_D3": {
+  "truths": {
+   "(0, 1)": "1>2"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.0,
+   "correct_share": 0.035,
+   "1>2": 0.035,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.965,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.555,
+   "1>2": 0.555,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.445,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 1.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 1.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "HGB_D4": {
+  "truths": {
+   "(0, 1)": "incomparable"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.045,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.045,
+   "incomparable": 0.0,
+   "undetermined": 0.955,
+   "false_consensus": 0.045,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.015,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.015,
+   "incomparable": 0.0,
+   "undetermined": 0.985,
+   "false_consensus": 0.015,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.02,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.02,
+   "incomparable": 0.0,
+   "undetermined": 0.98,
+   "false_consensus": 0.02,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 0.87,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.87,
+   "undetermined": 0.13,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "POLY_B1": {
+  "truths": {
+   "(0, 1)": "1>2"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.0,
+   "correct_share": 0.02,
+   "1>2": 0.02,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.98,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.005,
+   "1>2": 0.005,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.995,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "POLY_B2": {
+  "truths": {
+   "(0, 1)": "incomparable"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.01,
+   "correct_share": 0.0,
+   "1>2": 0.01,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.99,
+   "false_consensus": 0.01,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "POLY_B3": {
+  "truths": {
+   "(0, 1)": "incomparable"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.895,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.895,
+   "undetermined": 0.105,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 1.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 1.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 1.0,
+   "undetermined": 0.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "POLY_B4": {
+  "truths": {
+   "(0, 1)": "incomparable"
+  },
+  "z": 2.497705474412374,
+  "250": {
+   "fwer": 0.005,
+   "correct_share": 0.0,
+   "1>2": 0.005,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 0.995,
+   "false_consensus": 0.005,
+   "false_incomparable": 0.0
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 0.0,
+   "1>2": 0.0,
+   "2>1": 0.0,
+   "incomparable": 0.0,
+   "undetermined": 1.0,
+   "false_consensus": 0.0,
+   "false_incomparable": 0.0
+  }
+ },
+ "POLY_M1": {
+  "truths": {
+   "(0, 1)": "incomparable",
+   "(0, 2)": "1>2",
+   "(0, 3)": "1>2",
+   "(0, 4)": "1>2",
+   "(0, 5)": "1>2",
+   "(1, 2)": "1>2",
+   "(1, 3)": "1>2",
+   "(1, 4)": "1>2",
+   "(1, 5)": "1>2",
+   "(2, 3)": "incomparable",
+   "(2, 4)": "1>2",
+   "(2, 5)": "1>2",
+   "(3, 4)": "1>2",
+   "(3, 5)": "1>2",
+   "(4, 5)": "1>2"
+  },
+  "z": 3.1969502291312546,
+  "250": {
+   "fwer": 0.0,
+   "correct_share": 0.37066666666666664
+  },
+  "1000": {
+   "fwer": 0.0,
+   "correct_share": 0.5953333333333333
+  },
+  "4000": {
+   "fwer": 0.0,
+   "correct_share": 0.7763333333333332
+  },
+  "16000": {
+   "fwer": 0.0,
+   "correct_share": 0.9160000000000003
+  }
+ },
+ "gate": {
+  "G1_validity": true,
+  "G1_failures": [],
+  "G1_poly_only": true,
+  "G2_hgb_correct_at_16000": {
+   "D1": 1.0,
+   "D2": 1.0,
+   "D3": 1.0,
+   "D4": 0.87
+  },
+  "G2_power": true
+ }
+}

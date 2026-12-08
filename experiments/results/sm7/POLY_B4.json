@@ -1,0 +1,46 @@
+{
+ "truths": {
+  "(0, 1)": "incomparable"
+ },
+ "z": 2.497705474412374,
+ "250": {
+  "fwer": 0.005,
+  "correct_share": 0.0,
+  "1>2": 0.005,
+  "2>1": 0.0,
+  "incomparable": 0.0,
+  "undetermined": 0.995,
+  "false_consensus": 0.005,
+  "false_incomparable": 0.0
+ },
+ "1000": {
+  "fwer": 0.0,
+  "correct_share": 0.0,
+  "1>2": 0.0,
+  "2>1": 0.0,
+  "incomparable": 0.0,
+  "undetermined": 1.0,
+  "false_consensus": 0.0,
+  "false_incomparable": 0.0
+ },
+ "4000": {
+  "fwer": 0.0,
+  "correct_share": 0.0,
+  "1>2": 0.0,
+  "2>1": 0.0,
+  "incomparable": 0.0,
+  "undetermined": 1.0,
+  "false_consensus": 0.0,
+  "false_incomparable": 0.0
+ },
+ "16000": {
+  "fwer": 0.0,
+  "correct_share": 0.0,
+  "1>2": 0.0,
+  "2>1": 0.0,
+  "incomparable": 0.0,
+  "undetermined": 1.0,
+  "false_consensus": 0.0,
+  "false_incomparable": 0.0
+ }
+}
