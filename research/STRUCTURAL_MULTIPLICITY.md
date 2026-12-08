@@ -142,3 +142,19 @@ Designs: X ~ N(0, I_5) unless stated, noise N(0,1), eps = 0.04 absolute, pair (X
 - D4 nonlinear exact redundancy, corr 0: X2 = |X1|, Y = X1^2 + X3 + e. I1 = I2 = 0. Truth: incomparable (tie).
 n in {250, 1000, 4000, 16000}; 200 replicates per design and n. True values above are analytic; the script also checks them by Monte Carlo (10^6 draws).
 Gate: G1 validity: false consensus (any consensus in D2 or D4, or the wrong direction in D1 or D3) <= .08 in every cell; false incomparable (in D1 or D3) <= .08 in every cell (.05 plus two binomial standard errors). G2 power: at n = 16000 the correct decision rate is >= .8 in all four designs, and the undetermined rate does not increase with n by more than .05 between consecutive n. Fail G1: the procedure is not valid as specified. Pass G1, fail G2: valid but underpowered, report where.
+
+## SM-6 results — VERIFIED simulation; G1 and G2 PASSED (2026-12-08)
+Code experiments/sm6_procedure_sim.py; output experiments/results/sm6_sim.json (about 3 minutes). Analytic truths confirmed by Monte Carlo (10^6 draws) before the run.
+
+| design | truth | n=250 | n=1000 | n=4000 | n=16000 |
+|---|---|---|---|---|---|
+| D1 independent | 1 over 2 | .985 correct / .015 undetermined | 1.0 | 1.0 | 1.0 |
+| D2 near-duplicate | incomparable | .55 / .45 | .96 / .04 | 1.0 | 1.0 |
+| D3 corr .9, both needed | 1 over 2 | .165 / .835 | .575 / .425 | 1.0 | 1.0 |
+| D4 nonlinear exact redundancy, corr 0 | incomparable | .465 / .50, false consensus .035 | 1.0 | 1.0 | 1.0 |
+
+No false incomparable in any cell; the largest false-consensus rate is .035 (D4, n = 250). Undetermined shrinks with n in every design. D3 shows the procedure certifying a consensus between features correlated at .9, where the correlation-threshold rule would group them; D4 certifies structural incomparability for an uncorrelated, nonlinearly redundant pair.
+
+Weakness found on review (recorded, not hidden): the component confidence bounds are invalid at a true importance of 0. Two-sided coverage, nominal .975: .59-.73 for I1, I2, a^2 in D4 and .645 for I2 in D2 at every n (D2's I1 = .0099 moves from .605 at n = 250 to .98 at n = 16000). This is the known non-regularity of importance inference at the null. Decisions stayed valid here because the errors at 0 only make "I <= eps" easier to certify, which is true when I = 0. D coverage in D4 is .86-.89, and false consensus there stays below .04 only because of the eps margin.
+Untested and needed before any claim beyond this simulation: (1) boundary-stress designs (truth consensus with margin near 0, truth incomparable decided only by the sandwich or the 2-eps band); (2) misspecified or machine-learning nuisance (boosting), where cross-fitting rate conditions matter; (3) more features and pairs (multiplicity across pairs: Bonferroni over pairs not yet applied); (4) a real dataset with large n and known redundant measurements.
+Status: SM-5 theory plus SM-6 procedure is the first SM result that passes a locked test. Novelty still unverified; correctly specified nuisance only.
