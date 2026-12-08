@@ -97,3 +97,17 @@ SM-3b cannot tell whether its labels are reproducible. SM-4 measures that ceilin
 - Q1 reliability: Cohen's kappa between A and B on "pair incomparable" over all pairs, pooled across seeds per dataset. Reading fixed now: median kappa < .4 means labels are dominated by sampling noise (the SM-3b failure says little about SM-1); > .6 means labels are reproducible (the SM-3b failure is substantive); in between is ambiguous.
 - Q2 cross-half test: predict "incomparable in B" for every pair with scores from A only. SM-1 score -max(U_i, U_j) from A; baselines |Spearman rho| on A's training rows and A's minority share (which encodes A's own incomparability, i.e. plain test-retest). Gate: SM-1 AUC >= max(baselines) + .05 in >= 70% of datasets with both classes and >= 5 pairs, with >= 6 such datasets.
 - Decision: Q1 low and Q2 fails, no conclusion about SM-1 is possible on these tables (data too small). Q1 high and Q2 fails, SM-1 does not explain real-data incomparability: close SM. Q2 passes, SM-1 adds information beyond test-retest: write up as the main SM result.
+
+## SM-4 results — VERIFIED; Q1 low, Q2 failed narrowly (2026-12-08)
+Code experiments/sm4_reliability.py; raw experiments/results/sm4/*.json; gate experiments/results/sm4_gate.json (about 6 minutes).
+- Q1 reliability: median Cohen's kappa between independent halves .21 (range -.12 to 1.0; Diamond 1.0, credit .81, Computers .62, the rest <= .40). LOW: at these sample sizes the incomparable label is mostly sampling noise.
+- Q2 cross-half: SM-1 beats max(correlation, retest) by >= .05 in 10/15 datasets (needed >= 70%, i.e. 11). Median AUC SM-1 .726, correlation .478, retest .511. FAILED by one dataset.
+- Decision under the locked table (Q1 low, Q2 failed): no conclusion about SM-1 is possible on these tables. SM-3b's failure is therefore not evidence against SM-1 either.
+
+EXPLORATORY after the gate (experiments/sm4_tie_check.py, results/sm4_tie_check.json):
+- 50.6% of pairs labelled incomparable in half B are tie-driven: no model orders the pair in one direction because importances are equal (often both 0). The strict-consensus label mixes ties among irrelevant features with genuine order reversals. The SM-1 score -max(U_i, U_j) rewards "both dispensable", which also covers irrelevant pairs, so part of its Q2 advantage is tie detection, not redundancy (Diamond: 135 tie cases, AUC 1.0).
+- Reversal-only analysis (tie cases removed): median AUC SM-1 .63 vs retest .56; SM-1 ahead by >= .05 in 9/15. A weak signal that dispensability from one half predicts reversals in the other better than the half's own label; not a confirmed result.
+Measurement lesson for any future SM or Rashomon-consensus test: use a three-state label (consensus / tie within a tolerance band / reversal) and score redundancy with U_ij as Corollary 2 requires, not -max(U_i, U_j) alone.
+
+## SM status (2026-12-08)
+SM-1 (population statement) and SM-2 (constructed mechanism) stand. Every real-data test on the 15 packaged tables is either invalid (SM-3), failed (SM-3b) or inconclusive because labels are unreliable (SM-4). These tables cannot decide SM-H1. Resume only with larger data that has known redundant measurement groups (for example multi-sensor process or environmental monitoring data), with the three-state label and the U_ij-based score fixed in a new locked protocol before running.

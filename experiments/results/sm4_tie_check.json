@@ -1,0 +1,107 @@
+{
+ "diabetes": {
+  "tie_driven": 37,
+  "reversal_driven": 36,
+  "comparable": 62,
+  "auc_sm1": 0.5826612903225806,
+  "auc_retest": 0.46169354838709675
+ },
+ "boston": {
+  "tie_driven": 26,
+  "reversal_driven": 67,
+  "comparable": 105,
+  "auc_sm1": 0.7083866382373845,
+  "auc_retest": 0.6116560056858564
+ },
+ "auto": {
+  "tie_driven": 25,
+  "reversal_driven": 47,
+  "comparable": 12,
+  "auc_sm1": 0.9042553191489362,
+  "auc_retest": 0.7225177304964538
+ },
+ "carseats": {
+  "tie_driven": 9,
+  "reversal_driven": 28,
+  "comparable": 128,
+  "auc_sm1": 0.6300223214285714,
+  "auc_retest": 0.5273437500000001
+ },
+ "credit": {
+  "tie_driven": 32,
+  "reversal_driven": 106,
+  "comparable": 27,
+  "auc_sm1": 0.9266247379454926,
+  "auc_retest": 0.8238993710691824
+ },
+ "fair": {
+  "tie_driven": 42,
+  "reversal_driven": 24,
+  "comparable": 18,
+  "auc_sm1": 0.7627314814814814,
+  "auc_retest": 0.4583333333333333
+ },
+ "randhie": {
+  "tie_driven": 67,
+  "reversal_driven": 25,
+  "comparable": 16,
+  "auc_sm1": 0.56,
+  "auc_retest": 0.5625
+ },
+ "Computers": {
+  "tie_driven": 0,
+  "reversal_driven": 18,
+  "comparable": 90,
+  "auc_sm1": 0.7728395061728396,
+  "auc_retest": 0.75
+ },
+ "Housing": {
+  "tie_driven": 24,
+  "reversal_driven": 40,
+  "comparable": 101,
+  "auc_sm1": 0.4232673267326733,
+  "auc_retest": 0.4712871287128713
+ },
+ "Clothing": {
+  "tie_driven": 67,
+  "reversal_driven": 54,
+  "comparable": 44,
+  "auc_sm1": 0.5170454545454546,
+  "auc_retest": 0.718013468013468
+ },
+ "Somerville": {
+  "tie_driven": 28,
+  "reversal_driven": 13,
+  "comparable": 22,
+  "auc_sm1": 0.5856643356643356,
+  "auc_retest": 0.45454545454545453
+ },
+ "Diamond": {
+  "tie_driven": 135,
+  "reversal_driven": 30,
+  "comparable": 33,
+  "auc_sm1": 1.0,
+  "auc_retest": 0.5833333333333334
+ },
+ "Hdma": {
+  "tie_driven": 11,
+  "reversal_driven": 62,
+  "comparable": 125,
+  "auc_sm1": 0.6136774193548388,
+  "auc_retest": 0.4876129032258064
+ },
+ "Pima.te": {
+  "tie_driven": 43,
+  "reversal_driven": 8,
+  "comparable": 12,
+  "auc_sm1": 0.5416666666666666,
+  "auc_retest": 0.5625
+ },
+ "biopsy": {
+  "tie_driven": 44,
+  "reversal_driven": 17,
+  "comparable": 47,
+  "auc_sm1": 0.6677096370463078,
+  "auc_retest": 0.6207759699624531
+ }
+}
